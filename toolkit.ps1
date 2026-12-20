@@ -2804,7 +2804,7 @@ function New-TipPicture([string]$Name) {
     $fr.Background = $Brush.ConvertFromString('#000000')
     $tm = New-Object System.Windows.Threading.DispatcherTimer
     $tm.Interval = [TimeSpan]::FromMilliseconds(1300)
-    $st = @{ I = 0; F = @(); C = $cands; K = 0; Img = $img; Fr = $fr; Tm = $tm; Miss = $TipMiss; Slug = $slug }
+    $st = @{ I = 0; F = @(); C = $cands; K = 0; Img = $img; Fr = $fr; Tm = $tm; Miss = $TipMiss; Slug = $slug; Cache = (Join-Path $env:LOCALAPPDATA 'boltkit\tips') }
     $st.Play = {
         $st.Tm.Stop(); $st.I = 0
         if ($st.F.Count) { $st.Img.Source = $st.F[0] }
@@ -2815,13 +2815,29 @@ function New-TipPicture([string]$Name) {
     $st.Next = {
         if ($st.K -ge $st.C.Count) { $st.Fr.Visibility = 'Collapsed'; $st.Miss[$st.Slug] = $true; return }
         $u = $st.C[$st.K]; $st.K++
+        # (a closure made inside a closure only keeps local variables, so $st goes in a local first)
+        $s = $st
+        if ($u -match '^https?:') {
+            # from github: windows' own web loader never finishes for gifs, so the bytes are downloaded here
+            # and kept in %LOCALAPPDATA%\boltkit\tips, so the next time the picture shows at once
+            $cache = Join-Path $s.Cache ([IO.Path]::GetFileName($u))
+            if (Test-Path $cache) { $u = $cache }
+            else {
+                $wc = New-Object Net.WebClient
+                $wc.Add_DownloadDataCompleted({
+                    param($x, $e)
+                    if ($e.Error -or -not $e.Result) { & $s.Next; return }
+                    try { [void][IO.Directory]::CreateDirectory($s.Cache); [IO.File]::WriteAllBytes($cache, $e.Result) } catch {}
+                    $dd = $null; try { $dd = [System.Windows.Media.Imaging.BitmapDecoder]::Create((New-Object IO.MemoryStream (, $e.Result)), 'None', 'OnLoad') } catch {}
+                    if ($dd) { & $s.Show $dd } else { & $s.Next }
+                }.GetNewClosure())
+                $wc.DownloadDataAsync([Uri]$u)
+                return
+            }
+        }
         $d = $null
         try { $d = [System.Windows.Media.Imaging.BitmapDecoder]::Create([Uri]$u, 'None', 'OnLoad') } catch { }
-        if (-not $d) { & $st.Next; return }
-        if ($d.IsDownloading) {
-            $d.Add_DownloadCompleted({ & $st.Show $d }.GetNewClosure())
-            $d.Add_DownloadFailed({ & $st.Next }.GetNewClosure())
-        } else { & $st.Show $d }
+        if ($d) { & $s.Show $d } else { & $s.Next }
     }.GetNewClosure()
     $tm.Add_Tick({ if (-not $st.Img.IsVisible) { $st.Tm.Stop(); return }; $st.I = ($st.I + 1) % $st.F.Count; $st.Img.Source = $st.F[$st.I] }.GetNewClosure())
     $img.Add_IsVisibleChanged({ & $st.Play }.GetNewClosure())
