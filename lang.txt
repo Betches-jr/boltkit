@@ -1,0 +1,5080 @@
+# boltkit translations
+# each block: the english text exactly as the app shows it, then the same text in each language.
+# {0}, {1} are filled in by the app (names, numbers). text that is not here stays english.
+# languages: es = spanish, fr = french, ar = arabic
+
+en: saved. it changes the next time you start the toolkit.
+es: guardado. cambia la próxima vez que abras la herramienta.
+fr: enregistré. ça change au prochain lancement de l'outil.
+ar: تم الحفظ. يتغير في المرة القادمة التي تشغّل فيها الأداة.
+
+en: (press "restart explorer" to see it)
+es: (pulsa "reiniciar explorer" para verlo)
+fr: (appuie sur "redémarrer explorer" pour le voir)
+ar: (اضغط "إعادة تشغيل المستكشف" لرؤيته)
+
+en: the arrow on the right switches what it does.
+es: la flecha de la derecha cambia lo que hace.
+fr: la flèche à droite change ce qu'il fait.
+ar: السهم على اليمين يغيّر ما يفعله.
+
+en: "enhance pointer precision". most gamers turn it off. applies after you sign out.
+es: "mejorar la precisión del puntero". la mayoría de jugadores la desactiva. se aplica al cerrar sesión.
+fr: "améliorer la précision du pointeur". la plupart des joueurs la désactivent. s'applique après la déconnexion.
+ar: "تحسين دقة المؤشر". يوقفه معظم اللاعبين. يُطبَّق بعد تسجيل الخروج.
+
+en: (default)
+es: (predeterminado)
+fr: (par défaut)
+ar: (افتراضي)
+
+en: .net framework 3.5 - turn on
+es: .net framework 3.5 - activar
+fr: .net framework 3.5 - activer
+ar: .net framework 3.5 - تشغيل
+
+en: {0} - remove
+es: {0} - quitar
+fr: {0} - supprimer
+ar: {0} - إزالة
+
+en: {0} apps
+es: {0} apps
+fr: {0} applis
+ar: {0} تطبيقات
+
+en: {0} change{1} waiting.
+es: {0} cambio(s) pendiente(s).
+fr: {0} changement(s) en attente.
+ar: {0} تغيير(ات) بالانتظار.
+
+en: {0} changes saved
+es: {0} cambios guardados
+fr: {0} changements enregistrés
+ar: {0} تغييرات محفوظة
+
+en: {0} gb
+es: {0} gb
+fr: {0} go
+ar: {0} جيجابايت
+
+en: {0} of {1} selected.
+es: {0} de {1} seleccionadas.
+fr: {0} sur {1} sélectionnées.
+ar: تم تحديد {0} من {1}.
+
+en: {0} portable
+es: {0} portátil
+fr: {0} portable
+ar: {0} محمول
+
+en: {0} removed apps can not come back this way: use debloat > install selected.
+es: {0} apps quitadas no vuelven así: usa limpieza > instalar seleccionadas.
+fr: {0} applis supprimées ne reviennent pas ainsi : utilise nettoyage > installer la sélection.
+ar: لا يمكن إرجاع {0} من التطبيقات المحذوفة بهذه الطريقة: استخدم التنظيف > تثبيت المحدد.
+
+en: {0} saved
+es: {0} guardado
+fr: {0} enregistré
+ar: تم حفظ {0}
+
+en: {0} selected
+es: {0} seleccionadas
+fr: {0} sélectionnées
+ar: {0} محددة
+
+en: {0} selected:  {1}
+es: {0} seleccionadas:  {1}
+fr: {0} sélectionnées :  {1}
+ar: {0} محددة:  {1}
+
+en: {0} windows apps
+es: {0} apps de windows
+fr: {0} applis windows
+ar: {0} تطبيقات ويندوز
+
+en: {0}. press and hold for 2 seconds.
+es: {0}. mantén pulsado 2 segundos.
+fr: {0}. maintiens appuyé 2 secondes.
+ar: {0}. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: 7-zip with the windows 11 right-click menu.
+es: 7-zip con el menú de clic derecho de windows 11.
+fr: 7-zip avec le menu clic droit de windows 11.
+ar: 7-zip مع قائمة النقر الأيمن في ويندوز 11.
+
+en: a device from this maker is plugged in.
+es: hay un dispositivo de este fabricante conectado.
+fr: un appareil de ce fabricant est branché.
+ar: جهاز من هذه الشركة موصول.
+
+en: a microsoft store app ({0}).
+es: una app de microsoft store ({0}).
+fr: une appli du microsoft store ({0}).
+ar: تطبيق من متجر مايكروسوفت ({0}).
+
+en: a small checkbox on each file in file explorer, to pick several files without holding ctrl.
+es: una casilla en cada archivo del explorador, para elegir varios sin mantener ctrl.
+fr: une petite case sur chaque fichier dans l'explorateur, pour en choisir plusieurs sans ctrl.
+ar: مربع اختيار صغير على كل ملف في المستكشف، لتحديد عدة ملفات دون الضغط على ctrl.
+
+en: a small shadow under the mouse pointer.
+es: una pequeña sombra bajo el puntero del ratón.
+fr: une petite ombre sous le pointeur de la souris.
+ar: ظل صغير تحت مؤشر الفأرة.
+
+en: a throwaway windows in a window, to try programs safely. turn it off again in "turn windows features on or off".
+es: un windows desechable dentro de una ventana, para probar programas con seguridad. se apaga en "activar o desactivar las características de windows".
+fr: un windows jetable dans une fenêtre, pour tester des programmes sans risque. à désactiver dans "activer ou désactiver des fonctionnalités windows".
+ar: ويندوز مؤقت داخل نافذة لتجربة البرامج بأمان. أوقفه من "تشغيل ميزات ويندوز أو إيقاف تشغيلها".
+
+en: a windows security feature (core isolation) that blocks bad drivers. off often gives 5-10% more fps in games, but your pc is less protected. needs a restart.
+es: una función de seguridad de windows (aislamiento del núcleo) que bloquea drivers malos. apagada suele dar 5-10% más fps en juegos, pero el pc queda menos protegido. requiere reiniciar.
+fr: une protection windows (isolation du noyau) qui bloque les mauvais pilotes. désactivée, elle donne souvent 5-10% de fps en plus, mais le pc est moins protégé. redémarrage requis.
+ar: ميزة أمان في ويندوز (عزل النواة) تمنع التعريفات الضارة. إيقافها يعطي غالبًا 5-10% إطارات أكثر في الألعاب، لكن الجهاز يصبح أقل حماية. يتطلب إعادة التشغيل.
+
+en: about
+es: acerca de
+fr: à propos
+ar: حول
+
+en: about 20 services that run all the time (maps, xbox, fax, error reports, edge updates, phone link...) start only when something needs them. each one is saved for undo.
+es: unos 20 servicios que siempre están activos (mapas, xbox, fax, informes de errores, actualizaciones de edge, vínculo móvil...) arrancan solo cuando algo los necesita. cada uno se guarda para deshacer.
+fr: environ 20 services toujours actifs (cartes, xbox, fax, rapports d'erreurs, mises à jour d'edge, mobile connecté...) ne démarrent que si besoin. chacun est enregistré pour l'annulation.
+ar: نحو 20 خدمة تعمل طوال الوقت (الخرائط، إكس بوكس، الفاكس، تقارير الأخطاء، تحديثات edge، ربط الهاتف...) تبدأ فقط عند الحاجة إليها. كل واحدة تُحفظ للتراجع.
+
+en: accent color on start and taskbar
+es: color de énfasis en inicio y barra de tareas
+fr: couleur d'accent sur démarrer et la barre des tâches
+ar: لون التمييز في قائمة ابدأ وشريط المهام
+
+en: accent color on title bars
+es: color de énfasis en barras de título
+fr: couleur d'accent sur les barres de titre
+ar: لون التمييز في أشرطة العنوان
+
+en: account
+es: cuenta
+fr: compte
+ar: الحساب
+
+en: activity history - disable
+es: historial de actividad - desactivar
+fr: historique d'activités - désactiver
+ar: سجل النشاط - تعطيل
+
+en: adds "end task" when you right-click an app on the taskbar.
+es: añade "finalizar tarea" al hacer clic derecho en una app de la barra de tareas.
+fr: ajoute "fin de tâche" au clic droit sur une appli dans la barre des tâches.
+ar: يضيف "إنهاء المهمة" عند النقر بزر الفأرة الأيمن على تطبيق في شريط المهام.
+
+en: adds "hibernate" next to sleep and shut down. needs hibernation on.
+es: añade "hibernar" junto a suspender y apagar. requiere la hibernación activada.
+fr: ajoute "mettre en veille prolongée" à côté de veille et arrêter. la veille prolongée doit être active.
+ar: يضيف "إسبات" بجانب السكون وإيقاف التشغيل. يتطلب تفعيل الإسبات.
+
+en: adds a set of apps to your selection
+es: añade un grupo de apps a tu selección
+fr: ajoute un groupe d'applis à ta sélection
+ar: يضيف مجموعة تطبيقات إلى اختيارك
+
+en: adds winget, the app installer the install page uses. ltsc does not have it.
+es: añade winget, el instalador de apps que usa la página instalar. ltsc no lo tiene.
+fr: ajoute winget, l'installeur d'applis utilisé par la page installer. ltsc ne l'a pas.
+ar: يضيف winget، مثبّت التطبيقات الذي تستخدمه صفحة التثبيت. نسخة ltsc لا تحتويه.
+
+en: ads and ai
+es: anuncios e ia
+fr: pubs et ia
+ar: الإعلانات والذكاء الاصطناعي
+
+en: ads and suggestions - disable
+es: anuncios y sugerencias - desactivar
+fr: pubs et suggestions - désactiver
+ar: الإعلانات والاقتراحات - تعطيل
+
+en: advanced - caution
+es: avanzado - precaución
+fr: avancé - prudence
+ar: متقدم - انتبه
+
+en: advertising id - disable
+es: id de publicidad - desactivar
+fr: identifiant de publicité - désactiver
+ar: معرّف الإعلانات - تعطيل
+
+en: alarms and clock
+es: alarmas y reloj
+fr: alarmes et horloge
+ar: المنبهات والساعة
+
+en: all
+es: todas
+fr: tout
+ar: الكل
+
+en: all users
+es: todos los usuarios
+fr: tous les utilisateurs
+ar: كل المستخدمين
+
+en: all your game libraries in one place.
+es: todas tus bibliotecas de juegos en un solo lugar.
+fr: toutes tes bibliothèques de jeux au même endroit.
+ar: كل مكتبات ألعابك في مكان واحد.
+
+en: amd graphics and chipset drivers. not in winget: opens amd's download page (auto-detect tool).
+es: drivers de gráficos y chipset amd. no está en winget: abre la página de descarga de amd (herramienta de detección automática).
+fr: pilotes graphiques et chipset amd. pas dans winget : ouvre la page de téléchargement d'amd (outil de détection auto).
+ar: تعريفات رسوميات وشرائح amd. غير موجود في winget: يفتح صفحة تنزيل amd (أداة الكشف التلقائي).
+
+en: animate controls inside windows
+es: animar controles dentro de las ventanas
+fr: animer les contrôles dans les fenêtres
+ar: تحريك عناصر التحكم داخل النوافذ
+
+en: animate windows when min/maximizing
+es: animar ventanas al minimizar/maximizar
+fr: animer les fenêtres en réduisant/agrandissant
+ar: تحريك النوافذ عند التصغير/التكبير
+
+en: animated wallpapers.
+es: fondos de pantalla animados.
+fr: fonds d'écran animés.
+ar: خلفيات متحركة.
+
+en: animations in the taskbar
+es: animaciones en la barra de tareas
+fr: animations dans la barre des tâches
+ar: الحركات في شريط المهام
+
+en: api client, like postman, works offline.
+es: cliente de api, como postman, funciona sin conexión.
+fr: client api, comme postman, fonctionne hors ligne.
+ar: عميل api مثل postman، يعمل دون اتصال.
+
+en: app
+es: app
+fr: appli
+ar: تطبيق
+
+en: app {0}
+es: app {0}
+fr: appli {0}
+ar: تطبيق {0}
+
+en: app launch tracking - disable
+es: seguimiento de apps abiertas - desactivar
+fr: suivi des lancements d'applis - désactiver
+ar: تتبع تشغيل التطبيقات - تعطيل
+
+en: appearance
+es: apariencia
+fr: apparence
+ar: المظهر
+
+en: applies the changed switches. press and hold for 2 seconds.
+es: aplica los interruptores cambiados. mantén pulsado 2 segundos.
+fr: applique les interrupteurs modifiés. maintiens appuyé 2 secondes.
+ar: يطبّق المفاتيح التي غيّرتها. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: apply
+es: aplicar
+fr: appliquer
+ar: تطبيق
+
+en: apply changes
+es: aplicar cambios
+fr: appliquer les changements
+ar: تطبيق التغييرات
+
+en: applying
+es: aplicando
+fr: application
+ar: جارٍ التطبيق
+
+en: apps
+es: apps
+fr: applis
+ar: التطبيقات
+
+en: apps and windows can no longer ask where you are. maps and weather stop knowing your city.
+es: apps y windows ya no pueden saber dónde estás. mapas y el tiempo dejan de conocer tu ciudad.
+fr: les applis et windows ne peuvent plus demander où tu es. cartes et météo ne connaissent plus ta ville.
+ar: لن تتمكن التطبيقات وويندوز من معرفة موقعك. الخرائط والطقس لن تعرف مدينتك.
+
+en: apps can no longer show you ads based on what you do.
+es: las apps ya no pueden mostrarte anuncios según lo que haces.
+fr: les applis ne peuvent plus te montrer des pubs selon ce que tu fais.
+ar: لن تعرض التطبيقات إعلانات بناءً على ما تفعله.
+
+en: apps that start when you sign in. off = they no longer start by themselves (same as task manager > startup). hold apply to save.
+es: apps que se abren al iniciar sesión. apagado = ya no se abren solas (igual que administrador de tareas > inicio). mantén aplicar para guardar.
+fr: applis qui démarrent à la connexion. désactivé = elles ne démarrent plus seules (comme gestionnaire des tâches > démarrage). maintiens appliquer pour enregistrer.
+ar: تطبيقات تبدأ عند تسجيل الدخول. إيقاف = لن تبدأ تلقائيًا (مثل إدارة المهام > بدء التشغيل). اضغط مع الاستمرار على تطبيق للحفظ.
+
+en: arc
+es: arc
+fr: arc
+ar: arc
+
+en: asus laptop updates and settings. from the microsoft store.
+es: actualizaciones y ajustes de portátiles asus. desde microsoft store.
+fr: mises à jour et réglages des portables asus. depuis le microsoft store.
+ar: تحديثات وإعدادات حواسيب asus المحمولة. من متجر مايكروسوفت.
+
+en: asus motherboards, laptops and rgb.
+es: placas base, portátiles y rgb de asus.
+fr: cartes mères, portables et rgb asus.
+ar: لوحات asus الأم والحواسيب المحمولة وإضاءة rgb.
+
+en: auto
+es: auto
+fr: auto
+ar: تلقائي
+
+en: auto is right for most pcs. pick one only if it was found wrong.
+es: auto sirve para la mayoría de pcs. elige uno solo si se detectó mal.
+fr: auto convient à la plupart des pc. choisis seulement si la détection s'est trompée.
+ar: الوضع التلقائي مناسب لمعظم الأجهزة. اختر نوعًا فقط إذا كان الكشف خاطئًا.
+
+en: back
+es: atrás
+fr: retour
+ar: رجوع
+
+en: back up drivers
+es: copia de seguridad de drivers
+fr: sauvegarder les pilotes
+ar: نسخ التعريفات احتياطيًا
+
+en: background apps - disable
+es: apps en segundo plano - desactivar
+fr: applis en arrière-plan - désactiver
+ar: التطبيقات في الخلفية - تعطيل
+
+en: background game recording
+es: grabación de juego en segundo plano
+fr: enregistrement de jeu en arrière-plan
+ar: تسجيل الألعاب في الخلفية
+
+en: background services
+es: servicios en segundo plano
+fr: services en arrière-plan
+ar: خدمات الخلفية
+
+en: balanced
+es: equilibrado
+fr: équilibré
+ar: متوازن
+
+en: basics
+es: básicos
+fr: essentiels
+ar: الأساسيات
+
+en: battery report
+es: informe de batería
+fr: rapport de batterie
+ar: تقرير البطارية
+
+en: best looks
+es: mejor aspecto
+fr: plus beau
+ar: أفضل مظهر
+
+en: bigger
+es: más grande
+fr: plus grand
+ar: أكبر
+
+en: bing and web
+es: bing y web
+fr: bing et web
+ar: bing والويب
+
+en: bing search
+es: búsqueda de bing
+fr: recherche bing
+ar: بحث bing
+
+en: blur on sign-in screen
+es: desenfoque en la pantalla de inicio de sesión
+fr: flou sur l'écran de connexion
+ar: التمويه في شاشة تسجيل الدخول
+
+en: board
+es: placa
+fr: carte mère
+ar: اللوحة الأم
+
+en: brands
+es: marcas
+fr: marques
+ar: العلامات التجارية
+
+en: brightness for every monitor from the taskbar.
+es: brillo de cada monitor desde la barra de tareas.
+fr: luminosité de chaque écran depuis la barre des tâches.
+ar: سطوع كل شاشة من شريط المهام.
+
+en: browsers
+es: navegadores
+fr: navigateurs
+ar: المتصفحات
+
+en: bubble witch, march of empires, asphalt, farmville, twitter, hulu, espn and similar.
+es: bubble witch, march of empires, asphalt, farmville, twitter, hulu, espn y similares.
+fr: bubble witch, march of empires, asphalt, farmville, twitter, hulu, espn et similaires.
+ar: bubble witch وmarch of empires وasphalt وfarmville وtwitter وhulu وespn وما شابه.
+
+en: built into windows. recommended.
+es: incluido en windows. recomendado.
+fr: intégré à windows. recommandé.
+ar: مدمج في ويندوز. مستحسن.
+
+en: calculator
+es: calculadora
+fr: calculatrice
+ar: الآلة الحاسبة
+
+en: calculator, photos, notepad, terminal, media player, snipping tool, camera, sticky notes and paint. ltsc has none of them. skips the ones you have.
+es: calculadora, fotos, bloc de notas, terminal, reproductor multimedia, recortes, cámara, notas rápidas y paint. ltsc no tiene ninguna. omite las que ya tienes.
+fr: calculatrice, photos, bloc-notes, terminal, lecteur multimédia, outil capture, caméra, pense-bêtes et paint. ltsc n'en a aucune. ignore celles que tu as.
+ar: الحاسبة والصور والمفكرة والطرفية ومشغل الوسائط وأداة القطع والكاميرا والملاحظات اللاصقة والرسام. نسخة ltsc لا تحتوي أيًا منها. يتخطى الموجود لديك.
+
+en: camera
+es: cámara
+fr: caméra
+ar: الكاميرا
+
+en: cancel
+es: cancelar
+fr: annuler
+ar: إلغاء
+
+en: cancelled.
+es: cancelado.
+fr: annulé.
+ar: تم الإلغاء.
+
+en: cancelled: {0}
+es: cancelado: {0}
+fr: annulé : {0}
+ar: تم الإلغاء: {0}
+
+en: cancelling...
+es: cancelando...
+fr: annulation...
+ar: جارٍ الإلغاء...
+
+en: candy crush and king games
+es: candy crush y juegos de king
+fr: candy crush et jeux king
+ar: candy crush وألعاب king
+
+en: category:
+es: categoría:
+fr: catégorie :
+ar: الفئة:
+
+en: caution
+es: precaución
+fr: prudence
+ar: انتبه
+
+en: caution - less security
+es: precaución - menos seguridad
+fr: prudence - moins de sécurité
+ar: انتبه - أمان أقل
+
+en: change name online
+es: cambiar nombre en línea
+fr: changer le nom en ligne
+ar: تغيير الاسم عبر الإنترنت
+
+en: change picture
+es: cambiar imagen
+fr: changer l'image
+ar: تغيير الصورة
+
+en: change something first
+es: cambia algo primero
+fr: change quelque chose d'abord
+ar: غيّر شيئًا أولًا
+
+en: changes when you hold the apply button. undo puts it back.
+es: cambia al mantener el botón aplicar. deshacer lo restaura.
+fr: change quand tu maintiens le bouton appliquer. annuler le remet.
+ar: يتغير عند الضغط مع الاستمرار على زر التطبيق. التراجع يعيده.
+
+en: chat
+es: chat
+fr: discussion
+ar: الدردشة
+
+en: check disk health
+es: comprobar salud del disco
+fr: vérifier la santé du disque
+ar: فحص سلامة القرص
+
+en: checkboxes on files
+es: casillas en archivos
+fr: cases à cocher sur les fichiers
+ar: مربعات اختيار على الملفات
+
+en: classic right-click menu
+es: menú clásico de clic derecho
+fr: menu clic droit classique
+ar: قائمة النقر الأيمن الكلاسيكية
+
+en: clean browser caches
+es: limpiar caché de navegadores
+fr: vider le cache des navigateurs
+ar: تنظيف ذاكرة المتصفحات المؤقتة
+
+en: clean crash dumps
+es: limpiar volcados de errores
+fr: supprimer les vidages mémoire
+ar: تنظيف ملفات تفريغ الأعطال
+
+en: clean delivery optimization
+es: limpiar optimización de distribución
+fr: nettoyer l'optimisation de distribution
+ar: تنظيف تحسين التسليم
+
+en: clean shader cache
+es: limpiar caché de shaders
+fr: vider le cache des shaders
+ar: تنظيف ذاكرة المظللات المؤقتة
+
+en: clean temp files
+es: limpiar archivos temporales
+fr: supprimer les fichiers temporaires
+ar: تنظيف الملفات المؤقتة
+
+en: clean up
+es: limpiar
+fr: nettoyer
+ar: تنظيف
+
+en: clean update downloads
+es: limpiar descargas de actualizaciones
+fr: supprimer les téléchargements de mises à jour
+ar: تنظيف تنزيلات التحديثات
+
+en: clean update leftovers
+es: limpiar restos de actualizaciones
+fr: nettoyer les restes de mises à jour
+ar: تنظيف بقايا التحديثات
+
+en: clear
+es: borrar
+fr: effacer
+ar: مسح
+
+en: clear selection
+es: quitar selección
+fr: effacer la sélection
+ar: مسح الاختيار
+
+en: clears the store cache. for downloads that hang or a store that will not open.
+es: borra la caché de la tienda. para descargas atascadas o una tienda que no abre.
+fr: vide le cache du store. pour les téléchargements bloqués ou un store qui ne s'ouvre pas.
+ar: يمسح ذاكرة المتجر المؤقتة. للتنزيلات العالقة أو متجر لا يفتح.
+
+en: click the far right corner of the taskbar to show the desktop.
+es: haz clic en la esquina derecha de la barra de tareas para mostrar el escritorio.
+fr: clique tout à droite de la barre des tâches pour afficher le bureau.
+ar: انقر في أقصى يمين شريط المهام لإظهار سطح المكتب.
+
+en: clipboard history (win+v)
+es: historial del portapapeles (win+v)
+fr: historique du presse-papiers (win+v)
+ar: سجل الحافظة (win+v)
+
+en: clipboard history with search.
+es: historial del portapapeles con búsqueda.
+fr: historique du presse-papiers avec recherche.
+ar: سجل الحافظة مع البحث.
+
+en: coding
+es: programación
+fr: programmation
+ar: البرمجة
+
+en: collapse all groups
+es: contraer todos los grupos
+fr: réduire tous les groupes
+ar: طي كل المجموعات
+
+en: command prompt and powershell open in windows terminal (tabs, better font). off: the old console window.
+es: el símbolo del sistema y powershell se abren en windows terminal (pestañas, mejor fuente). apagado: la consola antigua.
+fr: l'invite de commandes et powershell s'ouvrent dans windows terminal (onglets, meilleure police). désactivé : l'ancienne console.
+ar: موجه الأوامر وpowershell يفتحان في windows terminal (تبويبات وخط أفضل). إيقاف: نافذة الطرفية القديمة.
+
+en: connected
+es: conectado
+fr: connecté
+ar: متصل
+
+en: connected devices with an app: {0}.
+es: dispositivos conectados con app: {0}.
+fr: appareils connectés avec une appli : {0}.
+ar: أجهزة متصلة لها تطبيق: {0}.
+
+en: console
+es: consola
+fr: console
+ar: السجل
+
+en: control panel
+es: panel de control
+fr: panneau de configuration
+ar: لوحة التحكم
+
+en: copied
+es: copiado
+fr: copié
+ar: تم النسخ
+
+en: copied the start command.
+es: comando de inicio copiado.
+fr: commande de démarrage copiée.
+ar: تم نسخ أمر التشغيل.
+
+en: copies all drivers you installed (graphics, sound, network, chipset...) to a folder on the desktop. keep it for after a windows reset.
+es: copia todos los drivers que instalaste (gráficos, sonido, red, chipset...) a una carpeta en el escritorio. guárdala para después de reinstalar windows.
+fr: copie tous les pilotes installés (graphiques, son, réseau, chipset...) dans un dossier sur le bureau. garde-le pour après une réinitialisation de windows.
+ar: ينسخ كل التعريفات المثبتة (الرسوميات والصوت والشبكة والشرائح...) إلى مجلد على سطح المكتب. احتفظ به لما بعد إعادة ضبط ويندوز.
+
+en: copilot - disable
+es: copilot - desactivar
+fr: copilot - désactiver
+ar: copilot - تعطيل
+
+en: copy
+es: copiar
+fr: copier
+ar: نسخ
+
+en: copy the command that starts the toolkit
+es: copiar el comando que inicia la herramienta
+fr: copier la commande qui lance l'outil
+ar: نسخ الأمر الذي يشغّل الأداة
+
+en: could not open {0}: {1}
+es: no se pudo abrir {0}: {1}
+fr: impossible d'ouvrir {0} : {1}
+ar: تعذّر فتح {0}: {1}
+
+en: could not set the name (see console)
+es: no se pudo poner el nombre (mira la consola)
+fr: impossible de définir le nom (voir la console)
+ar: تعذّر تعيين الاسم (راجع السجل)
+
+en: cpu and power
+es: cpu y energía
+fr: cpu et alimentation
+ar: المعالج والطاقة
+
+en: cpu core parking
+es: aparcamiento de núcleos de cpu
+fr: mise en veille des cœurs cpu
+ar: إيقاف أنوية المعالج
+
+en: cpu, graphics, memory, drives and windows version, in the log.
+es: cpu, gráficos, memoria, discos y versión de windows, en el registro.
+fr: cpu, carte graphique, mémoire, disques et version de windows, dans le journal.
+ar: المعالج والرسوميات والذاكرة والأقراص وإصدار ويندوز، في السجل.
+
+en: cpu, power, games, network and background services.
+es: cpu, energía, juegos, red y servicios en segundo plano.
+fr: cpu, alimentation, jeux, réseau et services en arrière-plan.
+ar: المعالج والطاقة والألعاب والشبكة وخدمات الخلفية.
+
+en: crash reports are no longer sent to microsoft.
+es: los informes de errores ya no se envían a microsoft.
+fr: les rapports de plantage ne sont plus envoyés à microsoft.
+ar: لن تُرسل تقارير الأعطال إلى مايكروسوفت.
+
+en: create restore point
+es: crear punto de restauración
+fr: créer un point de restauration
+ar: إنشاء نقطة استعادة
+
+en: creator
+es: creador
+fr: créateur
+ar: صانع المحتوى
+
+en: crucial ssd health and firmware.
+es: salud y firmware de ssd crucial.
+fr: santé et firmware des ssd crucial.
+ar: سلامة وبرامج أقراص crucial ssd الثابتة.
+
+en: current
+es: actual
+fr: actuel
+ar: الحالي
+
+en: customize
+es: personalizar
+fr: personnaliser
+ar: التخصيص
+
+en: dark colors for windows and apps, instead of light.
+es: colores oscuros para windows y las apps, en vez de claros.
+fr: couleurs sombres pour windows et les applis, au lieu de claires.
+ar: ألوان داكنة لويندوز والتطبيقات بدلًا من الفاتحة.
+
+en: dark taskbar and start
+es: barra de tareas e inicio oscuros
+fr: barre des tâches et démarrer sombres
+ar: شريط مهام وقائمة ابدأ داكنان
+
+en: dark theme
+es: tema oscuro
+fr: thème sombre
+ar: السمة الداكنة
+
+en: data
+es: datos
+fr: données
+ar: البيانات
+
+en: debloat
+es: limpieza
+fr: nettoyage
+ar: التنظيف
+
+en: default
+es: predeterminado
+fr: par défaut
+ar: افتراضي
+
+en: delay
+es: retraso
+fr: délai
+ar: التأخير
+
+en: deletes crash dumps and error reports. they can take several gb after a blue screen.
+es: borra volcados de errores e informes. pueden ocupar varios gb tras una pantalla azul.
+fr: supprime les vidages mémoire et rapports d'erreurs. ils peuvent prendre plusieurs go après un écran bleu.
+ar: يحذف ملفات تفريغ الأعطال وتقارير الأخطاء. قد تشغل عدة جيجابايت بعد شاشة زرقاء.
+
+en: deletes directx, nvidia, amd and intel shader caches. fixes some game stutter or glitches after a driver update. games are a bit slower the first time after.
+es: borra las cachés de shaders de directx, nvidia, amd e intel. arregla tirones o fallos en juegos tras actualizar drivers. los juegos van algo más lentos la primera vez.
+fr: supprime les caches de shaders directx, nvidia, amd et intel. corrige des saccades ou bugs après une mise à jour de pilote. les jeux sont un peu plus lents la première fois.
+ar: يحذف ذاكرة المظللات لـ directx وnvidia وamd وintel. يصلح بعض التقطيع أو الأخطاء في الألعاب بعد تحديث التعريف. تكون الألعاب أبطأ قليلًا في المرة الأولى.
+
+en: deletes update files kept to share with other pcs.
+es: borra archivos de actualización guardados para compartir con otros pcs.
+fr: supprime les fichiers de mise à jour gardés pour d'autres pc.
+ar: يحذف ملفات التحديث المحفوظة لمشاركتها مع أجهزة أخرى.
+
+en: deletes windows update files that were already downloaded. windows downloads them again if it still needs them.
+es: borra archivos de windows update ya descargados. windows los vuelve a bajar si aún los necesita.
+fr: supprime les fichiers windows update déjà téléchargés. windows les retélécharge s'il en a encore besoin.
+ar: يحذف ملفات تحديث ويندوز المنزّلة. يعيد ويندوز تنزيلها إن احتاجها.
+
+en: deletes windows.old, the copy of your previous windows kept after a big update. often 10+ gb. you can no longer roll back.
+es: borra windows.old, la copia de tu windows anterior guardada tras una gran actualización. suele ocupar más de 10 gb. ya no podrás volver atrás.
+fr: supprime windows.old, la copie de ton ancien windows gardée après une grosse mise à jour. souvent plus de 10 go. tu ne pourras plus revenir en arrière.
+ar: يحذف windows.old، نسخة ويندوز السابقة المحفوظة بعد تحديث كبير. غالبًا أكثر من 10 جيجابايت. لن تتمكن من الرجوع.
+
+en: deletes windows.old. you can no longer go back to your previous windows version. continue?
+es: borra windows.old. ya no podrás volver a tu versión anterior de windows. ¿continuar?
+fr: supprime windows.old. tu ne pourras plus revenir à ta version précédente de windows. continuer ?
+ar: يحذف windows.old. لن تتمكن من العودة إلى إصدار ويندوز السابق. متابعة؟
+
+en: delivery optimization - disable
+es: optimización de distribución - desactivar
+fr: optimisation de distribution - désactiver
+ar: تحسين التسليم - تعطيل
+
+en: dell monitors: brightness, layouts and settings.
+es: monitores dell: brillo, diseños y ajustes.
+fr: écrans dell : luminosité, dispositions et réglages.
+ar: شاشات dell: السطوع والتخطيطات والإعدادات.
+
+en: design
+es: diseño
+fr: design
+ar: التصميم
+
+en: desktop
+es: sobremesa
+fr: fixe
+ar: مكتبي
+
+en: desktop widgets and skins.
+es: widgets y temas para el escritorio.
+fr: widgets et skins pour le bureau.
+ar: أدوات وأشكال لسطح المكتب.
+
+en: detailed sign-in messages
+es: mensajes detallados al iniciar sesión
+fr: messages de connexion détaillés
+ar: رسائل تسجيل دخول مفصّلة
+
+en: developer mode
+es: modo de desarrollador
+fr: mode développeur
+ar: وضع المطور
+
+en: device maker apps - block
+es: apps del fabricante - bloquear
+fr: applis du fabricant - bloquer
+ar: تطبيقات الشركة المصنعة - حظر
+
+en: device manager
+es: administrador de dispositivos
+fr: gestionnaire de périphériques
+ar: إدارة الأجهزة
+
+en: discord with vencord mods built in.
+es: discord con los mods de vencord incluidos.
+fr: discord avec les mods vencord intégrés.
+ar: discord مع إضافات vencord المدمجة.
+
+en: disk
+es: disco
+fr: disque
+ar: القرص
+
+en: disk cleanup
+es: liberador de espacio
+fr: nettoyage de disque
+ar: تنظيف القرص
+
+en: disk cleanup - run
+es: liberador de espacio - ejecutar
+fr: nettoyage de disque - lancer
+ar: تنظيف القرص - تشغيل
+
+en: disk management
+es: administración de discos
+fr: gestion des disques
+ar: إدارة الأقراص
+
+en: display and games
+es: pantalla y juegos
+fr: affichage et jeux
+ar: العرض والألعاب
+
+en: display driver uninstaller: fully removes a graphics driver.
+es: display driver uninstaller: quita por completo un driver de gráficos.
+fr: display driver uninstaller : supprime complètement un pilote graphique.
+ar: display driver uninstaller: يزيل تعريف الرسوميات بالكامل.
+
+en: documents
+es: documentos
+fr: documents
+ar: المستندات
+
+en: done
+es: hecho
+fr: terminé
+ar: تم
+
+en: done: {0}
+es: hecho: {0}
+fr: terminé : {0}
+ar: تم: {0}
+
+en: download videos from the command line.
+es: descarga vídeos desde la línea de comandos.
+fr: télécharge des vidéos en ligne de commande.
+ar: تنزيل الفيديو من سطر الأوامر.
+
+en: downloads and turns on .net framework 3.5 from windows update. continue?
+es: descarga y activa .net framework 3.5 desde windows update. ¿continuar?
+fr: télécharge et active .net framework 3.5 depuis windows update. continuer ?
+ar: ينزّل ويشغّل .net framework 3.5 من تحديث ويندوز. متابعة؟
+
+en: downloads app installer (winget) from microsoft's github and installs it. continue?
+es: descarga app installer (winget) del github de microsoft y lo instala. ¿continuar?
+fr: télécharge app installer (winget) depuis le github de microsoft et l'installe. continuer ?
+ar: ينزّل app installer (winget) من github مايكروسوفت ويثبّته. متابعة؟
+
+en: drag a window to an edge or corner to fill half or a quarter of the screen.
+es: arrastra una ventana a un borde o esquina para llenar media o un cuarto de pantalla.
+fr: fais glisser une fenêtre vers un bord ou un coin pour remplir la moitié ou un quart de l'écran.
+ar: اسحب نافذة إلى حافة أو زاوية لتملأ نصف الشاشة أو ربعها.
+
+en: driver updates - disable
+es: actualizaciones de drivers - desactivar
+fr: mises à jour des pilotes - désactiver
+ar: تحديثات التعريفات - تعطيل
+
+en: drivers
+es: drivers
+fr: pilotes
+ar: التعريفات
+
+en: drivers and bios updates for dell pcs.
+es: drivers y actualizaciones de bios para pcs dell.
+fr: pilotes et mises à jour bios pour les pc dell.
+ar: تعريفات وتحديثات bios لأجهزة dell.
+
+en: drop shadows for desktop icon labels
+es: sombras en los nombres de iconos del escritorio
+fr: ombres sous les noms des icônes du bureau
+ar: ظلال لأسماء أيقونات سطح المكتب
+
+en: drop-down lists slide open.
+es: las listas desplegables se abren deslizando.
+fr: les listes déroulantes s'ouvrent en glissant.
+ar: القوائم المنسدلة تنفتح بانزلاق.
+
+en: e-book library and converter.
+es: biblioteca y conversor de libros electrónicos.
+fr: bibliothèque et convertisseur de livres numériques.
+ar: مكتبة ومحوّل للكتب الإلكترونية.
+
+en: each button runs one fix. open the console to see what happened.
+es: cada botón ejecuta un arreglo. abre la consola para ver qué pasó.
+fr: chaque bouton lance une réparation. ouvre la console pour voir ce qui s'est passé.
+ar: كل زر يشغّل إصلاحًا واحدًا. افتح السجل لترى ما حدث.
+
+en: edge - debloat
+es: edge - limpiar
+fr: edge - nettoyer
+ar: edge - تنظيف
+
+en: edge in background - disable
+es: edge en segundo plano - desactivar
+fr: edge en arrière-plan - désactiver
+ar: edge في الخلفية - تعطيل
+
+en: edge stops running after you close it and stops preloading at startup.
+es: edge deja de funcionar al cerrarlo y no se precarga al iniciar.
+fr: edge s'arrête quand tu le fermes et ne se précharge plus au démarrage.
+ar: يتوقف edge عن العمل بعد إغلاقه ولا يُحمَّل مسبقًا عند بدء التشغيل.
+
+en: edge: no first-run screens, shopping popups, sidebar, rewards, follow buttons or suggestions, and no usage data. edge will say "managed by your organization".
+es: edge: sin pantallas de primer uso, ventanas de compras, barra lateral, rewards, botones de seguir ni sugerencias, y sin datos de uso. edge dirá "administrado por tu organización".
+fr: edge : sans écrans de premier lancement, popups shopping, barre latérale, rewards, boutons suivre ni suggestions, et sans données d'usage. edge affichera "géré par votre organisation".
+ar: edge: بلا شاشات التشغيل الأول ولا نوافذ التسوق ولا الشريط الجانبي ولا المكافآت ولا أزرار المتابعة أو الاقتراحات، ولا بيانات استخدام. سيظهر في edge "تتم إدارته من قبل مؤسستك".
+
+en: edition
+es: edición
+fr: édition
+ar: الإصدار
+
+en: effects
+es: efectos
+fr: effets
+ar: التأثيرات
+
+en: effects off except smooth fonts and thumbnails. full cpu speed.
+es: efectos apagados salvo fuentes suavizadas y miniaturas. cpu a toda velocidad.
+fr: effets désactivés sauf polices lissées et miniatures. cpu à pleine vitesse.
+ar: إيقاف التأثيرات عدا تنعيم الخطوط والصور المصغرة. المعالج بكامل سرعته.
+
+en: elgato key lights.
+es: luces elgato key light.
+fr: lampes elgato key light.
+ar: أضواء elgato key light.
+
+en: email on sign-in screen
+es: correo en la pantalla de inicio de sesión
+fr: e-mail sur l'écran de connexion
+ar: البريد في شاشة تسجيل الدخول
+
+en: empties the cache of chrome, edge, brave and firefox. keeps passwords, history and sign-ins. close the browsers first: open ones are skipped.
+es: vacía la caché de chrome, edge, brave y firefox. conserva contraseñas, historial y sesiones. cierra los navegadores antes: los abiertos se omiten.
+fr: vide le cache de chrome, edge, brave et firefox. garde mots de passe, historique et connexions. ferme les navigateurs d'abord : ceux ouverts sont ignorés.
+ar: يفرّغ ذاكرة chrome وedge وbrave وfirefox المؤقتة. يحتفظ بكلمات المرور والسجل وتسجيلات الدخول. أغلق المتصفحات أولًا: المفتوحة تُتخطى.
+
+en: empties the temp folders and the recycle bin.
+es: vacía las carpetas temporales y la papelera.
+fr: vide les dossiers temporaires et la corbeille.
+ar: يفرّغ المجلدات المؤقتة وسلة المحذوفات.
+
+en: empties the temp folders.
+es: vacía las carpetas temporales.
+fr: vide les dossiers temporaires.
+ar: يفرّغ المجلدات المؤقتة.
+
+en: enable peek
+es: activar vistazo
+fr: activer l'aperçu
+ar: تفعيل النظرة الخاطفة
+
+en: end task on right-click
+es: finalizar tarea con clic derecho
+fr: fin de tâche au clic droit
+ar: إنهاء المهمة بالنقر الأيمن
+
+en: enterprise
+es: empresa
+fr: entreprise
+ar: المؤسسات
+
+en: enterprise policies
+es: directivas de empresa
+fr: stratégies d'entreprise
+ar: سياسات المؤسسات
+
+en: epic, gog and amazon games in one launcher.
+es: juegos de epic, gog y amazon en un solo lanzador.
+fr: jeux epic, gog et amazon dans un seul lanceur.
+ar: ألعاب epic وgog وamazon في مشغّل واحد.
+
+en: error reporting - disable
+es: informe de errores - desactivar
+fr: rapport d'erreurs - désactiver
+ar: الإبلاغ عن الأخطاء - تعطيل
+
+en: essential tweaks
+es: ajustes esenciales
+fr: réglages essentiels
+ar: التعديلات الأساسية
+
+en: event viewer
+es: visor de eventos
+fr: observateur d'événements
+ar: عارض الأحداث
+
+en: every effect on, like a new windows install.
+es: todos los efectos activados, como un windows recién instalado.
+fr: tous les effets activés, comme un windows tout neuf.
+ar: كل التأثيرات مفعّلة، مثل ويندوز مثبت حديثًا.
+
+en: every hidden nvidia driver setting, per game.
+es: todos los ajustes ocultos del driver nvidia, por juego.
+fr: tous les réglages cachés du pilote nvidia, par jeu.
+ar: كل إعدادات تعريف nvidia المخفية، لكل لعبة.
+
+en: every window gets its own button with its name.
+es: cada ventana tiene su propio botón con su nombre.
+fr: chaque fenêtre a son propre bouton avec son nom.
+ar: كل نافذة لها زرها الخاص باسمها.
+
+en: everything
+es: todo
+fr: tout
+ar: كل شيء
+
+en: everything that is installed except the basics: calculator, camera, notepad, paint, photos, snipping tool, media player, quick assist and xbox sign-in.
+es: todo lo instalado salvo lo básico: calculadora, cámara, bloc de notas, paint, fotos, recortes, reproductor multimedia, asistencia rápida e inicio de sesión de xbox.
+fr: tout ce qui est installé sauf l'essentiel : calculatrice, caméra, bloc-notes, paint, photos, outil capture, lecteur multimédia, assistance rapide et connexion xbox.
+ar: كل ما هو مثبت عدا الأساسيات: الحاسبة والكاميرا والمفكرة والرسام والصور وأداة القطع ومشغل الوسائط والمساعدة السريعة وتسجيل دخول إكس بوكس.
+
+en: everything that starts with windows.
+es: todo lo que arranca con windows.
+fr: tout ce qui démarre avec windows.
+ar: كل ما يبدأ مع ويندوز.
+
+en: everything the toolkit changed is saved first, so you can put it all back, even after closing the toolkit.
+es: todo lo que cambia la herramienta se guarda antes, para poder restaurarlo, incluso tras cerrarla.
+fr: tout ce que l'outil change est enregistré avant, pour tout remettre, même après l'avoir fermé.
+ar: كل ما تغيّره الأداة يُحفظ أولًا، لتتمكن من إرجاعه كله حتى بعد إغلاقها.
+
+en: expand all groups
+es: expandir todos los grupos
+fr: développer tous les groupes
+ar: توسيع كل المجموعات
+
+en: explorer
+es: explorador
+fr: explorateur
+ar: المستكشف
+
+en: explorer compact view
+es: vista compacta del explorador
+fr: vue compacte de l'explorateur
+ar: العرض المضغوط في المستكشف
+
+en: explorer gallery - remove
+es: galería del explorador - quitar
+fr: galerie de l'explorateur - supprimer
+ar: معرض المستكشف - إزالة
+
+en: explorer home - remove
+es: inicio del explorador - quitar
+fr: accueil de l'explorateur - supprimer
+ar: الصفحة الرئيسية في المستكشف - إزالة
+
+en: explorer opens to this pc
+es: el explorador abre en este equipo
+fr: l'explorateur s'ouvre sur ce pc
+ar: المستكشف يفتح على هذا الكمبيوتر
+
+en: explorer restart
+es: reinicio del explorador
+fr: redémarrage de l'explorateur
+ar: إعادة تشغيل المستكشف
+
+en: explorer restarted.
+es: explorador reiniciado.
+fr: explorateur redémarré.
+ar: تمت إعادة تشغيل المستكشف.
+
+en: fade or slide menus into view
+es: menús con fundido o deslizamiento
+fr: menus en fondu ou glissement
+ar: ظهور القوائم بتلاشٍ أو انزلاق
+
+en: fade or slide tooltips into view
+es: información sobre herramientas con fundido o deslizamiento
+fr: info-bulles en fondu ou glissement
+ar: ظهور التلميحات بتلاشٍ أو انزلاق
+
+en: fade out menu items after clicking
+es: desvanecer elementos de menú tras hacer clic
+fr: estomper les éléments de menu après le clic
+ar: تلاشي عناصر القائمة بعد النقر
+
+en: FAIL  {0}: {1}
+es: ERROR  {0}: {1}
+fr: ÉCHEC  {0} : {1}
+ar: فشل  {0}: {1}
+
+en: FAIL  name: {0}
+es: ERROR  nombre: {0}
+fr: ÉCHEC  nom : {0}
+ar: فشل  الاسم: {0}
+
+en: FAIL  name: type a name first.
+es: ERROR  nombre: escribe un nombre primero.
+fr: ÉCHEC  nom : tape d'abord un nom.
+ar: فشل  الاسم: اكتب اسمًا أولًا.
+
+en: family
+es: familia
+fr: famille
+ar: العائلة
+
+en: fast search bar for apps and files (alt+space).
+es: barra de búsqueda rápida de apps y archivos (alt+espacio).
+fr: barre de recherche rapide d'applis et fichiers (alt+espace).
+ar: شريط بحث سريع للتطبيقات والملفات (alt+space).
+
+en: fast startup - disable
+es: inicio rápido - desactivar
+fr: démarrage rapide - désactiver
+ar: بدء التشغيل السريع - تعطيل
+
+en: faster file copying with pause and resume.
+es: copia de archivos más rápida con pausa y reanudación.
+fr: copie de fichiers plus rapide avec pause et reprise.
+ar: نسخ أسرع للملفات مع الإيقاف المؤقت والاستئناف.
+
+en: faster menus
+es: menús más rápidos
+fr: menus plus rapides
+ar: قوائم أسرع
+
+en: feedback hub
+es: centro de opiniones
+fr: hub de commentaires
+ar: مركز الملاحظات
+
+en: feedback requests - disable
+es: solicitudes de opinión - desactivar
+fr: demandes de commentaires - désactiver
+ar: طلبات الملاحظات - تعطيل
+
+en: file explorer
+es: explorador de archivos
+fr: explorateur de fichiers
+ar: مستكشف الملفات
+
+en: file explorer opens on your drives instead of home.
+es: el explorador abre en tus discos en vez de en inicio.
+fr: l'explorateur s'ouvre sur tes disques au lieu de l'accueil.
+ar: يفتح المستكشف على أقراصك بدلًا من الصفحة الرئيسية.
+
+en: file explorer shows previews of pictures and videos. off shows only icons (faster in big folders).
+es: el explorador muestra vistas previas de imágenes y vídeos. apagado solo muestra iconos (más rápido en carpetas grandes).
+fr: l'explorateur montre des aperçus des images et vidéos. désactivé : seulement des icônes (plus rapide dans les gros dossiers).
+ar: يعرض المستكشف معاينات للصور والفيديو. الإيقاف يعرض الأيقونات فقط (أسرع في المجلدات الكبيرة).
+
+en: file explorer stops guessing if a folder is music, pictures or videos, so big folders open faster.
+es: el explorador deja de adivinar si una carpeta es música, imágenes o vídeos, así las carpetas grandes abren más rápido.
+fr: l'explorateur ne devine plus si un dossier contient musique, images ou vidéos, donc les gros dossiers s'ouvrent plus vite.
+ar: يتوقف المستكشف عن تخمين نوع المجلد (موسيقى أو صور أو فيديو)، فتفتح المجلدات الكبيرة أسرع.
+
+en: file extensions
+es: extensiones de archivo
+fr: extensions de fichiers
+ar: امتدادات الملفات
+
+en: finding installed apps
+es: buscando apps instaladas
+fr: recherche des applis installées
+ar: جارٍ البحث عن التطبيقات المثبتة
+
+en: finds any file on your pc instantly.
+es: encuentra cualquier archivo del pc al instante.
+fr: trouve n'importe quel fichier du pc instantanément.
+ar: يجد أي ملف على جهازك فورًا.
+
+en: finds devices with a problem (the yellow mark in device manager), rescans them and restarts them, then checks again.
+es: busca dispositivos con problemas (la marca amarilla del administrador de dispositivos), los vuelve a detectar y reinicia, y comprueba de nuevo.
+fr: trouve les périphériques en erreur (le symbole jaune du gestionnaire de périphériques), les redétecte et les redémarre, puis revérifie.
+ar: يجد الأجهزة التي بها مشكلة (العلامة الصفراء في إدارة الأجهزة)، يعيد فحصها وتشغيلها، ثم يتحقق مرة أخرى.
+
+en: finds intel graphics, wifi and chipset drivers. not in winget: opens intel's page.
+es: busca drivers intel de gráficos, wifi y chipset. no está en winget: abre la página de intel.
+fr: trouve les pilotes intel graphiques, wifi et chipset. pas dans winget : ouvre la page d'intel.
+ar: يجد تعريفات intel للرسوميات والواي فاي والشرائح. غير موجود في winget: يفتح صفحة intel.
+
+en: finds missing and newer drivers on windows update (microsoft's official source) and installs them.
+es: busca drivers que faltan o más nuevos en windows update (la fuente oficial de microsoft) y los instala.
+fr: trouve les pilotes manquants et plus récents sur windows update (la source officielle de microsoft) et les installe.
+ar: يجد التعريفات الناقصة والأحدث عبر تحديث ويندوز (مصدر مايكروسوفت الرسمي) ويثبّتها.
+
+en: finished.
+es: terminado.
+fr: terminé.
+ar: انتهى.
+
+en: fix disk errors at restart
+es: reparar errores de disco al reiniciar
+fr: réparer les erreurs du disque au redémarrage
+ar: إصلاح أخطاء القرص عند إعادة التشغيل
+
+en: fix problem devices
+es: arreglar dispositivos con problemas
+fr: réparer les périphériques en erreur
+ar: إصلاح الأجهزة التي بها مشاكل
+
+en: fixes
+es: arreglos
+fr: réparations
+ar: الإصلاحات
+
+en: fixes a frozen taskbar, start menu or file explorer.
+es: arregla una barra de tareas, menú inicio o explorador congelados.
+fr: répare une barre des tâches, un menu démarrer ou un explorateur figés.
+ar: يصلح تجمّد شريط المهام أو قائمة ابدأ أو المستكشف.
+
+en: fixes some slow connections. needs a restart.
+es: arregla algunas conexiones lentas. requiere reiniciar.
+fr: corrige certaines connexions lentes. redémarrage requis.
+ar: يصلح بعض الاتصالات البطيئة. يتطلب إعادة التشغيل.
+
+en: flush dns
+es: vaciar dns
+fr: vider le dns
+ar: مسح ذاكرة dns
+
+en: folder type detection - disable
+es: detección de tipo de carpeta - desactivar
+fr: détection du type de dossier - désactiver
+ar: كشف نوع المجلد - تعطيل
+
+en: for a website that will not load or loads an old version. no restart needed.
+es: para una web que no carga o carga una versión antigua. sin reiniciar.
+fr: pour un site qui ne charge pas ou affiche une ancienne version. sans redémarrage.
+ar: لموقع لا يفتح أو يفتح نسخة قديمة. لا يحتاج إعادة تشغيل.
+
+en: for blank, wrong or old icons. the taskbar restarts.
+es: para iconos en blanco, erróneos o viejos. la barra de tareas se reinicia.
+fr: pour des icônes vides, fausses ou anciennes. la barre des tâches redémarre.
+ar: للأيقونات الفارغة أو الخاطئة أو القديمة. يُعاد تشغيل شريط المهام.
+
+en: for every user
+es: para cada usuario
+fr: pour chaque utilisateur
+ar: لكل مستخدم
+
+en: for no internet, slow dns or "can't connect" errors. needs a restart.
+es: para sin internet, dns lento o errores de "no se puede conectar". requiere reiniciar.
+fr: pour pas d'internet, un dns lent ou des erreurs "connexion impossible". redémarrage requis.
+ar: لانقطاع الإنترنت أو بطء dns أو أخطاء "تعذّر الاتصال". يتطلب إعادة التشغيل.
+
+en: for orange-dot switches: restarts the taskbar and file explorer so the change shows.
+es: para interruptores con punto naranja: reinicia la barra de tareas y el explorador para que se vea el cambio.
+fr: pour les interrupteurs à point orange : redémarre la barre des tâches et l'explorateur pour voir le changement.
+ar: للمفاتيح ذات النقطة البرتقالية: يعيد تشغيل شريط المهام والمستكشف ليظهر التغيير.
+
+en: for updates stuck downloading or failing to install.
+es: para actualizaciones atascadas al descargar o que fallan al instalar.
+fr: pour les mises à jour bloquées au téléchargement ou qui échouent.
+ar: للتحديثات العالقة في التنزيل أو التي تفشل في التثبيت.
+
+en: for you
+es: para ti
+fr: pour toi
+ar: لك
+
+en: found: {0}
+es: encontrado: {0}
+fr: trouvé : {0}
+ar: تم العثور على: {0}
+
+en: fps and frame time overlay for any gpu.
+es: superposición de fps y tiempo de fotograma para cualquier gpu.
+fr: affichage fps et temps d'image pour toute carte graphique.
+ar: عرض الإطارات وزمن الإطار فوق الشاشة لأي بطاقة رسوميات.
+
+en: frees disk space the size of your ram. not for laptops.
+es: libera espacio en disco del tamaño de tu ram. no para portátiles.
+fr: libère de l'espace disque de la taille de ta ram. pas pour les portables.
+ar: يحرر مساحة على القرص بحجم ذاكرتك. ليس للحواسيب المحمولة.
+
+en: from the microsoft store.
+es: desde microsoft store.
+fr: depuis le microsoft store.
+ar: من متجر مايكروسوفت.
+
+en: full
+es: completo
+fr: complet
+ar: كامل
+
+en: full cpu speed when plugged in
+es: cpu a toda velocidad enchufado
+fr: cpu à pleine vitesse sur secteur
+ar: سرعة المعالج الكاملة عند التوصيل بالكهرباء
+
+en: full path in title bar
+es: ruta completa en la barra de título
+fr: chemin complet dans la barre de titre
+ar: المسار الكامل في شريط العنوان
+
+en: fullscreen optimizations
+es: optimizaciones de pantalla completa
+fr: optimisations plein écran
+ar: تحسينات ملء الشاشة
+
+en: game
+es: juego
+fr: jeu
+ar: اللعب
+
+en: game bar records the last minutes of play all the time. costs some fps.
+es: la barra de juego graba siempre los últimos minutos. cuesta algunos fps.
+fr: la game bar enregistre en continu les dernières minutes de jeu. coûte quelques fps.
+ar: شريط الألعاب يسجّل آخر دقائق اللعب طوال الوقت. يكلّف بعض الإطارات.
+
+en: game mode
+es: modo de juego
+fr: mode jeu
+ar: وضع الألعاب
+
+en: game priority boost
+es: prioridad para juegos
+fr: priorité aux jeux
+ar: أولوية الألعاب
+
+en: game stream host for moonlight.
+es: servidor de streaming de juegos para moonlight.
+fr: hôte de streaming de jeux pour moonlight.
+ar: مضيف بث الألعاب لـ moonlight.
+
+en: games
+es: juegos
+fr: jeux
+ar: الألعاب
+
+en: games get more cpu and gpu time than background tasks, and windows keeps less cpu in reserve.
+es: los juegos reciben más tiempo de cpu y gpu que las tareas en segundo plano, y windows reserva menos cpu.
+fr: les jeux ont plus de temps cpu et gpu que les tâches de fond, et windows garde moins de cpu en réserve.
+ar: تحصل الألعاب على وقت معالج ورسوميات أكثر من مهام الخلفية، ويحتفظ ويندوز باحتياطي أقل من المعالج.
+
+en: gaming
+es: juegos
+fr: jeu
+ar: الألعاب
+
+en: get help
+es: obtener ayuda
+fr: obtenir de l'aide
+ar: الحصول على المساعدة
+
+en: getting {0} portable
+es: descargando {0} portátil
+fr: récupération de {0} portable
+ar: جارٍ جلب {0} المحمول
+
+en: getting {0} portable apps
+es: descargando {0} apps portátiles
+fr: récupération de {0} applis portables
+ar: جارٍ جلب {0} تطبيقات محمولة
+
+en: gives back the ~7 gb windows keeps for updates. big updates may need free space.
+es: recupera los ~7 gb que windows reserva para actualizaciones. las grandes actualizaciones pueden necesitar espacio libre.
+fr: récupère les ~7 go que windows garde pour les mises à jour. les grosses mises à jour peuvent demander de l'espace.
+ar: يستعيد نحو 7 جيجابايت يحجزها ويندوز للتحديثات. قد تحتاج التحديثات الكبيرة مساحة فارغة.
+
+en: go
+es: ir
+fr: aller
+ar: اذهب
+
+en: gpu overclock, fan curves and fps overlay. winget only has a mirror copy: opens msi's official page.
+es: overclock de gpu, curvas de ventilador y fps en pantalla. winget solo tiene una copia espejo: abre la página oficial de msi.
+fr: overclocking gpu, courbes de ventilateur et fps à l'écran. winget n'a qu'une copie miroir : ouvre la page officielle de msi.
+ar: رفع تردد الرسوميات ومنحنيات المراوح وعرض الإطارات. winget لديه نسخة مرآة فقط: يفتح صفحة msi الرسمية.
+
+en: graphics
+es: gráficos
+fr: carte graphique
+ar: الرسوميات
+
+en: g-sync / freesync for games that do not turn it on themselves.
+es: g-sync / freesync para juegos que no lo activan solos.
+fr: g-sync / freesync pour les jeux qui ne l'activent pas eux-mêmes.
+ar: g-sync / freesync للألعاب التي لا تفعّله بنفسها.
+
+en: hardware
+es: hardware
+fr: matériel
+ar: العتاد
+
+en: hardware gpu scheduling
+es: programación de gpu por hardware
+fr: planification gpu matérielle
+ar: جدولة الرسوميات بالعتاد
+
+en: hibernate in power menu
+es: hibernar en el menú de apagado
+fr: veille prolongée dans le menu marche/arrêt
+ar: الإسبات في قائمة الطاقة
+
+en: hibernation - disable
+es: hibernación - desactivar
+fr: veille prolongée - désactiver
+ar: الإسبات - تعطيل
+
+en: hidden files
+es: archivos ocultos
+fr: fichiers cachés
+ar: الملفات المخفية
+
+en: hide
+es: ocultar
+fr: masquer
+ar: إخفاء
+
+en: hides apps and settings for hardware you do not have, like nvidia apps on an amd pc. turn off to see everything.
+es: oculta apps y ajustes de hardware que no tienes, como apps de nvidia en un pc amd. apágalo para verlo todo.
+fr: masque les applis et réglages pour le matériel que tu n'as pas, comme les applis nvidia sur un pc amd. désactive pour tout voir.
+ar: يخفي التطبيقات والإعدادات لعتاد لا تملكه، مثل تطبيقات nvidia على جهاز amd. أوقفه لترى كل شيء.
+
+en: high perf
+es: alto rend.
+fr: haute perf.
+ar: أداء عالٍ
+
+en: high performance
+es: alto rendimiento
+fr: hautes performances
+ar: أداء عالٍ
+
+en: high performance and ultimate keep the cpu at full speed. not for laptops on battery.
+es: alto rendimiento y máximo mantienen la cpu a toda velocidad. no para portátiles con batería.
+fr: hautes performances et ultimate gardent le cpu à pleine vitesse. pas pour les portables sur batterie.
+ar: الأداء العالي والأقصى يبقيان المعالج بكامل سرعته. ليس للحواسيب المحمولة على البطارية.
+
+en: hint
+es: pista
+fr: astuce
+ar: تلميح
+
+en: hold
+es: mantener
+fr: maintenir
+ar: اضغط مطولًا
+
+en: hold "undo all" to put everything back. removed apps come back from debloat > reinstall.
+es: mantén "deshacer todo" para restaurarlo todo. las apps quitadas vuelven desde limpieza > reinstalar.
+fr: maintiens "tout annuler" pour tout remettre. les applis supprimées reviennent via nettoyage > réinstaller.
+ar: اضغط مطولًا على "تراجع عن الكل" لإرجاع كل شيء. التطبيقات المحذوفة تعود من التنظيف > إعادة التثبيت.
+
+en: hold to apply
+es: mantén para aplicar
+fr: maintiens pour appliquer
+ar: اضغط مطولًا للتطبيق
+
+en: hold to install
+es: mantén para instalar
+fr: maintiens pour installer
+ar: اضغط مطولًا للتثبيت
+
+en: hold to reinstall
+es: mantén para reinstalar
+fr: maintiens pour réinstaller
+ar: اضغط مطولًا لإعادة التثبيت
+
+en: hold to remove
+es: mantén para quitar
+fr: maintiens pour supprimer
+ar: اضغط مطولًا للإزالة
+
+en: hold to remove all junk
+es: mantén para quitar toda la basura
+fr: maintiens pour tout nettoyer
+ar: اضغط مطولًا لإزالة كل التطبيقات غير المرغوبة
+
+en: hold to run
+es: mantén para ejecutar
+fr: maintiens pour lancer
+ar: اضغط مطولًا للتشغيل
+
+en: hold to run tweaks
+es: mantén para aplicar ajustes
+fr: maintiens pour lancer les réglages
+ar: اضغط مطولًا لتشغيل التعديلات
+
+en: hold to undo all
+es: mantén para deshacer todo
+fr: maintiens pour tout annuler
+ar: اضغط مطولًا للتراجع عن الكل
+
+en: hold to uninstall
+es: mantén para desinstalar
+fr: maintiens pour désinstaller
+ar: اضغط مطولًا لإلغاء التثبيت
+
+en: hold to update
+es: mantén para actualizar
+fr: maintiens pour mettre à jour
+ar: اضغط مطولًا للتحديث
+
+en: hp omen pcs and laptops. from the microsoft store.
+es: pcs y portátiles hp omen. desde microsoft store.
+fr: pc et portables hp omen. depuis le microsoft store.
+ar: أجهزة وحواسيب hp omen. من متجر مايكروسوفت.
+
+en: hundreds of privacy switches for windows.
+es: cientos de interruptores de privacidad para windows.
+fr: des centaines de réglages de confidentialité pour windows.
+ar: مئات مفاتيح الخصوصية لويندوز.
+
+en: hyper-v - turn on
+es: hyper-v - activar
+fr: hyper-v - activer
+ar: hyper-v - تشغيل
+
+en: info and safety
+es: información y seguridad
+fr: infos et sécurité
+ar: المعلومات والأمان
+
+en: inking and typing data - disable
+es: datos de escritura a mano y tecleo - desactivar
+fr: données d'écriture manuscrite et de saisie - désactiver
+ar: بيانات الكتابة اليدوية والطباعة - تعطيل
+
+en: install
+es: instalar
+fr: installer
+ar: تثبيت
+
+en: install {0}
+es: instalar {0}
+fr: installer {0}
+ar: تثبيت {0}
+
+en: install apps
+es: instalar apps
+fr: installer des applis
+ar: تثبيت التطبيقات
+
+en: install basic apps
+es: instalar apps básicas
+fr: installer les applis de base
+ar: تثبيت التطبيقات الأساسية
+
+en: install microsoft store
+es: instalar microsoft store
+fr: installer le microsoft store
+ar: تثبيت متجر مايكروسوفت
+
+en: install missing drivers
+es: instalar drivers que faltan
+fr: installer les pilotes manquants
+ar: تثبيت التعريفات الناقصة
+
+en: install or update
+es: instalar o actualizar
+fr: installer ou mettre à jour
+ar: تثبيت أو تحديث
+
+en: install winget
+es: instalar winget
+fr: installer winget
+ar: تثبيت winget
+
+en: installed
+es: instalada
+fr: installée
+ar: مثبت
+
+en: installed: {0}. newer version: {1}. pick update to get it.
+es: instalada: {0}. versión nueva: {1}. elige actualizar para obtenerla.
+fr: installée : {0}. nouvelle version : {1}. choisis mettre à jour pour l'avoir.
+ar: المثبت: {0}. إصدار أحدث: {1}. اختر التحديث للحصول عليه.
+
+en: installed: {0}. no newer version found.
+es: instalada: {0}. no hay versión más nueva.
+fr: installée : {0}. pas de version plus récente.
+ar: المثبت: {0}. لا يوجد إصدار أحدث.
+
+en: installer
+es: instalador
+fr: installeur
+ar: المثبّت
+
+en: installer *
+es: instalador *
+fr: installeur *
+ar: المثبّت *
+
+en: installing
+es: instalando
+fr: installation
+ar: جارٍ التثبيت
+
+en: installing / updating {0} apps with {1}
+es: instalando / actualizando {0} apps con {1}
+fr: installation / mise à jour de {0} applis avec {1}
+ar: جارٍ تثبيت / تحديث {0} تطبيقات باستخدام {1}
+
+en: installing {0} apps from the microsoft store
+es: instalando {0} apps desde microsoft store
+fr: installation de {0} applis depuis le microsoft store
+ar: جارٍ تثبيت {0} تطبيقات من متجر مايكروسوفت
+
+en: installs drivers back from a backup folder. pick the folder when asked.
+es: reinstala drivers desde una carpeta de copia. elige la carpeta cuando se pida.
+fr: réinstalle les pilotes depuis un dossier de sauvegarde. choisis le dossier quand demandé.
+ar: يعيد تثبيت التعريفات من مجلد النسخة الاحتياطية. اختر المجلد عند الطلب.
+
+en: installs the microsoft store from microsoft (wsreset -i) and removes policies that block it. continue?
+es: instala microsoft store desde microsoft (wsreset -i) y quita directivas que la bloquean. ¿continuar?
+fr: installe le microsoft store depuis microsoft (wsreset -i) et supprime les stratégies qui le bloquent. continuer ?
+ar: يثبّت متجر مايكروسوفت من مايكروسوفت (wsreset -i) ويزيل السياسات التي تحظره. متابعة؟
+
+en: installs the missing basic apps (calculator, photos, notepad, terminal, media player, snipping tool, camera, sticky notes, paint) from the microsoft store. continue?
+es: instala las apps básicas que faltan (calculadora, fotos, bloc de notas, terminal, reproductor multimedia, recortes, cámara, notas rápidas, paint) desde microsoft store. ¿continuar?
+fr: installe les applis de base manquantes (calculatrice, photos, bloc-notes, terminal, lecteur multimédia, outil capture, caméra, pense-bêtes, paint) depuis le microsoft store. continuer ?
+ar: يثبّت التطبيقات الأساسية الناقصة (الحاسبة والصور والمفكرة والطرفية ومشغل الوسائط وأداة القطع والكاميرا والملاحظات اللاصقة والرسام) من متجر مايكروسوفت. متابعة؟
+
+en: installs the nvidia driver without the extras.
+es: instala el driver de nvidia sin extras.
+fr: installe le pilote nvidia sans les extras.
+ar: يثبّت تعريف nvidia بدون الإضافات.
+
+en: installs the selected apps. press and hold for 2 seconds.
+es: instala las apps seleccionadas. mantén pulsado 2 segundos.
+fr: installe les applis sélectionnées. maintiens appuyé 2 secondes.
+ar: يثبّت التطبيقات المحددة. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: instant
+es: al instante
+fr: immédiat
+ar: فوري
+
+en: intel lms (vpro) - disable
+es: intel lms (vpro) - desactivar
+fr: intel lms (vpro) - désactiver
+ar: intel lms (vpro) - تعطيل
+
+en: ipv4 over ipv6 - prefer
+es: ipv4 sobre ipv6 - preferir
+fr: ipv4 plutôt qu'ipv6 - préférer
+ar: تفضيل ipv4 على ipv6
+
+en: ipv6 - disable
+es: ipv6 - desactivar
+fr: ipv6 - désactiver
+ar: ipv6 - تعطيل
+
+en: item
+es: elemento
+fr: élément
+ar: عنصر
+
+en: junk apps selected: also stopping windows from installing them again.
+es: apps basura seleccionadas: también se impide que windows las vuelva a instalar.
+fr: applis inutiles sélectionnées : windows ne pourra plus les réinstaller.
+ar: تم تحديد تطبيقات غير مرغوبة: سيُمنع ويندوز أيضًا من إعادة تثبيتها.
+
+en: keep holding 2 sec
+es: mantén 2 s
+fr: maintiens 2 s
+ar: استمر بالضغط ثانيتين
+
+en: keep holding...
+es: sigue pulsando...
+fr: continue d'appuyer...
+ar: استمر بالضغط...
+
+en: keeps taskbar previews in memory so they show faster. uses a little more memory.
+es: guarda las vistas previas de la barra de tareas en memoria para que salgan más rápido. usa algo más de memoria.
+fr: garde les aperçus de la barre des tâches en mémoire pour qu'ils s'affichent plus vite. utilise un peu plus de mémoire.
+ar: يحفظ معاينات شريط المهام في الذاكرة لتظهر أسرع. يستهلك ذاكرة أكثر قليلًا.
+
+en: laptop
+es: portátil
+fr: portable
+ar: محمول
+
+en: laptops: battery wear and use over time. saved on the desktop and opened.
+es: portátiles: desgaste y uso de la batería con el tiempo. se guarda en el escritorio y se abre.
+fr: portables : usure et utilisation de la batterie dans le temps. enregistré sur le bureau et ouvert.
+ar: للحواسيب المحمولة: تآكل البطارية واستخدامها مع الوقت. يُحفظ على سطح المكتب ويُفتح.
+
+en: last access time stamps
+es: marcas de último acceso
+fr: horodatage du dernier accès
+ar: طوابع وقت آخر وصول
+
+en: less space between files.
+es: menos espacio entre archivos.
+fr: moins d'espace entre les fichiers.
+ar: مسافة أقل بين الملفات.
+
+en: lets someone else control your pc to help you.
+es: permite que otra persona controle tu pc para ayudarte.
+fr: permet à quelqu'un de contrôler ton pc pour t'aider.
+ar: يسمح لشخص آخر بالتحكم في جهازك لمساعدتك.
+
+en: lets you run apps and scripts you made.
+es: te permite ejecutar apps y scripts que hiciste tú.
+fr: te permet de lancer des applis et scripts que tu as faits.
+ar: يتيح لك تشغيل تطبيقات ونصوص برمجية صنعتها.
+
+en: light replacement for armoury crate on asus laptops.
+es: alternativa ligera a armoury crate en portátiles asus.
+fr: remplaçant léger d'armoury crate sur les portables asus.
+ar: بديل خفيف لـ armoury crate على حواسيب asus المحمولة.
+
+en: light replacement for vantage on legion laptops.
+es: alternativa ligera a vantage en portátiles legion.
+fr: remplaçant léger de vantage sur les portables legion.
+ar: بديل خفيف لـ vantage على حواسيب legion المحمولة.
+
+en: light video player.
+es: reproductor de vídeo ligero.
+fr: lecteur vidéo léger.
+ar: مشغل فيديو خفيف.
+
+en: linux (wsl) - turn on
+es: linux (wsl) - activar
+fr: linux (wsl) - activer
+ar: linux (wsl) - تشغيل
+
+en: linux inside windows. needs a restart.
+es: linux dentro de windows. requiere reiniciar.
+fr: linux dans windows. redémarrage requis.
+ar: لينكس داخل ويندوز. يتطلب إعادة التشغيل.
+
+en: list
+es: lista
+fr: liste
+ar: قائمة
+
+en: lists free space on each drive and the size of the usual space hogs (temp, updates, caches, windows.old, hibernation file, your folders). changes nothing.
+es: muestra el espacio libre de cada disco y el tamaño de lo que más ocupa (temporales, actualizaciones, cachés, windows.old, archivo de hibernación, tus carpetas). no cambia nada.
+fr: affiche l'espace libre de chaque disque et la taille des gros consommateurs (temp, mises à jour, caches, windows.old, fichier de veille prolongée, tes dossiers). ne change rien.
+ar: يعرض المساحة الفارغة في كل قرص وحجم ما يستهلك المساحة عادةً (المؤقتة والتحديثات والذاكرة المؤقتة وwindows.old وملف الإسبات ومجلداتك). لا يغيّر شيئًا.
+
+en: lists scroll smoothly instead of jumping.
+es: las listas se desplazan suavemente en vez de a saltos.
+fr: les listes défilent en douceur au lieu de sauter.
+ar: تتمرر القوائم بسلاسة بدلًا من القفز.
+
+en: local
+es: local
+fr: local
+ar: محلي
+
+en: local account. windows shows you as "{0}".
+es: cuenta local. windows te muestra como "{0}".
+fr: compte local. windows t'affiche comme "{0}".
+ar: حساب محلي. يعرضك ويندوز باسم "{0}".
+
+en: location tracking - disable
+es: seguimiento de ubicación - desactivar
+fr: suivi de la position - désactiver
+ar: تتبع الموقع - تعطيل
+
+en: lock screen tips - disable
+es: consejos de pantalla de bloqueo - desactivar
+fr: astuces de l'écran de verrouillage - désactiver
+ar: نصائح شاشة القفل - تعطيل
+
+en: logitech office mice and keyboards (mx series).
+es: ratones y teclados de oficina logitech (serie mx).
+fr: souris et claviers bureautiques logitech (série mx).
+ar: فأرات ولوحات مفاتيح logitech المكتبية (سلسلة mx).
+
+en: long file paths
+es: rutas de archivo largas
+fr: chemins de fichiers longs
+ar: مسارات الملفات الطويلة
+
+en: lower latency for games in windowed and borderless mode.
+es: menos latencia para juegos en ventana y sin bordes.
+fr: moins de latence pour les jeux en fenêtré et sans bordure.
+ar: تأخير أقل للألعاب في وضع النافذة وبلا حواف.
+
+en: lower latency on newer graphics cards. needs a restart.
+es: menos latencia en tarjetas gráficas nuevas. requiere reiniciar.
+fr: moins de latence sur les cartes graphiques récentes. redémarrage requis.
+ar: تأخير أقل على بطاقات الرسوميات الحديثة. يتطلب إعادة التشغيل.
+
+en: mail and calendar
+es: correo y calendario
+fr: courrier et calendrier
+ar: البريد والتقويم
+
+en: makes bootable usb sticks.
+es: crea memorias usb de arranque.
+fr: crée des clés usb bootables.
+ar: ينشئ أقراص usb قابلة للإقلاع.
+
+en: maps
+es: mapas
+fr: cartes
+ar: الخرائط
+
+en: media
+es: multimedia
+fr: médias
+ar: الوسائط
+
+en: media player
+es: reproductor multimedia
+fr: lecteur multimédia
+ar: مشغل الوسائط
+
+en: memory
+es: memoria
+fr: mémoire
+ar: الذاكرة
+
+en: memory compression
+es: compresión de memoria
+fr: compression de la mémoire
+ar: ضغط الذاكرة
+
+en: memory integrity
+es: integridad de memoria
+fr: intégrité de la mémoire
+ar: تكامل الذاكرة
+
+en: menu
+es: menú
+fr: menu
+ar: القائمة
+
+en: menus fade or slide in. off makes them appear at once.
+es: los menús aparecen con fundido o deslizamiento. apagado aparecen al instante.
+fr: les menus apparaissent en fondu ou en glissant. désactivé, ils apparaissent d'un coup.
+ar: تظهر القوائم بتلاشٍ أو انزلاق. الإيقاف يجعلها تظهر فورًا.
+
+en: menus open after 100 ms instead of 400 ms. after you sign in again.
+es: los menús se abren a los 100 ms en vez de 400 ms. tras volver a iniciar sesión.
+fr: les menus s'ouvrent après 100 ms au lieu de 400 ms. après reconnexion.
+ar: تفتح القوائم بعد 100 مللي ثانية بدلًا من 400. بعد تسجيل الدخول مجددًا.
+
+en: merge, split, compress and convert pdfs.
+es: une, divide, comprime y convierte pdfs.
+fr: fusionne, découpe, compresse et convertit des pdf.
+ar: دمج ملفات pdf وتقسيمها وضغطها وتحويلها.
+
+en: microsoft account. windows shows the name of your microsoft account; change it online. you can hide the email on the sign-in screen below.
+es: cuenta microsoft. windows muestra el nombre de tu cuenta microsoft; cámbialo en línea. puedes ocultar el correo de la pantalla de inicio de sesión abajo.
+fr: compte microsoft. windows affiche le nom de ton compte microsoft ; change-le en ligne. tu peux masquer l'e-mail de l'écran de connexion ci-dessous.
+ar: حساب مايكروسوفت. يعرض ويندوز اسم حسابك في مايكروسوفت؛ غيّره عبر الإنترنت. يمكنك إخفاء البريد في شاشة تسجيل الدخول أدناه.
+
+en: microsoft apps
+es: apps de microsoft
+fr: applis microsoft
+ar: تطبيقات مايكروسوفت
+
+en: microsoft stops using your diagnostic data for tips and ads.
+es: microsoft deja de usar tus datos de diagnóstico para consejos y anuncios.
+fr: microsoft n'utilise plus tes données de diagnostic pour des astuces et pubs.
+ar: تتوقف مايكروسوفت عن استخدام بيانات التشخيص الخاصة بك للنصائح والإعلانات.
+
+en: minecraft launcher for modpacks.
+es: lanzador de minecraft para modpacks.
+fr: lanceur minecraft pour modpacks.
+ar: مشغّل ماينكرافت لحزم التعديلات.
+
+en: minimal
+es: mínimo
+fr: minimal
+ar: الحد الأدنى
+
+en: minimal plus apps most people never use: outlook, teams, bing news and weather, clipchamp, maps... calculator, photos, notepad and the store stay.
+es: mínimo más apps que casi nadie usa: outlook, teams, noticias y tiempo de bing, clipchamp, mapas... calculadora, fotos, bloc de notas y la tienda se quedan.
+fr: minimal plus les applis que presque personne n'utilise : outlook, teams, actualités et météo bing, clipchamp, cartes... calculatrice, photos, bloc-notes et le store restent.
+ar: الحد الأدنى مع تطبيقات لا يستخدمها أغلب الناس: outlook وteams وأخبار وطقس bing وclipchamp والخرائط... الحاسبة والصور والمفكرة والمتجر تبقى.
+
+en: minimum processor state
+es: estado mínimo del procesador
+fr: état minimal du processeur
+ar: الحد الأدنى لحالة المعالج
+
+en: mixer for elgato wave microphones.
+es: mezclador para micrófonos elgato wave.
+fr: mixeur pour micros elgato wave.
+ar: خلّاط لميكروفونات elgato wave.
+
+en: mobile devices
+es: dispositivos móviles
+fr: appareils mobiles
+ar: الأجهزة المحمولة
+
+en: mods for the taskbar, start and explorer.
+es: mods para la barra de tareas, inicio y el explorador.
+fr: mods pour la barre des tâches, démarrer et l'explorateur.
+ar: تعديلات لشريط المهام وقائمة ابدأ والمستكشف.
+
+en: more pins in start
+es: más anclados en inicio
+fr: plus d'épingles dans démarrer
+ar: تثبيتات أكثر في قائمة ابدأ
+
+en: more speed, but it turns off protection. read the i first.
+es: más velocidad, pero apaga protecciones. lee la i primero.
+fr: plus de vitesse, mais désactive des protections. lis le i d'abord.
+ar: سرعة أكبر لكنها توقف الحماية. اقرأ علامة i أولًا.
+
+en: mouse acceleration
+es: aceleración del ratón
+fr: accélération de la souris
+ar: تسارع الفأرة
+
+en: movies and tv
+es: películas y tv
+fr: films et tv
+ar: الأفلام والتلفزيون
+
+en: moving
+es: moviendo
+fr: déplacement
+ar: النقل
+
+en: msi motherboards, laptops and rgb.
+es: placas base, portátiles y rgb de msi.
+fr: cartes mères, portables et rgb msi.
+ar: لوحات msi الأم والحواسيب المحمولة وإضاءة rgb.
+
+en: name
+es: nombre
+fr: nom
+ar: الاسم
+
+en: name is already "{0}".
+es: el nombre ya es "{0}".
+fr: le nom est déjà "{0}".
+ar: الاسم بالفعل "{0}".
+
+en: name set to "{0}"
+es: nombre cambiado a "{0}"
+fr: nom défini sur "{0}"
+ar: تم تعيين الاسم إلى "{0}"
+
+en: nagle (packet bundling)
+es: nagle (agrupar paquetes)
+fr: nagle (regroupement de paquets)
+ar: nagle (تجميع الحزم)
+
+en: network
+es: red
+fr: réseau
+ar: الشبكة
+
+en: network & updates
+es: red y actualizaciones
+fr: réseau et mises à jour
+ar: الشبكة والتحديثات
+
+en: network throttling
+es: limitación de red
+fr: limitation réseau
+ar: تقييد الشبكة
+
+en: never combine taskbar buttons
+es: nunca combinar botones de la barra de tareas
+fr: ne jamais combiner les boutons de la barre des tâches
+ar: عدم دمج أزرار شريط المهام أبدًا
+
+en: new outlook
+es: nuevo outlook
+fr: nouvel outlook
+ar: outlook الجديد
+
+en: new shortcuts are called "app" instead of "app - shortcut".
+es: los accesos directos nuevos se llaman "app" en vez de "app - acceso directo".
+fr: les nouveaux raccourcis s'appellent "appli" au lieu de "appli - raccourci".
+ar: تُسمّى الاختصارات الجديدة "تطبيق" بدلًا من "تطبيق - اختصار".
+
+en: news
+es: noticias
+fr: actualités
+ar: الأخبار
+
+en: no "- shortcut" on new shortcuts
+es: sin "- acceso directo" en accesos nuevos
+fr: pas de "- raccourci" sur les nouveaux raccourcis
+ar: بدون "- اختصار" في الاختصارات الجديدة
+
+en: no "back up your pc" or "finish your microsoft account" badges on start.
+es: sin avisos de "haz copia de tu pc" o "completa tu cuenta microsoft" en inicio.
+fr: pas de badges "sauvegarde ton pc" ou "termine ton compte microsoft" dans démarrer.
+ar: لا شارات "انسخ جهازك احتياطيًا" أو "أكمل حساب مايكروسوفت" في قائمة ابدأ.
+
+en: no animations, keeps what makes windows look clean.
+es: sin animaciones, conserva lo que hace que windows se vea limpio.
+fr: sans animations, garde ce qui rend windows net.
+ar: بلا حركات، مع إبقاء ما يجعل ويندوز يبدو أنيقًا.
+
+en: no apps selected.
+es: ninguna app seleccionada.
+fr: aucune appli sélectionnée.
+ar: لم يتم تحديد أي تطبيق.
+
+en: no apps selected: click the apps you want first.
+es: ninguna app seleccionada: haz clic primero en las apps que quieres.
+fr: aucune appli sélectionnée : clique d'abord sur les applis voulues.
+ar: لم يتم تحديد أي تطبيق: انقر على التطبيقات التي تريدها أولًا.
+
+en: no apps selected: click the apps you want to uninstall.
+es: ninguna app seleccionada: haz clic en las apps que quieres desinstalar.
+fr: aucune appli sélectionnée : clique sur les applis à désinstaller.
+ar: لم يتم تحديد أي تطبيق: انقر على التطبيقات التي تريد إلغاء تثبيتها.
+
+en: no apps selected: tick the apps first.
+es: ninguna app seleccionada: marca las apps primero.
+fr: aucune appli sélectionnée : coche d'abord les applis.
+ar: لم يتم تحديد أي تطبيق: حدد التطبيقات أولًا.
+
+en: no apps selected: tick the apps to put back.
+es: ninguna app seleccionada: marca las apps a restaurar.
+fr: aucune appli sélectionnée : coche les applis à remettre.
+ar: لم يتم تحديد أي تطبيق: حدد التطبيقات المراد إرجاعها.
+
+en: no apps with a portable version selected.
+es: ninguna app con versión portátil seleccionada.
+fr: aucune appli avec version portable sélectionnée.
+ar: لم يتم تحديد تطبيقات لها نسخة محمولة.
+
+en: no battery settings
+es: sin ajustes de batería
+fr: pas de réglages batterie
+ar: بدون إعدادات البطارية
+
+en: no changes yet
+es: aún sin cambios
+fr: pas encore de changements
+ar: لا تغييرات بعد
+
+en: no changes.
+es: sin cambios.
+fr: aucun changement.
+ar: لا تغييرات.
+
+en: no daily pictures, trending searches and news in the search box and search window.
+es: sin imágenes diarias, búsquedas populares ni noticias en el cuadro y la ventana de búsqueda.
+fr: pas d'images du jour, recherches tendance ni actualités dans la zone et la fenêtre de recherche.
+ar: لا صور يومية ولا عمليات بحث رائجة ولا أخبار في مربع ونافذة البحث.
+
+en: no fun facts, tips or ads on the lock screen.
+es: sin curiosidades, consejos ni anuncios en la pantalla de bloqueo.
+fr: pas d'anecdotes, astuces ni pubs sur l'écran de verrouillage.
+ar: لا معلومات طريفة ولا نصائح ولا إعلانات في شاشة القفل.
+
+en: no junk apps installed. stopping windows from installing them again.
+es: no hay apps basura instaladas. impidiendo que windows las vuelva a instalar.
+fr: aucune appli inutile installée. windows ne pourra plus les réinstaller.
+ar: لا توجد تطبيقات غير مرغوبة مثبتة. جارٍ منع ويندوز من إعادة تثبيتها.
+
+en: no more "finish setting up your device" and "get even more out of windows" screens.
+es: se acabaron las pantallas de "termina de configurar tu dispositivo" y "saca aún más partido a windows".
+fr: fini les écrans "termine de configurer ton appareil" et "profite encore plus de windows".
+ar: لا مزيد من شاشات "أكمل إعداد جهازك" و"احصل على المزيد من ويندوز".
+
+en: no more "how likely are you to recommend windows" popups.
+es: se acabaron las ventanas de "¿recomendarías windows?".
+fr: fini les popups "recommanderais-tu windows ?".
+ar: لا مزيد من نوافذ "ما احتمال أن توصي بويندوز".
+
+en: no need to select: removes the recommended and sponsored apps, and stops windows installing them again. calculator, photos, notepad and the store stay. press and hold for 2 seconds.
+es: no hace falta seleccionar: quita las apps recomendadas y patrocinadas, e impide que windows las vuelva a instalar. calculadora, fotos, bloc de notas y la tienda se quedan. mantén pulsado 2 segundos.
+fr: pas besoin de sélectionner : supprime les applis recommandées et sponsorisées, et empêche windows de les réinstaller. calculatrice, photos, bloc-notes et le store restent. maintiens appuyé 2 secondes.
+ar: لا حاجة للتحديد: يزيل التطبيقات المقترحة والممولة ويمنع ويندوز من إعادة تثبيتها. الحاسبة والصور والمفكرة والمتجر تبقى. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: no official portable version.
+es: sin versión portátil oficial.
+fr: pas de version portable officielle.
+ar: لا توجد نسخة محمولة رسمية.
+
+en: no package for this one: install opens the official download page.
+es: no hay paquete para esta: instalar abre la página oficial de descarga.
+fr: pas de paquet pour celle-ci : installer ouvre la page officielle de téléchargement.
+ar: لا توجد حزمة لهذا التطبيق: التثبيت يفتح صفحة التنزيل الرسمية.
+
+en: no startup apps found.
+es: no se encontraron apps de inicio.
+fr: aucune appli de démarrage trouvée.
+ar: لم يتم العثور على تطبيقات بدء التشغيل.
+
+en: no suggested apps in start, no tips, no apps installed without asking.
+es: sin apps sugeridas en inicio, sin consejos, sin apps instaladas sin preguntar.
+fr: pas d'applis suggérées dans démarrer, pas d'astuces, pas d'applis installées sans demander.
+ar: لا تطبيقات مقترحة في قائمة ابدأ، ولا نصائح، ولا تطبيقات تُثبَّت دون سؤال.
+
+en: no windows spotlight, no "welcome" tips and no suggestions. these policies only work on enterprise, education and ltsc. undo puts them back.
+es: sin windows spotlight, sin consejos de "bienvenida" ni sugerencias. estas directivas solo funcionan en enterprise, education y ltsc. deshacer las restaura.
+fr: pas de windows à la une, pas d'astuces "bienvenue" ni de suggestions. ces stratégies ne marchent que sur enterprise, education et ltsc. annuler les remet.
+ar: لا windows spotlight ولا نصائح "الترحيب" ولا اقتراحات. هذه السياسات تعمل فقط على enterprise وeducation وltsc. التراجع يعيدها.
+
+en: not installed on this pc.
+es: no instalada en este pc.
+fr: pas installée sur ce pc.
+ar: غير مثبت على هذا الجهاز.
+
+en: not on this pc.
+es: no está en este pc.
+fr: pas sur ce pc.
+ar: غير موجود على هذا الجهاز.
+
+en: notepad
+es: bloc de notas
+fr: bloc-notes
+ar: المفكرة
+
+en: nothing changed by the toolkit yet.
+es: la herramienta aún no ha cambiado nada.
+fr: l'outil n'a encore rien changé.
+ar: لم تغيّر الأداة شيئًا بعد.
+
+en: nothing changed yet.
+es: aún no ha cambiado nada.
+fr: rien n'a encore changé.
+ar: لم يتغير شيء بعد.
+
+en: nothing changed.
+es: no cambió nada.
+fr: rien n'a changé.
+ar: لم يتغير شيء.
+
+en: nothing changed: pick a preset or change a switch first.
+es: no cambió nada: elige un perfil o cambia un interruptor primero.
+fr: rien n'a changé : choisis un préréglage ou change un interrupteur d'abord.
+ar: لم يتغير شيء: اختر إعدادًا جاهزًا أو غيّر مفتاحًا أولًا.
+
+en: nothing found for "{0}"
+es: no se encontró nada para "{0}"
+fr: rien trouvé pour "{0}"
+ar: لم يتم العثور على شيء لـ "{0}"
+
+en: nothing selected.
+es: nada seleccionado.
+fr: rien de sélectionné.
+ar: لم يتم تحديد شيء.
+
+en: nothing selected: tick the tweaks you want first.
+es: nada seleccionado: marca primero los ajustes que quieres.
+fr: rien de sélectionné : coche d'abord les réglages voulus.
+ar: لم يتم تحديد شيء: حدد التعديلات التي تريدها أولًا.
+
+en: nothing to undo
+es: nada que deshacer
+fr: rien à annuler
+ar: لا شيء للتراجع عنه
+
+en: nothing to undo.
+es: nada que deshacer.
+fr: rien à annuler.
+ar: لا شيء للتراجع عنه.
+
+en: now
+es: ahora
+fr: actuel
+ar: الآن
+
+en: ntfs writes down the time every file is opened. off means a little less disk writing.
+es: ntfs anota la hora cada vez que se abre un archivo. apagado significa algo menos de escritura en disco.
+fr: ntfs note l'heure à chaque ouverture de fichier. désactivé, un peu moins d'écriture sur le disque.
+ar: يسجّل ntfs وقت فتح كل ملف. الإيقاف يعني كتابة أقل قليلًا على القرص.
+
+en: num lock on at startup
+es: bloq num activado al iniciar
+fr: verr num activé au démarrage
+ar: تفعيل num lock عند بدء التشغيل
+
+en: nvidia drivers, game settings, recording and overlay. from the microsoft store.
+es: drivers nvidia, ajustes de juegos, grabación y superposición. desde microsoft store.
+fr: pilotes nvidia, réglages des jeux, enregistrement et overlay. depuis le microsoft store.
+ar: تعريفات nvidia وإعدادات الألعاب والتسجيل والعرض فوق الشاشة. من متجر مايكروسوفت.
+
+en: nzxt coolers, fans and rgb.
+es: refrigeración, ventiladores y rgb de nzxt.
+fr: refroidissement, ventilateurs et rgb nzxt.
+ar: مبردات ومراوح وإضاءة nzxt.
+
+en: off
+es: no
+fr: non
+ar: إيقاف
+
+en: off can lower input lag in some older fullscreen games.
+es: apagado puede reducir el retraso de entrada en algunos juegos antiguos a pantalla completa.
+fr: désactivé peut réduire la latence dans certains vieux jeux en plein écran.
+ar: الإيقاف قد يقلل تأخير الإدخال في بعض الألعاب القديمة بملء الشاشة.
+
+en: off hides it. on shows the search icon.
+es: apagado lo oculta. encendido muestra el icono de búsqueda.
+fr: désactivé la masque. activé affiche l'icône de recherche.
+ar: الإيقاف يخفيه. التشغيل يُظهر أيقونة البحث.
+
+en: off means less disk use in the background. searching files in start and explorer gets slower.
+es: apagado significa menos uso de disco en segundo plano. buscar archivos en inicio y el explorador será más lento.
+fr: désactivé, moins d'accès disque en arrière-plan. chercher des fichiers dans démarrer et l'explorateur devient plus lent.
+ar: الإيقاف يعني استخدامًا أقل للقرص في الخلفية. يصبح البحث عن الملفات في قائمة ابدأ والمستكشف أبطأ.
+
+en: off stops usb mice, headsets and controllers from going to sleep. set on the active power plan.
+es: apagado impide que ratones, cascos y mandos usb se duerman. se aplica al plan de energía activo.
+fr: désactivé empêche souris, casques et manettes usb de se mettre en veille. réglé sur le mode d'alimentation actif.
+ar: الإيقاف يمنع فأرات وسماعات وأذرع تحكم usb من السكون. يُضبط على خطة الطاقة النشطة.
+
+en: off: no popup when you press shift 5 times in a game.
+es: apagado: sin ventana al pulsar shift 5 veces en un juego.
+fr: désactivé : pas de popup en appuyant 5 fois sur shift dans un jeu.
+ar: إيقاف: لا نافذة منبثقة عند ضغط shift خمس مرات في لعبة.
+
+en: off: start search only finds things on your pc. no bing results, no "search the web" box. windows search restarts so it works right away.
+es: apagado: la búsqueda de inicio solo encuentra cosas de tu pc. sin resultados de bing ni "buscar en la web". la búsqueda de windows se reinicia para que funcione al momento.
+fr: désactivé : la recherche de démarrer ne trouve que ce qui est sur ton pc. pas de résultats bing ni "rechercher sur le web". la recherche windows redémarre pour marcher tout de suite.
+ar: إيقاف: البحث في قائمة ابدأ يجد ما في جهازك فقط. لا نتائج bing ولا مربع "البحث في الويب". يُعاد تشغيل بحث ويندوز ليعمل فورًا.
+
+en: off: the sign-in and lock screen show only your name, not your email address (microsoft accounts).
+es: apagado: la pantalla de inicio de sesión y bloqueo solo muestran tu nombre, no tu correo (cuentas microsoft).
+fr: désactivé : les écrans de connexion et de verrouillage montrent seulement ton nom, pas ton e-mail (comptes microsoft).
+ar: إيقاف: تعرض شاشة الدخول والقفل اسمك فقط دون بريدك (حسابات مايكروسوفت).
+
+en: off: the sign-in screen shows your lock screen picture sharp instead of blurred.
+es: apagado: la pantalla de inicio de sesión muestra tu imagen de bloqueo nítida en vez de desenfocada.
+fr: désactivé : l'écran de connexion montre ton image de verrouillage nette au lieu de floue.
+ar: إيقاف: تعرض شاشة الدخول صورة شاشة القفل واضحة بدلًا من مموهة.
+
+en: offers to install it first. apps it does not have use winget.
+es: ofrece instalarlo primero. las apps que no tiene usan winget.
+fr: propose de l'installer d'abord. les applis qu'il n'a pas passent par winget.
+ar: يعرض تثبيته أولًا. التطبيقات غير المتوفرة فيه تستخدم winget.
+
+en: offline password manager.
+es: gestor de contraseñas sin conexión.
+fr: gestionnaire de mots de passe hors ligne.
+ar: مدير كلمات مرور دون اتصال.
+
+en: ok    {0}: {1}
+es: ok    {0}: {1}
+fr: ok    {0} : {1}
+ar: تم    {0}: {1}
+
+en: ok    name: "{0}" is now "{1}". it shows after you sign out and back in.
+es: ok    nombre: "{0}" ahora es "{1}". se ve al cerrar sesión y volver a entrar.
+fr: ok    nom : "{0}" est maintenant "{1}". visible après déconnexion et reconnexion.
+ar: تم    الاسم: "{0}" أصبح "{1}". يظهر بعد تسجيل الخروج والدخول مجددًا.
+
+en: older programs and games need it. downloads from windows update.
+es: programas y juegos antiguos lo necesitan. se descarga de windows update.
+fr: les vieux programmes et jeux en ont besoin. téléchargé depuis windows update.
+ar: تحتاجه البرامج والألعاب القديمة. يُنزَّل من تحديث ويندوز.
+
+en: on
+es: sí
+fr: oui
+ar: تشغيل
+
+en: on: icons in the middle (windows 11 style). off: on the left, like windows 10.
+es: encendido: iconos en el centro (estilo windows 11). apagado: a la izquierda, como windows 10.
+fr: activé : icônes au milieu (style windows 11). désactivé : à gauche, comme windows 10.
+ar: تشغيل: الأيقونات في المنتصف (نمط ويندوز 11). إيقاف: على اليسار مثل ويندوز 10.
+
+en: one app for rgb lights of every brand, open source.
+es: una app para las luces rgb de todas las marcas, de código abierto.
+fr: une appli pour les lumières rgb de toutes marques, open source.
+ar: تطبيق واحد لإضاءة rgb من كل العلامات، مفتوح المصدر.
+
+en: one app for rgb lights of every brand.
+es: una app para las luces rgb de todas las marcas.
+fr: une appli pour les lumières rgb de toutes marques.
+ar: تطبيق واحد لإضاءة rgb من كل العلامات.
+
+en: one usb stick that boots many iso files.
+es: una memoria usb que arranca muchos archivos iso.
+fr: une clé usb qui démarre plein de fichiers iso.
+ar: قرص usb واحد يقلع منه عدة ملفات iso.
+
+en: online speech - disable
+es: voz en línea - desactivar
+fr: reconnaissance vocale en ligne - désactiver
+ar: الكلام عبر الإنترنت - تعطيل
+
+en: only ads and nags: sponsored apps (candy crush, tiktok...), tips, get help, feedback hub, cortana, solitaire.
+es: solo anuncios y molestias: apps patrocinadas (candy crush, tiktok...), consejos, obtener ayuda, centro de opiniones, cortana, solitario.
+fr: seulement pubs et rappels : applis sponsorisées (candy crush, tiktok...), astuces, obtenir de l'aide, hub de commentaires, cortana, solitaire.
+ar: الإعلانات والإزعاج فقط: تطبيقات ممولة (candy crush وtiktok...) والنصائح والحصول على المساعدة ومركز الملاحظات وcortana والسوليتير.
+
+en: only if you know you need them. hover to read what each one does.
+es: solo si sabes que los necesitas. pasa el ratón para leer qué hace cada uno.
+fr: seulement si tu sais que tu en as besoin. survole pour lire ce que fait chacun.
+ar: فقط إذا كنت تعرف أنك تحتاجها. مرّر المؤشر لتقرأ ما يفعله كل واحد.
+
+en: only the taskbar, start and notifications are dark. apps can stay light.
+es: solo la barra de tareas, inicio y notificaciones son oscuros. las apps pueden seguir claras.
+fr: seuls la barre des tâches, démarrer et les notifications sont sombres. les applis peuvent rester claires.
+ar: شريط المهام وقائمة ابدأ والإشعارات فقط داكنة. يمكن أن تبقى التطبيقات فاتحة.
+
+en: only what fits this pc
+es: solo lo que encaja con este pc
+fr: seulement ce qui convient à ce pc
+ar: فقط ما يناسب هذا الجهاز
+
+en: open group policy editor
+es: abrir editor de directivas de grupo
+fr: ouvrir l'éditeur de stratégie de groupe
+ar: فتح محرر نهج المجموعة
+
+en: opens settings > accounts > your info, where you pick a photo or take one.
+es: abre configuración > cuentas > tu información, donde eliges o haces una foto.
+fr: ouvre paramètres > comptes > tes infos, où tu choisis ou prends une photo.
+ar: يفتح الإعدادات > الحسابات > معلوماتك، حيث تختار صورة أو تلتقطها.
+
+en: opens your microsoft account page, where the name is set.
+es: abre la página de tu cuenta microsoft, donde se pone el nombre.
+fr: ouvre la page de ton compte microsoft, où le nom est défini.
+ar: يفتح صفحة حساب مايكروسوفت حيث يُعيَّن الاسم.
+
+en: optimizations for windowed games
+es: optimizaciones para juegos en ventana
+fr: optimisations pour les jeux fenêtrés
+ar: تحسينات للألعاب في وضع النافذة
+
+en: optimize drives
+es: optimizar unidades
+fr: optimiser les lecteurs
+ar: تحسين محركات الأقراص
+
+en: other
+es: otros
+fr: autres
+ar: أخرى
+
+en: other ad games and apps
+es: otros juegos y apps con anuncios
+fr: autres jeux et applis pub
+ar: ألعاب وتطبيقات إعلانية أخرى
+
+en: other changes
+es: otros cambios
+fr: autres changements
+ar: تغييرات أخرى
+
+en: overclock and fan curves for graphics cards.
+es: overclock y curvas de ventilador para tarjetas gráficas.
+fr: overclocking et courbes de ventilateur pour cartes graphiques.
+ar: رفع التردد ومنحنيات المراوح لبطاقات الرسوميات.
+
+en: paint
+es: paint
+fr: paint
+ar: الرسام
+
+en: password manager.
+es: gestor de contraseñas.
+fr: gestionnaire de mots de passe.
+ar: مدير كلمات المرور.
+
+en: paste it in powershell (as admin) to start the toolkit on any pc.
+es: pégalo en powershell (como administrador) para iniciar la herramienta en cualquier pc.
+fr: colle-la dans powershell (en admin) pour lancer l'outil sur n'importe quel pc.
+ar: الصقه في powershell (كمسؤول) لتشغيل الأداة على أي جهاز.
+
+en: pc game pass games need this app.
+es: los juegos de pc game pass necesitan esta app.
+fr: les jeux pc game pass ont besoin de cette appli.
+ar: ألعاب pc game pass تحتاج هذا التطبيق.
+
+en: pc restart
+es: reiniciar pc
+fr: redémarrage du pc
+ar: إعادة تشغيل الجهاز
+
+en: pc type
+es: tipo de pc
+fr: type de pc
+ar: نوع الجهاز
+
+en: pci express power saving
+es: ahorro de energía pci express
+fr: économie d'énergie pci express
+ar: توفير طاقة pci express
+
+en: people
+es: personas
+fr: contacts
+ar: الأشخاص
+
+en: performance
+es: rendimiento
+fr: performances
+ar: الأداء
+
+en: performance options
+es: opciones de rendimiento
+fr: options de performances
+ar: خيارات الأداء
+
+en: performance, plus game settings: gpu scheduling, no recording, no usb sleep.
+es: rendimiento, más ajustes de juego: programación de gpu, sin grabación, sin suspensión usb.
+fr: performances, plus réglages jeu : planification gpu, pas d'enregistrement, pas de veille usb.
+ar: الأداء مع إعدادات الألعاب: جدولة الرسوميات، بلا تسجيل، بلا سكون usb.
+
+en: peripherals
+es: periféricos
+fr: périphériques
+ar: الملحقات
+
+en: phone link
+es: vínculo móvil
+fr: mobile connecté
+ar: ربط الهاتف
+
+en: photo editor for raw files.
+es: editor de fotos para archivos raw.
+fr: éditeur photo pour fichiers raw.
+ar: محرر صور لملفات raw.
+
+en: photos
+es: fotos
+fr: photos
+ar: الصور
+
+en: pick a preset or tick apps, then hold remove. gray apps are not installed.
+es: elige un perfil o marca apps, luego mantén quitar. las apps grises no están instaladas.
+fr: choisis un préréglage ou coche des applis, puis maintiens supprimer. les applis grises ne sont pas installées.
+ar: اختر إعدادًا جاهزًا أو حدد التطبيقات، ثم اضغط مطولًا على إزالة. التطبيقات الرمادية غير مثبتة.
+
+en: pick apps, then hold run: installs what you do not have, updates what you have. the arrow next to a name picks its version.
+es: elige apps y mantén ejecutar: instala lo que no tienes y actualiza lo que tienes. la flecha junto a un nombre elige su versión.
+fr: choisis des applis, puis maintiens lancer : installe ce que tu n'as pas, met à jour ce que tu as. la flèche à côté d'un nom choisit sa version.
+ar: اختر التطبيقات ثم اضغط مطولًا على تشغيل: يثبّت ما لا تملكه ويحدّث ما لديك. السهم بجانب الاسم يختار الإصدار.
+
+en: pick the driver backup folder (made with "back up drivers")
+es: elige la carpeta de copia de drivers (hecha con "copia de seguridad de drivers")
+fr: choisis le dossier de sauvegarde des pilotes (fait avec "sauvegarder les pilotes")
+ar: اختر مجلد نسخ التعريفات (المُنشأ بـ "نسخ التعريفات احتياطيًا")
+
+en: pick the version
+es: elige la versión
+fr: choisis la version
+ar: اختر الإصدار
+
+en: pick what you want, then hold the blue button.
+es: elige lo que quieres y mantén el botón azul.
+fr: choisis ce que tu veux, puis maintiens le bouton bleu.
+ar: اختر ما تريد، ثم اضغط مطولًا على الزر الأزرق.
+
+en: plan
+es: plan
+fr: mode
+ar: الخطة
+
+en: play games on another pc over the internet.
+es: juega en otro pc por internet.
+fr: joue sur un autre pc via internet.
+ar: العب على جهاز آخر عبر الإنترنت.
+
+en: play your games from nvidia's cloud.
+es: juega a tus juegos desde la nube de nvidia.
+fr: joue à tes jeux depuis le cloud de nvidia.
+ar: العب ألعابك من سحابة nvidia.
+
+en: plays almost any video file.
+es: reproduce casi cualquier vídeo.
+fr: lit presque tous les fichiers vidéo.
+ar: يشغّل أي ملف فيديو تقريبًا.
+
+en: point at a window's maximize button to pick a layout for it.
+es: apunta al botón maximizar de una ventana para elegir su diseño.
+fr: pointe le bouton agrandir d'une fenêtre pour choisir sa disposition.
+ar: أشر إلى زر تكبير النافذة لاختيار تخطيط لها.
+
+en: point at the far right end of the taskbar to see the desktop through all windows.
+es: apunta al extremo derecho de la barra de tareas para ver el escritorio a través de las ventanas.
+fr: pointe tout à droite de la barre des tâches pour voir le bureau à travers les fenêtres.
+ar: أشر إلى أقصى يمين شريط المهام لترى سطح المكتب عبر كل النوافذ.
+
+en: portable
+es: portátil
+fr: portable
+ar: محمول
+
+en: portable {0}
+es: {0} portátil
+fr: {0} portable
+ar: {0} محمول
+
+en: power
+es: energía
+fr: alimentation
+ar: الطاقة
+
+en: power options
+es: opciones de energía
+fr: options d'alimentation
+ar: خيارات الطاقة
+
+en: power plan
+es: plan de energía
+fr: mode d'alimentation
+ar: خطة الطاقة
+
+en: power throttling
+es: limitación de energía
+fr: limitation de puissance
+ar: تقييد الطاقة
+
+en: power: {0}
+es: energía: {0}
+fr: alimentation : {0}
+ar: الطاقة: {0}
+
+en: powers the web and "recommended" parts of start.
+es: alimenta las partes web y "recomendado" de inicio.
+fr: alimente les parties web et "recommandé" de démarrer.
+ar: يشغّل أجزاء الويب و"المقترح" في قائمة ابدأ.
+
+en: powershell 7 and .net stop sending usage data. takes effect for new windows.
+es: powershell 7 y .net dejan de enviar datos de uso. se aplica en ventanas nuevas.
+fr: powershell 7 et .net n'envoient plus de données d'usage. s'applique aux nouvelles fenêtres.
+ar: يتوقف powershell 7 و.net عن إرسال بيانات الاستخدام. يسري على النوافذ الجديدة.
+
+en: preloads apps you use often into ram. off can help on old hard drives, makes no difference on an ssd.
+es: precarga en ram las apps que usas a menudo. apagado puede ayudar en discos duros viejos; en un ssd no cambia nada.
+fr: précharge en ram les applis que tu utilises souvent. désactivé peut aider sur un vieux disque dur, aucune différence sur un ssd.
+ar: يحمّل التطبيقات التي تستخدمها كثيرًا في الذاكرة مسبقًا. الإيقاف قد يفيد الأقراص الصلبة القديمة، ولا فرق على ssd.
+
+en: preset
+es: perfil
+fr: préréglage
+ar: إعداد جاهز
+
+en: press and hold the button for 2 seconds.
+es: mantén pulsado el botón 2 segundos.
+fr: maintiens le bouton appuyé 2 secondes.
+ar: اضغط على الزر مع الاستمرار لمدة ثانيتين.
+
+en: press space on a file to preview it.
+es: pulsa espacio sobre un archivo para previsualizarlo.
+fr: appuie sur espace sur un fichier pour l'aperçu.
+ar: اضغط مسافة على ملف لمعاينته.
+
+en: press win+v to paste something you copied earlier, not just the last thing.
+es: pulsa win+v para pegar algo que copiaste antes, no solo lo último.
+fr: appuie sur win+v pour coller quelque chose copié avant, pas seulement le dernier.
+ar: اضغط win+v للصق شيء نسخته سابقًا، وليس آخر شيء فقط.
+
+en: preview
+es: vista previa
+fr: aperçu
+ar: معاينة
+
+en: print screen opens snipping tool
+es: impr pant abre recortes
+fr: impr écran ouvre l'outil capture
+ar: زر print screen يفتح أداة القطع
+
+en: print spooler
+es: cola de impresión
+fr: spouleur d'impression
+ar: مُخزن الطباعة المؤقت
+
+en: privacy
+es: privacidad
+fr: confidentialité
+ar: الخصوصية
+
+en: processor
+es: procesador
+fr: processeur
+ar: المعالج
+
+en: processor scheduling
+es: programación del procesador
+fr: planification du processeur
+ar: جدولة المعالج
+
+en: programs
+es: programas
+fr: programmes
+ar: البرامج
+
+en: programs: what you are using gets more cpu time (best for games and apps).
+es: programas: lo que estás usando recibe más tiempo de cpu (mejor para juegos y apps).
+fr: programmes : ce que tu utilises a plus de temps cpu (idéal pour jeux et applis).
+ar: البرامج: ما تستخدمه يحصل على وقت معالج أكثر (الأفضل للألعاب والتطبيقات).
+
+en: puts back {0} settings (tweaks, switches, performance) to how they were before the toolkit. all pages, not just this one. press and hold for 2 seconds.
+es: restaura {0} ajustes (ajustes, interruptores, rendimiento) a como estaban antes de la herramienta. todas las páginas, no solo esta. mantén pulsado 2 segundos.
+fr: remet {0} réglages (réglages, interrupteurs, performances) comme avant l'outil. toutes les pages, pas seulement celle-ci. maintiens appuyé 2 secondes.
+ar: يعيد {0} إعدادات (التعديلات والمفاتيح والأداء) إلى ما كانت عليه قبل الأداة. كل الصفحات وليس هذه فقط. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: puts the "this pc" icon (your drives) on the desktop.
+es: pone el icono "este equipo" (tus discos) en el escritorio.
+fr: met l'icône "ce pc" (tes disques) sur le bureau.
+ar: يضع أيقونة "هذا الكمبيوتر" (أقراصك) على سطح المكتب.
+
+en: puts the microsoft store (the app shop) on ltsc, or brings it back if it was removed or blocked.
+es: pone microsoft store (la tienda de apps) en ltsc, o la recupera si se quitó o bloqueó.
+fr: met le microsoft store (la boutique d'applis) sur ltsc, ou le remet s'il a été supprimé ou bloqué.
+ar: يضع متجر مايكروسوفت (متجر التطبيقات) على ltsc، أو يعيده إن كان محذوفًا أو محظورًا.
+
+en: puts the selected apps back from the microsoft store. press and hold for 2 seconds.
+es: recupera las apps seleccionadas desde microsoft store. mantén pulsado 2 segundos.
+fr: remet les applis sélectionnées depuis le microsoft store. maintiens appuyé 2 secondes.
+ar: يعيد التطبيقات المحددة من متجر مايكروسوفت. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: puts the switches on screen back to how your pc is set now. nothing changes on the pc.
+es: devuelve los interruptores en pantalla a como está tu pc ahora. no cambia nada en el pc.
+fr: remet les interrupteurs à l'écran comme ton pc est réglé maintenant. rien ne change sur le pc.
+ar: يعيد المفاتيح على الشاشة إلى إعدادات جهازك الحالية. لا يتغير شيء في الجهاز.
+
+en: quick assist
+es: asistencia rápida
+fr: assistance rapide
+ar: المساعدة السريعة
+
+en: quick pick: selected {0}. hold the blue button to install.
+es: selección rápida: {0} seleccionadas. mantén el botón azul para instalar.
+fr: choix rapide : {0} sélectionnées. maintiens le bouton bleu pour installer.
+ar: اختيار سريع: تم تحديد {0}. اضغط مطولًا على الزر الأزرق للتثبيت.
+
+en: quick picks
+es: selección rápida
+fr: choix rapides
+ar: اختيارات سريعة
+
+en: reads the drive health and scans c: for errors without changing anything.
+es: lee la salud del disco y busca errores en c: sin cambiar nada.
+fr: lit la santé du disque et cherche des erreurs sur c: sans rien changer.
+ar: يقرأ سلامة القرص ويفحص c: بحثًا عن أخطاء دون تغيير شيء.
+
+en: ready
+es: listo
+fr: prêt
+ar: جاهز
+
+en: realtek audio service
+es: servicio de audio realtek
+fr: service audio realtek
+ar: خدمة صوت realtek
+
+en: rebuild icon cache
+es: reconstruir caché de iconos
+fr: reconstruire le cache des icônes
+ar: إعادة بناء ذاكرة الأيقونات
+
+en: recall - disable
+es: recall - desactivar
+fr: recall - désactiver
+ar: recall - تعطيل
+
+en: recent and frequent files on the home page.
+es: archivos recientes y frecuentes en la página de inicio.
+fr: fichiers récents et fréquents sur la page d'accueil.
+ar: الملفات الحديثة والمتكررة في الصفحة الرئيسية.
+
+en: recent files in explorer
+es: archivos recientes en el explorador
+fr: fichiers récents dans l'explorateur
+ar: الملفات الحديثة في المستكشف
+
+en: recent files in start
+es: archivos recientes en inicio
+fr: fichiers récents dans démarrer
+ar: الملفات الحديثة في قائمة ابدأ
+
+en: recommended
+es: recomendado
+fr: recommandé
+ar: مستحسن
+
+en: recycle bin on desktop
+es: papelera en el escritorio
+fr: corbeille sur le bureau
+ar: سلة المحذوفات على سطح المكتب
+
+en: registry editor
+es: editor del registro
+fr: éditeur du registre
+ar: محرر السجل
+
+en: reinstall selected
+es: reinstalar seleccionadas
+fr: réinstaller la sélection
+ar: إعادة تثبيت المحدد
+
+en: remap keychron and other custom keyboards.
+es: reasigna teclas en keychron y otros teclados personalizados.
+fr: reprogramme les claviers keychron et autres claviers custom.
+ar: إعادة تعيين مفاتيح keychron ولوحات المفاتيح المخصصة الأخرى.
+
+en: remote control another pc.
+es: controla otro pc a distancia.
+fr: contrôle un autre pc à distance.
+ar: تحكم بجهاز آخر عن بُعد.
+
+en: remove
+es: quitar
+fr: supprimer
+ar: إزالة
+
+en: remove old windows
+es: quitar windows antiguo
+fr: supprimer l'ancien windows
+ar: إزالة ويندوز القديم
+
+en: remove selected
+es: quitar seleccionadas
+fr: supprimer la sélection
+ar: إزالة المحدد
+
+en: removed app: {0}
+es: app quitada: {0}
+fr: appli supprimée : {0}
+ar: تطبيق محذوف: {0}
+
+en: removed apps
+es: apps quitadas
+fr: applis supprimées
+ar: التطبيقات المحذوفة
+
+en: removes "gallery" from the file explorer sidebar.
+es: quita "galería" de la barra lateral del explorador.
+fr: retire "galerie" de la barre latérale de l'explorateur.
+ar: يزيل "المعرض" من الشريط الجانبي للمستكشف.
+
+en: removes "home" from the file explorer sidebar.
+es: quita "inicio" de la barra lateral del explorador.
+fr: retire "accueil" de la barre latérale de l'explorateur.
+ar: يزيل "الصفحة الرئيسية" من الشريط الجانبي للمستكشف.
+
+en: removes many apps at once, plus their leftovers.
+es: quita muchas apps a la vez, junto con sus restos.
+fr: supprime plein d'applis d'un coup, avec leurs restes.
+ar: يزيل عدة تطبيقات دفعة واحدة مع بقاياها.
+
+en: removes old versions of windows files kept after updates (component store). takes a few minutes.
+es: quita versiones antiguas de archivos de windows guardadas tras actualizar (almacén de componentes). tarda unos minutos.
+fr: supprime les anciennes versions des fichiers windows gardées après les mises à jour (magasin de composants). prend quelques minutes.
+ar: يزيل النسخ القديمة من ملفات ويندوز المحفوظة بعد التحديثات (مخزن المكونات). يستغرق بضع دقائق.
+
+en: removes the selected apps for every user. press and hold for 2 seconds.
+es: quita las apps seleccionadas para todos los usuarios. mantén pulsado 2 segundos.
+fr: supprime les applis sélectionnées pour tous les utilisateurs. maintiens appuyé 2 secondes.
+ar: يزيل التطبيقات المحددة لكل المستخدمين. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: removes the widgets board and the weather on the taskbar.
+es: quita el panel de widgets y el tiempo de la barra de tareas.
+fr: retire le panneau des widgets et la météo de la barre des tâches.
+ar: يزيل لوحة الأدوات والطقس من شريط المهام.
+
+en: removing
+es: quitando
+fr: suppression
+ar: جارٍ الإزالة
+
+en: removing {0} apps
+es: quitando {0} apps
+fr: suppression de {0} applis
+ar: جارٍ إزالة {0} تطبيقات
+
+en: removing junk
+es: quitando basura
+fr: nettoyage
+ar: جارٍ إزالة غير المرغوب
+
+en: removing windows junk
+es: quitando basura de windows
+fr: nettoyage de windows
+ar: جارٍ إزالة مخلفات ويندوز
+
+en: removing windows junk: {0}
+es: quitando basura de windows: {0}
+fr: nettoyage de windows : {0}
+ar: جارٍ إزالة مخلفات ويندوز: {0}
+
+en: removing: {0}
+es: quitando: {0}
+fr: suppression : {0}
+ar: جارٍ إزالة: {0}
+
+en: repair
+es: reparar
+fr: réparer
+ar: إصلاح
+
+en: repair system files
+es: reparar archivos del sistema
+fr: réparer les fichiers système
+ar: إصلاح ملفات النظام
+
+en: repair winget
+es: reparar winget
+fr: réparer winget
+ar: إصلاح winget
+
+en: reserved storage - disable
+es: almacenamiento reservado - desactivar
+fr: stockage réservé - désactiver
+ar: التخزين المحجوز - تعطيل
+
+en: reset microsoft store
+es: restablecer microsoft store
+fr: réinitialiser le microsoft store
+ar: إعادة ضبط متجر مايكروسوفت
+
+en: reset network
+es: restablecer red
+fr: réinitialiser le réseau
+ar: إعادة ضبط الشبكة
+
+en: reset switches
+es: restablecer interruptores
+fr: réinitialiser les interrupteurs
+ar: إعادة ضبط المفاتيح
+
+en: reset windows update
+es: restablecer windows update
+fr: réinitialiser windows update
+ar: إعادة ضبط تحديث ويندوز
+
+en: resets dns, winsock and tcp/ip. you need to restart the pc after. continue?
+es: restablece dns, winsock y tcp/ip. luego hay que reiniciar el pc. ¿continuar?
+fr: réinitialise dns, winsock et tcp/ip. il faut redémarrer le pc après. continuer ?
+ar: يعيد ضبط dns وwinsock وtcp/ip. تحتاج لإعادة تشغيل الجهاز بعدها. متابعة؟
+
+en: restart
+es: reiniciar
+fr: redémarrer
+ar: إعادة التشغيل
+
+en: restart explorer
+es: reiniciar explorer
+fr: redémarrer explorer
+ar: إعادة تشغيل المستكشف
+
+en: restart the pc for these to change: {0}.
+es: reinicia el pc para que cambien: {0}.
+fr: redémarre le pc pour que ceux-ci changent : {0}.
+ar: أعد تشغيل الجهاز لتتغير هذه: {0}.
+
+en: restarting the taskbar...
+es: reiniciando la barra de tareas...
+fr: redémarrage de la barre des tâches...
+ar: جارٍ إعادة تشغيل شريط المهام...
+
+en: restore drivers
+es: restaurar drivers
+fr: restaurer les pilotes
+ar: استعادة التعريفات
+
+en: restore point
+es: punto de restauración
+fr: point de restauration
+ar: نقطة استعادة
+
+en: restore point - create
+es: punto de restauración - crear
+fr: point de restauration - créer
+ar: نقطة استعادة - إنشاء
+
+en: rgb for gigabyte and aorus boards.
+es: rgb para placas gigabyte y aorus.
+fr: rgb pour cartes mères gigabyte et aorus.
+ar: إضاءة rgb للوحات gigabyte وaorus.
+
+en: run
+es: ejecutar
+fr: lancer
+ar: تشغيل
+
+en: run linux next to windows. after the restart, install a linux from the microsoft store or with "wsl --install".
+es: ejecuta linux junto a windows. tras reiniciar, instala un linux desde microsoft store o con "wsl --install".
+fr: lance linux à côté de windows. après le redémarrage, installe un linux depuis le microsoft store ou avec "wsl --install".
+ar: شغّل لينكس بجانب ويندوز. بعد إعادة التشغيل ثبّت توزيعة لينكس من متجر مايكروسوفت أو بـ "wsl --install".
+
+en: run selected tweaks
+es: aplicar ajustes seleccionados
+fr: lancer les réglages sélectionnés
+ar: تشغيل التعديلات المحددة
+
+en: run virtual machines. turn it off again in "turn windows features on or off".
+es: ejecuta máquinas virtuales. se apaga en "activar o desactivar las características de windows".
+fr: lance des machines virtuelles. à désactiver dans "activer ou désactiver des fonctionnalités windows".
+ar: شغّل أجهزة افتراضية. أوقفه من "تشغيل ميزات ويندوز أو إيقاف تشغيلها".
+
+en: running {0} tweaks
+es: aplicando {0} ajustes
+fr: lancement de {0} réglages
+ar: جارٍ تشغيل {0} تعديلات
+
+en: runs dism, then sfc, to find and fix broken windows files. takes 10 to 20 minutes.
+es: ejecuta dism y luego sfc para encontrar y arreglar archivos de windows dañados. tarda de 10 a 20 minutos.
+fr: lance dism puis sfc pour trouver et réparer les fichiers windows abîmés. prend 10 à 20 minutes.
+ar: يشغّل dism ثم sfc لإيجاد ملفات ويندوز التالفة وإصلاحها. يستغرق 10 إلى 20 دقيقة.
+
+en: runs the ticked tweaks. press and hold for 2 seconds.
+es: aplica los ajustes marcados. mantén pulsado 2 segundos.
+fr: lance les réglages cochés. maintiens appuyé 2 secondes.
+ar: يشغّل التعديلات المحددة. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: runs when you hold the blue button. undo puts it back.
+es: se ejecuta al mantener el botón azul. deshacer lo restaura.
+fr: s'exécute quand tu maintiens le bouton bleu. annuler le remet.
+ar: يعمل عند الضغط المطول على الزر الأزرق. التراجع يعيده.
+
+en: runs windows disk cleanup on everything safe: update files, logs, caches, thumbnails, recycle bin. keeps your downloads and the files "reset this pc" needs. takes a few minutes.
+es: ejecuta el liberador de espacio de windows en todo lo seguro: actualizaciones, registros, cachés, miniaturas, papelera. conserva tus descargas y lo que necesita "restablecer este pc". tarda unos minutos.
+fr: lance le nettoyage de disque windows sur tout ce qui est sûr : mises à jour, journaux, caches, miniatures, corbeille. garde tes téléchargements et les fichiers de "réinitialiser ce pc". prend quelques minutes.
+ar: يشغّل تنظيف القرص في ويندوز على كل ما هو آمن: ملفات التحديث والسجلات والذاكرة المؤقتة والصور المصغرة وسلة المحذوفات. يحتفظ بتنزيلاتك وبالملفات التي تحتاجها "إعادة ضبط هذا الكمبيوتر". يستغرق بضع دقائق.
+
+en: runs windows disk cleanup on everything safe: update files, logs, caches, thumbnails, recycle bin. keeps your downloads. takes a few minutes.
+es: ejecuta el liberador de espacio de windows en todo lo seguro: actualizaciones, registros, cachés, miniaturas, papelera. conserva tus descargas. tarda unos minutos.
+fr: lance le nettoyage de disque windows sur tout ce qui est sûr : mises à jour, journaux, caches, miniatures, corbeille. garde tes téléchargements. prend quelques minutes.
+ar: يشغّل تنظيف القرص في ويندوز على كل ما هو آمن: ملفات التحديث والسجلات والذاكرة المؤقتة والصور المصغرة وسلة المحذوفات. يحتفظ بتنزيلاتك. يستغرق بضع دقائق.
+
+en: safety
+es: seguridad
+fr: sécurité
+ar: الأمان
+
+en: samsung ssd health and firmware. from the microsoft store.
+es: salud y firmware de ssd samsung. desde microsoft store.
+fr: santé et firmware des ssd samsung. depuis le microsoft store.
+ar: سلامة وبرامج أقراص samsung ssd الثابتة. من متجر مايكروسوفت.
+
+en: save taskbar thumbnail previews
+es: guardar miniaturas de la barra de tareas
+fr: garder les miniatures de la barre des tâches
+ar: حفظ معاينات شريط المهام المصغرة
+
+en: saves a point you can roll windows back to. do this before big changes.
+es: guarda un punto al que puedes devolver windows. hazlo antes de grandes cambios.
+fr: enregistre un point où tu peux ramener windows. fais-le avant de gros changements.
+ar: يحفظ نقطة يمكنك إرجاع ويندوز إليها. افعل ذلك قبل التغييرات الكبيرة.
+
+en: saves a point you can roll windows back to. runs first.
+es: guarda un punto al que puedes devolver windows. se ejecuta primero.
+fr: enregistre un point où tu peux ramener windows. s'exécute en premier.
+ar: يحفظ نقطة يمكنك إرجاع ويندوز إليها. يعمل أولًا.
+
+en: saves power on the link to the graphics card and nvme drives. off can stop small stutters. not for laptops.
+es: ahorra energía en el enlace con la tarjeta gráfica y discos nvme. apagado puede evitar pequeños tirones. no para portátiles.
+fr: économise l'énergie sur le lien vers la carte graphique et les ssd nvme. désactivé peut éviter de petites saccades. pas pour les portables.
+ar: يوفر الطاقة في الوصلة مع بطاقة الرسوميات وأقراص nvme. الإيقاف قد يمنع تقطيعًا بسيطًا. ليس للحواسيب المحمولة.
+
+en: saves the name. your user folder and sign-in stay the same.
+es: guarda el nombre. tu carpeta de usuario y el inicio de sesión no cambian.
+fr: enregistre le nom. ton dossier utilisateur et ta connexion ne changent pas.
+ar: يحفظ الاسم. مجلد المستخدم وتسجيل الدخول يبقيان كما هما.
+
+en: scarlett audio interfaces.
+es: interfaces de audio scarlett.
+fr: interfaces audio scarlett.
+ar: واجهات صوت scarlett.
+
+en: screenshots and screen recording.
+es: capturas y grabación de pantalla.
+fr: captures et enregistrement d'écran.
+ar: لقطات وتسجيل الشاشة.
+
+en: search
+es: buscar
+fr: recherche
+ar: البحث
+
+en: search highlights - disable
+es: resaltados de búsqueda - desactivar
+fr: points forts de la recherche - désactiver
+ar: أبرز عمليات البحث - تعطيل
+
+en: search indexing
+es: indexación de búsqueda
+fr: indexation de la recherche
+ar: فهرسة البحث
+
+en: search...
+es: buscar...
+fr: rechercher...
+ar: بحث...
+
+en: searches windows update for missing and newer drivers and installs them. this can take a few minutes. continue?
+es: busca en windows update drivers que faltan o más nuevos y los instala. puede tardar unos minutos. ¿continuar?
+fr: cherche sur windows update les pilotes manquants et plus récents et les installe. ça peut prendre quelques minutes. continuer ?
+ar: يبحث في تحديث ويندوز عن التعريفات الناقصة والأحدث ويثبّتها. قد يستغرق بضع دقائق. متابعة؟
+
+en: seconds on the clock
+es: segundos en el reloj
+fr: secondes sur l'horloge
+ar: الثواني في الساعة
+
+en: see folders like AppData.
+es: ver carpetas como AppData.
+fr: voir des dossiers comme AppData.
+ar: رؤية مجلدات مثل AppData.
+
+en: see-through start menu, taskbar and windows. off is a little lighter on old pcs.
+es: menú inicio, barra de tareas y ventanas translúcidos. apagado es algo más ligero en pcs viejos.
+fr: menu démarrer, barre des tâches et fenêtres transparents. désactivé, un peu plus léger sur les vieux pc.
+ar: قائمة ابدأ وشريط المهام والنوافذ شفافة. الإيقاف أخف قليلًا على الأجهزة القديمة.
+
+en: select
+es: seleccionar
+fr: sélectionner
+ar: تحديد
+
+en: select a ready-made set of apps
+es: selecciona un grupo de apps ya hecho
+fr: sélectionne un groupe d'applis tout prêt
+ar: اختر مجموعة تطبيقات جاهزة
+
+en: select apps first
+es: selecciona apps primero
+fr: sélectionne d'abord des applis
+ar: حدد التطبيقات أولًا
+
+en: select recommended
+es: seleccionar recomendadas
+fr: sélectionner les recommandées
+ar: تحديد المستحسن
+
+en: select:
+es: seleccionar:
+fr: sélectionner :
+ar: تحديد:
+
+en: selected
+es: seleccionadas
+fr: sélection
+ar: المحدد
+
+en: selected apps: {0}
+es: apps seleccionadas: {0}
+fr: applis sélectionnées : {0}
+ar: التطبيقات المحددة: {0}
+
+en: send files to phones and pcs on your wifi.
+es: envía archivos a móviles y pcs de tu wifi.
+fr: envoie des fichiers aux téléphones et pc de ton wifi.
+ar: أرسل ملفات إلى الهواتف والأجهزة على شبكة الواي فاي.
+
+en: sends the least data to microsoft that your windows edition allows.
+es: envía a microsoft los mínimos datos que permite tu edición de windows.
+fr: envoie à microsoft le minimum de données que ton édition de windows permet.
+ar: يرسل أقل قدر من البيانات لمايكروسوفت يسمح به إصدار ويندوز لديك.
+
+en: service {0}
+es: servicio {0}
+fr: service {0}
+ar: الخدمة {0}
+
+en: service: {0}
+es: servicio: {0}
+fr: service : {0}
+ar: الخدمة: {0}
+
+en: services
+es: servicios
+fr: services
+ar: الخدمات
+
+en: services - set to manual
+es: servicios - poner en manual
+fr: services - passer en manuel
+ar: الخدمات - ضبط على يدوي
+
+en: set
+es: poner
+fr: définir
+ar: تعيين
+
+en: set fan curves from windows.
+es: ajusta curvas de ventilador desde windows.
+fr: règle les courbes de ventilateur depuis windows.
+ar: اضبط منحنيات المراوح من ويندوز.
+
+en: sets diagnostic data to "security" (off). only enterprise, education and ltsc follow it; pro treats it as basic. undo puts it back.
+es: pone los datos de diagnóstico en "seguridad" (apagado). solo enterprise, education y ltsc lo cumplen; pro lo trata como básico. deshacer lo restaura.
+fr: règle les données de diagnostic sur "sécurité" (désactivé). seuls enterprise, education et ltsc le suivent ; pro le traite comme basique. annuler le remet.
+ar: يضبط بيانات التشخيص على "الأمان" (إيقاف). فقط enterprise وeducation وltsc تلتزم به؛ نسخة pro تعامله كأساسي. التراجع يعيده.
+
+en: settings
+es: configuración
+fr: paramètres
+ar: الإعدادات
+
+en: settings are saved for next time.
+es: la configuración se guarda para la próxima vez.
+fr: les paramètres sont gardés pour la prochaine fois.
+ar: تُحفظ الإعدادات للمرة القادمة.
+
+en: settings that need a newer windows than this pc has are always hidden.
+es: los ajustes que necesitan un windows más nuevo que el de este pc siempre se ocultan.
+fr: les réglages qui demandent un windows plus récent que celui de ce pc sont toujours masqués.
+ar: الإعدادات التي تحتاج ويندوز أحدث من الموجود في هذا الجهاز مخفية دائمًا.
+
+en: settings: this pc, what to show, installer
+es: configuración: este pc, qué mostrar, instalador
+fr: paramètres : ce pc, quoi afficher, installeur
+ar: الإعدادات: هذا الجهاز، ما يُعرض، المثبّت
+
+en: setup nags - disable
+es: avisos de configuración - desactivar
+fr: rappels de configuration - désactiver
+ar: تنبيهات الإعداد - تعطيل
+
+en: shadows around windows. off looks flatter and is a little lighter on old graphics cards.
+es: sombras alrededor de las ventanas. apagado se ve más plano y es algo más ligero en gráficas viejas.
+fr: ombres autour des fenêtres. désactivé, plus plat et un peu plus léger sur les vieilles cartes graphiques.
+ar: ظلال حول النوافذ. الإيقاف يبدو أكثر تسطحًا وأخف قليلًا على بطاقات الرسوميات القديمة.
+
+en: shadows under desktop icon names, so they stay readable on any wallpaper.
+es: sombras bajo los nombres de iconos del escritorio, para leerlos sobre cualquier fondo.
+fr: ombres sous les noms des icônes du bureau, pour les lire sur n'importe quel fond.
+ar: ظلال تحت أسماء أيقونات سطح المكتب لتبقى مقروءة على أي خلفية.
+
+en: shadows under mouse pointer
+es: sombra bajo el puntero
+fr: ombre sous le pointeur
+ar: ظل تحت مؤشر الفأرة
+
+en: shadows under windows
+es: sombras bajo las ventanas
+fr: ombres sous les fenêtres
+ar: ظلال تحت النوافذ
+
+en: show
+es: mostrar
+fr: afficher
+ar: عرض
+
+en: show all  ({0} selected)
+es: mostrar todo  ({0} seleccionadas)
+fr: tout afficher  ({0} sélectionnées)
+ar: عرض الكل  ({0} محددة)
+
+en: show all apps
+es: mostrar todas las apps
+fr: afficher toutes les applis
+ar: عرض كل التطبيقات
+
+en: show desktop button
+es: botón mostrar escritorio
+fr: bouton afficher le bureau
+ar: زر إظهار سطح المكتب
+
+en: show edition and activation
+es: mostrar edición y activación
+fr: afficher l'édition et l'activation
+ar: عرض الإصدار والتفعيل
+
+en: show installed
+es: mostrar instaladas
+fr: afficher les installées
+ar: عرض المثبت
+
+en: show installed apps
+es: mostrar apps instaladas
+fr: afficher les applis installées
+ar: عرض التطبيقات المثبتة
+
+en: show one category of apps
+es: mostrar una categoría de apps
+fr: afficher une catégorie d'applis
+ar: عرض فئة واحدة من التطبيقات
+
+en: show only the apps you picked
+es: mostrar solo las apps elegidas
+fr: afficher seulement les applis choisies
+ar: عرض التطبيقات التي اخترتها فقط
+
+en: show pc info
+es: mostrar info del pc
+fr: afficher les infos du pc
+ar: عرض معلومات الجهاز
+
+en: show what the toolkit is doing
+es: mostrar qué está haciendo la herramienta
+fr: afficher ce que fait l'outil
+ar: عرض ما تفعله الأداة
+
+en: show what uses space
+es: mostrar qué ocupa espacio
+fr: afficher ce qui prend de la place
+ar: عرض ما يستهلك المساحة
+
+en: show what was changed
+es: mostrar lo que se cambió
+fr: afficher ce qui a changé
+ar: عرض ما تم تغييره
+
+en: shows after explorer restarts (tweaks do it for you; for switches press "restart explorer").
+es: se ve tras reiniciar el explorador (los ajustes lo hacen solos; con interruptores pulsa "reiniciar explorer").
+fr: visible après le redémarrage de l'explorateur (les réglages le font pour toi ; pour les interrupteurs appuie sur "redémarrer explorer").
+ar: يظهر بعد إعادة تشغيل المستكشف (التعديلات تفعل ذلك تلقائيًا؛ للمفاتيح اضغط "إعادة تشغيل المستكشف").
+
+en: shows battery settings
+es: muestra ajustes de batería
+fr: affiche les réglages batterie
+ar: يعرض إعدادات البطارية
+
+en: shows other windows to fill the rest of the screen after you snap one.
+es: muestra otras ventanas para llenar el resto de la pantalla tras acoplar una.
+fr: montre d'autres fenêtres pour remplir le reste de l'écran après en avoir ancré une.
+ar: يعرض نوافذ أخرى لملء بقية الشاشة بعد إلصاق واحدة.
+
+en: shows the full menu right away, without "show more options".
+es: muestra el menú completo al momento, sin "mostrar más opciones".
+fr: affiche tout le menu directement, sans "afficher d'autres options".
+ar: يعرض القائمة الكاملة فورًا دون "إظهار المزيد من الخيارات".
+
+en: shows the recycle bin icon on the desktop.
+es: muestra el icono de la papelera en el escritorio.
+fr: affiche l'icône de la corbeille sur le bureau.
+ar: يعرض أيقونة سلة المحذوفات على سطح المكتب.
+
+en: shows the whole window while you move it. off shows only an outline.
+es: muestra la ventana entera al moverla. apagado solo muestra el contorno.
+fr: montre toute la fenêtre pendant le déplacement. désactivé, seulement un contour.
+ar: يعرض النافذة كاملة أثناء تحريكها. الإيقاف يعرض إطارها فقط.
+
+en: shows what is filling your drive.
+es: muestra qué está llenando tu disco.
+fr: montre ce qui remplit ton disque.
+ar: يعرض ما يملأ قرصك.
+
+en: shows what windows is doing while it starts and shuts down.
+es: muestra qué hace windows al iniciar y apagarse.
+fr: montre ce que fait windows au démarrage et à l'arrêt.
+ar: يعرض ما يفعله ويندوز أثناء بدء التشغيل والإيقاف.
+
+en: shutdown becomes a real shutdown. fixes some driver and dual boot problems.
+es: apagar pasa a ser un apagado real. arregla algunos problemas de drivers y arranque dual.
+fr: arrêter devient un vrai arrêt. corrige certains problèmes de pilotes et de double démarrage.
+ar: يصبح إيقاف التشغيل إيقافًا حقيقيًا. يصلح بعض مشاكل التعريفات والإقلاع المزدوج.
+
+en: sleep
+es: suspensión
+fr: veille
+ar: السكون
+
+en: sleep when plugged in
+es: suspender enchufado
+fr: veille sur secteur
+ar: السكون عند التوصيل بالكهرباء
+
+en: slide open combo boxes
+es: abrir cuadros combinados deslizando
+fr: ouvrir les listes déroulantes en glissant
+ar: فتح القوائم المنسدلة بانزلاق
+
+en: small animations on buttons and other controls. off feels a bit snappier.
+es: pequeñas animaciones en botones y otros controles. apagado se siente algo más ágil.
+fr: petites animations sur les boutons et autres contrôles. désactivé, un peu plus réactif.
+ar: حركات صغيرة على الأزرار وعناصر التحكم. الإيقاف يبدو أسرع قليلًا.
+
+en: smaller
+es: más pequeño
+fr: plus petit
+ar: أصغر
+
+en: smooth edges of screen fonts
+es: suavizar bordes de las fuentes
+fr: lisser les polices de l'écran
+ar: تنعيم حواف خطوط الشاشة
+
+en: smooths the edges of text (cleartype). keep this on: text looks rough without it.
+es: suaviza los bordes del texto (cleartype). déjalo encendido: el texto se ve áspero sin él.
+fr: lisse les bords du texte (cleartype). garde-le activé : le texte est moche sans.
+ar: ينعّم حواف النص (cleartype). أبقه مفعّلًا: يبدو النص خشنًا بدونه.
+
+en: smooth-scroll list boxes
+es: desplazamiento suave en listas
+fr: défilement doux des listes
+ar: تمرير سلس للقوائم
+
+en: snap layouts on maximize button
+es: diseños de acoplamiento en el botón maximizar
+fr: dispositions d'ancrage sur le bouton agrandir
+ar: تخطيطات الإلصاق على زر التكبير
+
+en: snap suggestions
+es: sugerencias de acoplamiento
+fr: suggestions d'ancrage
+ar: اقتراحات الإلصاق
+
+en: snipping tool
+es: recortes
+fr: outil capture
+ar: أداة القطع
+
+en: solitaire
+es: solitario
+fr: solitaire
+ar: السوليتير
+
+en: sound
+es: sonido
+fr: son
+ar: الصوت
+
+en: sound recorder
+es: grabadora de sonido
+fr: enregistreur vocal
+ar: مسجل الصوت
+
+en: sponsored
+es: patrocinadas
+fr: sponsorisées
+ar: ممولة
+
+en: spotlight and tips - off
+es: spotlight y consejos - apagar
+fr: à la une et astuces - désactiver
+ar: spotlight والنصائح - إيقاف
+
+en: start account badges - disable
+es: avisos de cuenta en inicio - desactivar
+fr: badges de compte dans démarrer - désactiver
+ar: شارات الحساب في قائمة ابدأ - تعطيل
+
+en: start experiences
+es: experiencias de inicio
+fr: expériences de démarrer
+ar: تجارب قائمة ابدأ
+
+en: start menu
+es: menú inicio
+fr: menu démarrer
+ar: قائمة ابدأ
+
+en: start recommendations
+es: recomendaciones de inicio
+fr: recommandations de démarrer
+ar: اقتراحات قائمة ابدأ
+
+en: start shows more pinned apps and fewer recommendations.
+es: inicio muestra más apps ancladas y menos recomendaciones.
+fr: démarrer montre plus d'applis épinglées et moins de recommandations.
+ar: تعرض قائمة ابدأ تطبيقات مثبتة أكثر واقتراحات أقل.
+
+en: start shows the files you opened lately.
+es: inicio muestra los archivos que abriste hace poco.
+fr: démarrer montre les fichiers ouverts récemment.
+ar: تعرض قائمة ابدأ الملفات التي فتحتها مؤخرًا.
+
+en: starts: {0}
+es: inicia: {0}
+fr: démarre : {0}
+ar: يبدأ: {0}
+
+en: startup and services
+es: inicio y servicios
+fr: démarrage et services
+ar: بدء التشغيل والخدمات
+
+en: startup app delay
+es: retraso de apps de inicio
+fr: délai des applis au démarrage
+ar: تأخير تطبيقات بدء التشغيل
+
+en: startup apps
+es: apps de inicio
+fr: applis au démarrage
+ar: تطبيقات بدء التشغيل
+
+en: sticky keys shortcut
+es: atajo de teclas especiales
+fr: raccourci des touches rémanentes
+ar: اختصار المفاتيح الثابتة
+
+en: sticky notes
+es: notas rápidas
+fr: pense-bêtes
+ar: الملاحظات اللاصقة
+
+en: stops errors with deep folders like node_modules.
+es: evita errores con carpetas profundas como node_modules.
+fr: évite les erreurs avec les dossiers profonds comme node_modules.
+ar: يمنع الأخطاء مع المجلدات العميقة مثل node_modules.
+
+en: stops recall taking snapshots of your screen.
+es: impide que recall haga capturas de tu pantalla.
+fr: empêche recall de prendre des captures de ton écran.
+ar: يمنع recall من التقاط صور لشاشتك.
+
+en: stops windows keeping a timeline of the apps and files you open.
+es: impide que windows guarde una línea de tiempo de las apps y archivos que abres.
+fr: empêche windows de garder une chronologie des applis et fichiers ouverts.
+ar: يمنع ويندوز من الاحتفاظ بخط زمني للتطبيقات والملفات التي تفتحها.
+
+en: stops windows update and clears its download folder. continue?
+es: detiene windows update y vacía su carpeta de descargas. ¿continuar?
+fr: arrête windows update et vide son dossier de téléchargement. continuer ?
+ar: يوقف تحديث ويندوز ويمسح مجلد تنزيلاته. متابعة؟
+
+en: stops your pc uploading windows updates to other pcs on the internet.
+es: impide que tu pc suba actualizaciones de windows a otros pcs por internet.
+fr: empêche ton pc d'envoyer des mises à jour windows à d'autres pc sur internet.
+ar: يمنع جهازك من رفع تحديثات ويندوز لأجهزة أخرى عبر الإنترنت.
+
+en: storage
+es: almacenamiento
+fr: stockage
+ar: التخزين
+
+en: storage sense - disable
+es: sensor de almacenamiento - desactivar
+fr: assistant stockage - désactiver
+ar: استشعار التخزين - تعطيل
+
+en: store
+es: tienda
+fr: store
+ar: المتجر
+
+en: store and apps
+es: tienda y apps
+fr: store et applis
+ar: المتجر والتطبيقات
+
+en: store apps can not run in the background. some notifications stop.
+es: las apps de la tienda no pueden funcionar en segundo plano. algunas notificaciones se detienen.
+fr: les applis du store ne tournent plus en arrière-plan. certaines notifications s'arrêtent.
+ar: لا تعمل تطبيقات المتجر في الخلفية. تتوقف بعض الإشعارات.
+
+en: store, winget, basic apps, windows features and policies for enterprise, education and ltsc.
+es: tienda, winget, apps básicas, características de windows y directivas para enterprise, education y ltsc.
+fr: store, winget, applis de base, fonctionnalités windows et stratégies pour enterprise, education et ltsc.
+ar: المتجر وwinget والتطبيقات الأساسية وميزات ويندوز والسياسات لـ enterprise وeducation وltsc.
+
+en: stream games from your pc to another device.
+es: transmite juegos de tu pc a otro dispositivo.
+fr: diffuse les jeux de ton pc sur un autre appareil.
+ar: بث الألعاب من جهازك إلى جهاز آخر.
+
+en: sudo command
+es: comando sudo
+fr: commande sudo
+ar: أمر sudo
+
+en: suggested apps and websites in start.
+es: apps y webs sugeridas en inicio.
+fr: applis et sites suggérés dans démarrer.
+ar: تطبيقات ومواقع مقترحة في قائمة ابدأ.
+
+en: switches change right away. undo puts them back.
+es: los interruptores cambian al momento. deshacer los restaura.
+fr: les interrupteurs changent tout de suite. annuler les remet.
+ar: تتغير المفاتيح فورًا. التراجع يعيدها.
+
+en: sysmain (superfetch)
+es: sysmain (superfetch)
+fr: sysmain (superfetch)
+ar: sysmain (superfetch)
+
+en: system
+es: sistema
+fr: système
+ar: النظام
+
+en: system properties
+es: propiedades del sistema
+fr: propriétés système
+ar: خصائص النظام
+
+en: tailored experiences - disable
+es: experiencias personalizadas - desactivar
+fr: expériences personnalisées - désactiver
+ar: التجارب المخصصة - تعطيل
+
+en: takes effect:
+es: se aplica:
+fr: prend effet :
+ar: يسري:
+
+en: task manager
+es: administrador de tareas
+fr: gestionnaire des tâches
+ar: إدارة المهام
+
+en: task manager with every detail.
+es: administrador de tareas con todos los detalles.
+fr: gestionnaire des tâches avec tous les détails.
+ar: إدارة مهام بكل التفاصيل.
+
+en: taskbar
+es: barra de tareas
+fr: barre des tâches
+ar: شريط المهام
+
+en: taskbar icons centered
+es: iconos centrados en la barra de tareas
+fr: icônes centrées dans la barre des tâches
+ar: أيقونات شريط المهام في المنتصف
+
+en: taskbar on second screens
+es: barra de tareas en otras pantallas
+fr: barre des tâches sur les autres écrans
+ar: شريط المهام على الشاشات الأخرى
+
+en: taskbar search
+es: búsqueda en la barra de tareas
+fr: recherche dans la barre des tâches
+ar: البحث في شريط المهام
+
+en: taskbar task view button
+es: botón vista de tareas
+fr: bouton vue des tâches
+ar: زر عرض المهام في شريط المهام
+
+en: taskbar widgets button
+es: botón de widgets
+fr: bouton widgets
+ar: زر الأدوات في شريط المهام
+
+en: teams (personal)
+es: teams (personal)
+fr: teams (personnel)
+ar: teams (شخصي)
+
+en: telemetry - disable
+es: telemetría - desactivar
+fr: télémétrie - désactiver
+ar: القياس عن بُعد - تعطيل
+
+en: telemetry - off completely
+es: telemetría - apagar del todo
+fr: télémétrie - désactiver complètement
+ar: القياس عن بُعد - إيقاف كامل
+
+en: temperatures and every sensor in your pc.
+es: temperaturas y todos los sensores del pc.
+fr: températures et tous les capteurs du pc.
+ar: درجات الحرارة وكل الحساسات في جهازك.
+
+en: temperatures, fan speeds and clocks.
+es: temperaturas, velocidad de ventiladores y frecuencias.
+fr: températures, vitesse des ventilateurs et fréquences.
+ar: درجات الحرارة وسرعة المراوح والترددات.
+
+en: temporary files - remove
+es: archivos temporales - quitar
+fr: fichiers temporaires - supprimer
+ar: الملفات المؤقتة - إزالة
+
+en: teredo - disable
+es: teredo - desactivar
+fr: teredo - désactiver
+ar: teredo - تعطيل
+
+en: terminal as default console
+es: terminal como consola predeterminada
+fr: terminal comme console par défaut
+ar: الطرفية كوحدة تحكم افتراضية
+
+en: tests how fast your drives are.
+es: mide lo rápidos que son tus discos.
+fr: teste la vitesse de tes disques.
+ar: يختبر سرعة أقراصك.
+
+en: the button does:
+es: el botón hace:
+fr: le bouton fait :
+ar: الزر يفعل:
+
+en: the button that shows all open windows and desktops (same as win+tab).
+es: el botón que muestra todas las ventanas abiertas y escritorios (igual que win+tab).
+fr: le bouton qui montre toutes les fenêtres ouvertes et bureaux (comme win+tab).
+ar: الزر الذي يعرض كل النوافذ المفتوحة وأسطح المكتب (مثل win+tab).
+
+en: the classic nvidia settings window. from the microsoft store.
+es: la ventana clásica de ajustes de nvidia. desde microsoft store.
+fr: la fenêtre classique des réglages nvidia. depuis le microsoft store.
+ar: نافذة إعدادات nvidia الكلاسيكية. من متجر مايكروسوفت.
+
+en: the cpu never drops below its full clock speed while plugged in (minimum processor state 100%). a bit more heat and power use. battery is not changed.
+es: la cpu nunca baja de su velocidad máxima enchufada (estado mínimo del procesador 100%). algo más de calor y consumo. la batería no cambia.
+fr: le cpu ne descend jamais sous sa fréquence maximale sur secteur (état minimal du processeur 100%). un peu plus de chaleur et de consommation. la batterie ne change pas.
+ar: لا تنخفض سرعة المعالج عن أقصاها عند التوصيل بالكهرباء (الحد الأدنى لحالة المعالج 100%). حرارة واستهلاك أكثر قليلًا. البطارية لا تتغير.
+
+en: the fastest way to see what fills your drive.
+es: la forma más rápida de ver qué llena tu disco.
+fr: le moyen le plus rapide de voir ce qui remplit ton disque.
+ar: أسرع طريقة لرؤية ما يملأ قرصك.
+
+en: the full policy editor (gpedit). comes with pro, enterprise and education.
+es: el editor de directivas completo (gpedit). viene con pro, enterprise y education.
+fr: l'éditeur de stratégies complet (gpedit). fourni avec pro, enterprise et education.
+ar: محرر السياسات الكامل (gpedit). يأتي مع pro وenterprise وeducation.
+
+en: the menu item you click fades out.
+es: el elemento de menú que pulsas se desvanece.
+fr: l'élément de menu cliqué s'estompe.
+ar: يتلاشى عنصر القائمة الذي تنقره.
+
+en: the microsoft store copy of spotify. not in "recommended", in case you use it.
+es: la versión de spotify de microsoft store. no está en "recomendado", por si la usas.
+fr: la version microsoft store de spotify. pas dans "recommandé", au cas où tu l'utilises.
+ar: نسخة spotify من متجر مايكروسوفت. ليست ضمن "المستحسن" في حال كنت تستخدمها.
+
+en: the name windows shows on the sign-in screen, start and settings
+es: el nombre que windows muestra al iniciar sesión, en inicio y en configuración
+fr: le nom que windows affiche à la connexion, dans démarrer et les paramètres
+ar: الاسم الذي يعرضه ويندوز في شاشة الدخول وقائمة ابدأ والإعدادات
+
+en: the number pad works right away when the pc starts.
+es: el teclado numérico funciona nada más arrancar el pc.
+fr: le pavé numérique marche dès le démarrage du pc.
+ar: تعمل لوحة الأرقام فور بدء تشغيل الجهاز.
+
+en: the pc goes to sleep when you leave it. off: it never sleeps while plugged in (the screen still turns off). good for downloads and game servers.
+es: el pc se suspende al dejarlo. apagado: nunca se suspende enchufado (la pantalla sí se apaga). bueno para descargas y servidores de juegos.
+fr: le pc se met en veille quand tu le laisses. désactivé : jamais de veille sur secteur (l'écran s'éteint quand même). pratique pour les téléchargements et serveurs de jeu.
+ar: ينام الجهاز عندما تتركه. إيقاف: لا ينام أبدًا عند التوصيل بالكهرباء (الشاشة تنطفئ رغم ذلك). مفيد للتنزيلات وخوادم الألعاب.
+
+en: the print screen key lets you pick an area to capture. off: it copies the whole screen.
+es: la tecla impr pant te deja elegir un área. apagado: copia toda la pantalla.
+fr: la touche impr écran te laisse choisir une zone. désactivé : elle copie tout l'écran.
+ar: زر print screen يتيح لك اختيار منطقة لالتقاطها. إيقاف: ينسخ الشاشة كاملة.
+
+en: the rest of "run all" was skipped.
+es: el resto de "ejecutar todo" se omitió.
+fr: le reste de "tout lancer" a été ignoré.
+ar: تم تخطي بقية "تشغيل الكل".
+
+en: the same list as "adjust the appearance and performance of windows".
+es: la misma lista que "ajustar la apariencia y rendimiento de windows".
+fr: la même liste que "ajuster l'apparence et les performances de windows".
+ar: نفس قائمة "ضبط مظهر وأداء ويندوز".
+
+en: the see-through blue box when you drag to select files.
+es: el cuadro azul translúcido al arrastrar para seleccionar archivos.
+fr: le rectangle bleu transparent quand tu glisses pour sélectionner des fichiers.
+ar: المربع الأزرق الشفاف عند السحب لتحديد الملفات.
+
+en: the switches show how your pc is set now and change it right away.
+es: los interruptores muestran cómo está tu pc ahora y lo cambian al momento.
+fr: les interrupteurs montrent le réglage actuel du pc et le changent tout de suite.
+ar: تعرض المفاتيح إعدادات جهازك الحالية وتغيّرها فورًا.
+
+en: the switches show how your pc is set now. pick a preset or change them, then hold apply at the top right.
+es: los interruptores muestran cómo está tu pc ahora. elige un perfil o cámbialos y mantén aplicar arriba a la derecha.
+fr: les interrupteurs montrent le réglage actuel du pc. choisis un préréglage ou change-les, puis maintiens appliquer en haut à droite.
+ar: تعرض المفاتيح إعدادات جهازك الحالية. اختر إعدادًا جاهزًا أو غيّرها، ثم اضغط مطولًا على تطبيق أعلى اليمين.
+
+en: the taskbar and start use your accent color. needs "dark taskbar and start" on.
+es: la barra de tareas e inicio usan tu color de énfasis. requiere "barra de tareas e inicio oscuros".
+fr: la barre des tâches et démarrer utilisent ta couleur d'accent. demande "barre des tâches et démarrer sombres".
+ar: يستخدم شريط المهام وقائمة ابدأ لون التمييز. يتطلب تفعيل "شريط مهام وقائمة ابدأ داكنان".
+
+en: the taskbar animates when apps open, close or flash.
+es: la barra de tareas se anima cuando las apps se abren, cierran o parpadean.
+fr: la barre des tâches s'anime quand les applis s'ouvrent, se ferment ou clignotent.
+ar: يتحرك شريط المهام عند فتح التطبيقات أو إغلاقها أو وميضها.
+
+en: the taskbar clock shows seconds too.
+es: el reloj de la barra de tareas también muestra segundos.
+fr: l'horloge de la barre des tâches affiche aussi les secondes.
+ar: تعرض ساعة شريط المهام الثواني أيضًا.
+
+en: the weather / news button.
+es: el botón del tiempo / noticias.
+fr: le bouton météo / actualités.
+ar: زر الطقس / الأخبار.
+
+en: the win+g overlay: recording, fps counter, xbox chat.
+es: la superposición win+g: grabación, contador de fps, chat de xbox.
+fr: l'overlay win+g : enregistrement, compteur fps, chat xbox.
+ar: واجهة win+g: التسجيل وعداد الإطارات ودردشة إكس بوكس.
+
+en: the windows security icon in the taskbar corner. best left on.
+es: el icono de seguridad de windows en la esquina de la barra de tareas. mejor dejarlo encendido.
+fr: l'icône sécurité windows dans le coin de la barre des tâches. mieux vaut la laisser.
+ar: أيقونة أمان ويندوز في زاوية شريط المهام. الأفضل إبقاؤها.
+
+en: this app is on this pc.
+es: esta app está en este pc.
+fr: cette appli est sur ce pc.
+ar: هذا التطبيق موجود على هذا الجهاز.
+
+en: this pc
+es: este pc
+fr: ce pc
+ar: هذا الجهاز
+
+en: this pc on desktop
+es: este equipo en el escritorio
+fr: ce pc sur le bureau
+ar: هذا الكمبيوتر على سطح المكتب
+
+en: this pc: {0}. showing what fits (change it in settings, the gear at the bottom left).
+es: este pc: {0}. se muestra lo que encaja (cámbialo en configuración, el engranaje abajo a la izquierda).
+fr: ce pc : {0}. affichage de ce qui convient (change-le dans paramètres, l'engrenage en bas à gauche).
+ar: هذا الجهاز: {0}. يُعرض ما يناسبه (غيّره من الإعدادات، الترس أسفل اليسار).
+
+en: thumbnails instead of icons
+es: miniaturas en vez de iconos
+fr: miniatures au lieu d'icônes
+ar: صور مصغرة بدلًا من الأيقونات
+
+en: tick apps first
+es: marca apps primero
+fr: coche d'abord des applis
+ar: حدد التطبيقات أولًا
+
+en: tick tweaks first
+es: marca ajustes primero
+fr: coche d'abord des réglages
+ar: حدد التعديلات أولًا
+
+en: tick what you want, then hold the blue button at the top right. point at a name to read what it does.
+es: marca lo que quieres y mantén el botón azul arriba a la derecha. apunta a un nombre para leer qué hace.
+fr: coche ce que tu veux, puis maintiens le bouton bleu en haut à droite. pointe un nom pour lire ce qu'il fait.
+ar: حدد ما تريد، ثم اضغط مطولًا على الزر الأزرق أعلى اليمين. أشر إلى اسم لتقرأ ما يفعله.
+
+en: tip
+es: consejo
+fr: astuce
+ar: نصيحة
+
+en: tips
+es: consejos
+fr: astuces
+ar: النصائح
+
+en: to do
+es: tareas
+fr: tâches
+ar: المهام
+
+en: tooltips like this one fade in.
+es: las ayudas como esta aparecen con fundido.
+fr: les info-bulles comme celle-ci apparaissent en fondu.
+ar: تظهر التلميحات مثل هذا بتلاشٍ.
+
+en: translucent selection rectangle
+es: rectángulo de selección translúcido
+fr: rectangle de sélection transparent
+ar: مستطيل تحديد شفاف
+
+en: transparency effects
+es: efectos de transparencia
+fr: effets de transparence
+ar: تأثيرات الشفافية
+
+en: trims ssds and defragments hard drives, like windows does on its schedule. safe to run any time.
+es: optimiza ssds y desfragmenta discos duros, como hace windows según su horario. seguro en cualquier momento.
+fr: optimise les ssd et défragmente les disques durs, comme windows le fait selon son planning. sans risque à tout moment.
+ar: ينفذ trim لأقراص ssd ويلغي تجزئة الأقراص الصلبة كما يفعل ويندوز في جدوله. آمن في أي وقت.
+
+en: tune and monitor ryzen cpus. not in winget: opens amd's page.
+es: ajusta y monitoriza cpus ryzen. no está en winget: abre la página de amd.
+fr: règle et surveille les cpu ryzen. pas dans winget : ouvre la page d'amd.
+ar: ضبط ومراقبة معالجات ryzen. غير موجود في winget: يفتح صفحة amd.
+
+en: tune and stress test intel cpus.
+es: ajusta y somete a prueba de estrés cpus intel.
+fr: règle et teste en charge les cpu intel.
+ar: ضبط معالجات intel واختبار تحملها.
+
+en: turn off if you never print. printing stops working while it is off.
+es: apágalo si nunca imprimes. imprimir deja de funcionar mientras esté apagado.
+fr: désactive si tu n'imprimes jamais. l'impression ne marche plus tant que c'est désactivé.
+ar: أوقفه إن كنت لا تطبع أبدًا. تتوقف الطباعة ما دام متوقفًا.
+
+en: turns ipv6 off completely (this also covers "prefer ipv4"). only if ipv6 causes problems on your network. needs a restart.
+es: apaga ipv6 por completo (esto incluye "preferir ipv4"). solo si ipv6 da problemas en tu red. requiere reiniciar.
+fr: désactive complètement ipv6 (ça couvre aussi "préférer ipv4"). seulement si ipv6 pose problème sur ton réseau. redémarrage requis.
+ar: يوقف ipv6 تمامًا (يشمل أيضًا "تفضيل ipv4"). فقط إذا سبّب ipv6 مشاكل في شبكتك. يتطلب إعادة التشغيل.
+
+en: turns off an old ipv6 tunnel. can lower ping in some games, can break xbox party chat.
+es: apaga un túnel ipv6 antiguo. puede bajar el ping en algunos juegos, puede romper el chat de grupo de xbox.
+fr: désactive un vieux tunnel ipv6. peut baisser le ping dans certains jeux, peut casser le chat de groupe xbox.
+ar: يوقف نفق ipv6 قديمًا. قد يقلل البينغ في بعض الألعاب، وقد يعطّل دردشة مجموعات إكس بوكس.
+
+en: turns off copilot and hides its button.
+es: apaga copilot y oculta su botón.
+fr: désactive copilot et masque son bouton.
+ar: يوقف copilot ويخفي زره.
+
+en: turns off intel management service. only used by company it remote management (vpro). intel pcs only.
+es: apaga el servicio de administración de intel. solo lo usa la gestión remota de ti de empresas (vpro). solo pcs intel.
+fr: désactive le service de gestion intel. utilisé seulement pour la gestion à distance en entreprise (vpro). pc intel uniquement.
+ar: يوقف خدمة إدارة intel. تستخدم فقط للإدارة عن بُعد في الشركات (vpro). أجهزة intel فقط.
+
+en: turns on hyper-v. you need to restart the pc after. continue?
+es: activa hyper-v. luego hay que reiniciar el pc. ¿continuar?
+fr: active hyper-v. il faut redémarrer le pc après. continuer ?
+ar: يشغّل hyper-v. تحتاج لإعادة تشغيل الجهاز بعدها. متابعة؟
+
+en: turns on the windows subsystem for linux. you need to restart the pc after. continue?
+es: activa el subsistema de windows para linux. luego hay que reiniciar el pc. ¿continuar?
+fr: active le sous-système windows pour linux. il faut redémarrer le pc après. continuer ?
+ar: يشغّل نظام ويندوز الفرعي لـ لينكس. تحتاج لإعادة تشغيل الجهاز بعدها. متابعة؟
+
+en: turns on windows sandbox. you need to restart the pc after. continue?
+es: activa windows sandbox. luego hay que reiniciar el pc. ¿continuar?
+fr: active windows sandbox. il faut redémarrer le pc après. continuer ?
+ar: يشغّل windows sandbox. تحتاج لإعادة تشغيل الجهاز بعدها. متابعة؟
+
+en: tweaks
+es: ajustes
+fr: réglages
+ar: التعديلات
+
+en: tweaks running
+es: aplicando ajustes
+fr: réglages en cours
+ar: التعديلات قيد التشغيل
+
+en: type
+es: tipo
+fr: type
+ar: النوع
+
+en: type "sudo" before a command in a terminal to run it as admin, like on linux and mac.
+es: escribe "sudo" antes de un comando en una terminal para ejecutarlo como administrador, como en linux y mac.
+fr: tape "sudo" avant une commande dans un terminal pour la lancer en admin, comme sur linux et mac.
+ar: اكتب "sudo" قبل أمر في الطرفية لتشغيله كمسؤول، كما في لينكس وماك.
+
+en: ultimate
+es: máximo
+fr: ultimate
+ar: الأقصى
+
+en: undo
+es: deshacer
+fr: annuler
+ar: تراجع
+
+en: undo all toolkit changes
+es: deshacer todos los cambios de la herramienta
+fr: annuler tous les changements de l'outil
+ar: التراجع عن كل تغييرات الأداة
+
+en: undo puts it back.
+es: deshacer lo restaura.
+fr: annuler le remet.
+ar: التراجع يعيده.
+
+en: undo: putting back {0} settings.
+es: deshacer: restaurando {0} ajustes.
+fr: annulation : remise de {0} réglages.
+ar: تراجع: جارٍ إرجاع {0} إعدادات.
+
+en: undone
+es: deshecho
+fr: annulé
+ar: تم التراجع
+
+en: uninstall
+es: desinstalar
+fr: désinstaller
+ar: إلغاء التثبيت
+
+en: uninstall {0}
+es: desinstalar {0}
+fr: désinstaller {0}
+ar: إلغاء تثبيت {0}
+
+en: uninstall selected
+es: desinstalar seleccionadas
+fr: désinstaller la sélection
+ar: إلغاء تثبيت المحدد
+
+en: uninstalling
+es: desinstalando
+fr: désinstallation
+ar: جارٍ إلغاء التثبيت
+
+en: uninstalling {0} apps with {1}
+es: desinstalando {0} apps con {1}
+fr: désinstallation de {0} applis avec {1}
+ar: جارٍ إلغاء تثبيت {0} تطبيقات باستخدام {1}
+
+en: uninstalling: {0}
+es: desinstalando: {0}
+fr: désinstallation : {0}
+ar: جارٍ إلغاء تثبيت: {0}
+
+en: uninstalls onedrive. files already in your onedrive folder stay on the pc.
+es: desinstala onedrive. los archivos que ya están en tu carpeta onedrive se quedan en el pc.
+fr: désinstalle onedrive. les fichiers déjà dans ton dossier onedrive restent sur le pc.
+ar: يلغي تثبيت onedrive. الملفات الموجودة في مجلد onedrive تبقى على الجهاز.
+
+en: uninstalls the selected apps. press and hold for 2 seconds.
+es: desinstala las apps seleccionadas. mantén pulsado 2 segundos.
+fr: désinstalle les applis sélectionnées. maintiens appuyé 2 secondes.
+ar: يلغي تثبيت التطبيقات المحددة. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: update
+es: actualizar
+fr: mettre à jour
+ar: تحديث
+
+en: update {0}
+es: actualizar {0}
+fr: mettre à jour {0}
+ar: تحديث {0}
+
+en: update and remap xbox controllers. from the microsoft store.
+es: actualiza y reasigna mandos de xbox. desde microsoft store.
+fr: met à jour et reprogramme les manettes xbox. depuis le microsoft store.
+ar: تحديث أذرع تحكم إكس بوكس وإعادة تعيين أزرارها. من متجر مايكروسوفت.
+
+en: update auto restart - disable
+es: reinicio automático por actualización - desactivar
+fr: redémarrage auto après mise à jour - désactiver
+ar: إعادة التشغيل التلقائي للتحديث - تعطيل
+
+en: updates
+es: actualizaciones
+fr: mises à jour
+ar: التحديثات
+
+en: updates the dlss files inside your games.
+es: actualiza los archivos dlss de tus juegos.
+fr: met à jour les fichiers dlss de tes jeux.
+ar: يحدّث ملفات dlss داخل ألعابك.
+
+en: updates the selected apps to their newest version. apps that are not installed are skipped. press and hold for 2 seconds.
+es: actualiza las apps seleccionadas a su versión más nueva. las que no están instaladas se omiten. mantén pulsado 2 segundos.
+fr: met à jour les applis sélectionnées vers leur dernière version. celles non installées sont ignorées. maintiens appuyé 2 secondes.
+ar: يحدّث التطبيقات المحددة لأحدث إصدار. يتخطى غير المثبت منها. اضغط مع الاستمرار لمدة ثانيتين.
+
+en: updating
+es: actualizando
+fr: mise à jour
+ar: جارٍ التحديث
+
+en: updating {0} apps with {1}
+es: actualizando {0} apps con {1}
+fr: mise à jour de {0} applis avec {1}
+ar: جارٍ تحديث {0} تطبيقات باستخدام {1}
+
+en: usb selective suspend
+es: suspensión selectiva de usb
+fr: suspension sélective usb
+ar: التعليق الانتقائي لـ usb
+
+en: use this when installing apps fails. resets the app sources and re-registers app installer.
+es: úsalo cuando falla la instalación de apps. restablece los orígenes de apps y vuelve a registrar app installer.
+fr: à utiliser quand l'installation d'applis échoue. réinitialise les sources et réenregistre app installer.
+ar: استخدمه عند فشل تثبيت التطبيقات. يعيد ضبط مصادر التطبيقات ويعيد تسجيل app installer.
+
+en: use when "check disk health" finds problems. the repair runs when the pc restarts.
+es: úsalo cuando "comprobar salud del disco" encuentra problemas. la reparación se hace al reiniciar el pc.
+fr: à utiliser quand "vérifier la santé du disque" trouve des problèmes. la réparation se fait au redémarrage.
+ar: استخدمه عندما يجد "فحص سلامة القرص" مشاكل. يعمل الإصلاح عند إعادة تشغيل الجهاز.
+
+en: uses your phone as a webcam or shows it in file explorer.
+es: usa tu móvil como webcam o lo muestra en el explorador.
+fr: utilise ton téléphone comme webcam ou l'affiche dans l'explorateur.
+ar: يستخدم هاتفك ككاميرا ويب أو يعرضه في المستكشف.
+
+en: utilities
+es: utilidades
+fr: utilitaires
+ar: الأدوات
+
+en: variable refresh rate
+es: frecuencia de actualización variable
+fr: fréquence de rafraîchissement variable
+ar: معدل التحديث المتغير
+
+en: version
+es: versión
+fr: version
+ar: الإصدار
+
+en: virtual audio mixer for streaming and mics.
+es: mezclador de audio virtual para streaming y micros.
+fr: mixeur audio virtuel pour le streaming et les micros.
+ar: خلّاط صوت افتراضي للبث والميكروفونات.
+
+en: visual effect: {0}
+es: efecto visual: {0}
+fr: effet visuel : {0}
+ar: تأثير مرئي: {0}
+
+en: visual effects
+es: efectos visuales
+fr: effets visuels
+ar: التأثيرات المرئية
+
+en: volume for each app from the taskbar.
+es: volumen de cada app desde la barra de tareas.
+fr: volume de chaque appli depuis la barre des tâches.
+ar: مستوى صوت كل تطبيق من شريط المهام.
+
+en: wait for the current task to finish.
+es: espera a que termine la tarea actual.
+fr: attends la fin de la tâche en cours.
+ar: انتظر حتى تنتهي المهمة الحالية.
+
+en: weather
+es: el tiempo
+fr: météo
+ar: الطقس
+
+en: web results in start search
+es: resultados web en la búsqueda de inicio
+fr: résultats web dans la recherche de démarrer
+ar: نتائج الويب في بحث قائمة ابدأ
+
+en: website
+es: web
+fr: site web
+ar: الموقع
+
+en: website language access - disable
+es: acceso de webs al idioma - desactivar
+fr: accès des sites à la langue - désactiver
+ar: وصول المواقع إلى اللغة - تعطيل
+
+en: websites can no longer read your language list to show local content.
+es: las webs ya no pueden leer tu lista de idiomas para mostrar contenido local.
+fr: les sites ne peuvent plus lire ta liste de langues pour afficher du contenu local.
+ar: لن تتمكن المواقع من قراءة قائمة لغاتك لعرض محتوى محلي.
+
+en: what the install page uses to install, update and uninstall apps.
+es: lo que usa la página instalar para instalar, actualizar y desinstalar apps.
+fr: ce que la page installer utilise pour installer, mettre à jour et désinstaller.
+ar: ما تستخدمه صفحة التثبيت لتثبيت التطبيقات وتحديثها وإلغاء تثبيتها.
+
+en: what the toolkit found on this pc, what it shows, and how it installs apps.
+es: lo que la herramienta encontró en este pc, qué muestra y cómo instala apps.
+fr: ce que l'outil a trouvé sur ce pc, ce qu'il affiche et comment il installe les applis.
+ar: ما وجدته الأداة في هذا الجهاز، وما تعرضه، وكيف تثبّت التطبيقات.
+
+en: what the toolkit found. it uses this to show the apps and settings that fit.
+es: lo que encontró la herramienta. lo usa para mostrar las apps y ajustes que encajan.
+fr: ce que l'outil a trouvé. il s'en sert pour afficher les applis et réglages qui conviennent.
+ar: ما وجدته الأداة. تستخدمه لعرض التطبيقات والإعدادات المناسبة.
+
+en: what to show
+es: qué mostrar
+fr: quoi afficher
+ar: ما يُعرض
+
+en: when you plug in a mouse, keyboard or headset, windows stops installing the maker's app by itself (like razer or logitech). drivers still install.
+es: al conectar un ratón, teclado o cascos, windows deja de instalar solo la app del fabricante (como razer o logitech). los drivers se siguen instalando.
+fr: quand tu branches une souris, un clavier ou un casque, windows n'installe plus seul l'appli du fabricant (comme razer ou logitech). les pilotes s'installent quand même.
+ar: عند توصيل فأرة أو لوحة مفاتيح أو سماعة، يتوقف ويندوز عن تثبيت تطبيق الشركة تلقائيًا (مثل razer أو logitech). التعريفات تُثبَّت كالمعتاد.
+
+en: which windows you have, and whether it is activated.
+es: qué windows tienes y si está activado.
+fr: quel windows tu as, et s'il est activé.
+ar: أي إصدار ويندوز لديك وهل هو مفعّل.
+
+en: widgets
+es: widgets
+fr: widgets
+ar: الأدوات
+
+en: wi-fi sense - disable
+es: sensor wi-fi - desactivar
+fr: wi-fi sense - désactiver
+ar: wi-fi sense - تعطيل
+
+en: win+shift+s stops working without it.
+es: win+shift+s deja de funcionar sin ella.
+fr: win+shift+s ne marche plus sans lui.
+ar: يتوقف win+shift+s عن العمل بدونها.
+
+en: window contents while dragging
+es: contenido de la ventana al arrastrar
+fr: contenu de la fenêtre pendant le déplacement
+ar: محتوى النافذة أثناء السحب
+
+en: window snapping
+es: acoplar ventanas
+fr: ancrage des fenêtres
+ar: إلصاق النوافذ
+
+en: window title bars and borders use your accent color instead of white or black.
+es: las barras de título y bordes usan tu color de énfasis en vez de blanco o negro.
+fr: les barres de titre et bordures utilisent ta couleur d'accent au lieu du blanc ou noir.
+ar: تستخدم أشرطة العنوان والحواف لون التمييز بدلًا من الأبيض أو الأسود.
+
+en: windows and keyboard
+es: ventanas y teclado
+fr: fenêtres et clavier
+ar: النوافذ ولوحة المفاتيح
+
+en: windows apps
+es: apps de windows
+fr: applis windows
+ar: تطبيقات ويندوز
+
+en: windows bundles small network packets together. off sends them right away, which can lower ping in online games. downloads are not slower.
+es: windows agrupa paquetes de red pequeños. apagado los envía al momento, lo que puede bajar el ping en juegos online. las descargas no son más lentas.
+fr: windows regroupe les petits paquets réseau. désactivé les envoie tout de suite, ce qui peut baisser le ping en ligne. les téléchargements ne ralentissent pas.
+ar: يجمّع ويندوز حزم الشبكة الصغيرة معًا. الإيقاف يرسلها فورًا مما قد يقلل البينغ في الألعاب عبر الإنترنت. التنزيلات لا تبطؤ.
+
+en: windows features
+es: características de windows
+fr: fonctionnalités windows
+ar: ميزات ويندوز
+
+en: windows gives the game priority and pauses updates while you play.
+es: windows da prioridad al juego y pausa actualizaciones mientras juegas.
+fr: windows donne la priorité au jeu et met les mises à jour en pause pendant que tu joues.
+ar: يعطي ويندوز الأولوية للعبة ويوقف التحديثات مؤقتًا أثناء اللعب.
+
+en: windows limits network traffic while media plays. off can help online games.
+es: windows limita el tráfico de red mientras se reproduce multimedia. apagado puede ayudar en juegos online.
+fr: windows limite le trafic réseau pendant la lecture de médias. désactivé peut aider les jeux en ligne.
+ar: يقيّد ويندوز حركة الشبكة أثناء تشغيل الوسائط. الإيقاف قد يفيد الألعاب عبر الإنترنت.
+
+en: windows puts cpu cores to sleep when it thinks they are not needed. off keeps every core awake, for steadier fps. not for laptops.
+es: windows duerme núcleos de cpu cuando cree que no hacen falta. apagado los mantiene todos despiertos, para fps más estables. no para portátiles.
+fr: windows endort des cœurs cpu quand il pense qu'ils ne servent pas. désactivé garde tous les cœurs actifs, pour des fps plus stables. pas pour les portables.
+ar: يُنيم ويندوز أنوية المعالج حين يظن أنها غير لازمة. الإيقاف يبقي كل الأنوية نشطة لإطارات أكثر ثباتًا. ليس للحواسيب المحمولة.
+
+en: windows sandbox - turn on
+es: windows sandbox - activar
+fr: windows sandbox - activer
+ar: windows sandbox - تشغيل
+
+en: windows security icon
+es: icono de seguridad de windows
+fr: icône sécurité windows
+ar: أيقونة أمان ويندوز
+
+en: windows slows background apps to save power. off keeps them at full speed. not for laptops.
+es: windows ralentiza las apps en segundo plano para ahorrar energía. apagado las mantiene a toda velocidad. no para portátiles.
+fr: windows ralentit les applis en arrière-plan pour économiser l'énergie. désactivé les garde à pleine vitesse. pas pour les portables.
+ar: يبطئ ويندوز تطبيقات الخلفية لتوفير الطاقة. الإيقاف يبقيها بكامل سرعتها. ليس للحواسيب المحمولة.
+
+en: windows squeezes ram that is not in use, so more fits. costs a little cpu. with 16 gb or more, off can feel a bit smoother.
+es: windows comprime la ram que no se usa para que quepa más. cuesta algo de cpu. con 16 gb o más, apagado puede ir algo más fluido.
+fr: windows compresse la ram inutilisée pour en caser plus. coûte un peu de cpu. avec 16 go ou plus, désactivé peut être un peu plus fluide.
+ar: يضغط ويندوز الذاكرة غير المستخدمة ليتسع المزيد. يكلّف قليلًا من المعالج. مع 16 جيجابايت أو أكثر قد يكون الإيقاف أسلس قليلًا.
+
+en: windows squeezes ram that is not in use, so more fits. costs a little cpu. with 16 gb or more, off can feel a bit smoother. needs a restart.
+es: windows comprime la ram que no se usa para que quepa más. cuesta algo de cpu. con 16 gb o más, apagado puede ir algo más fluido. requiere reiniciar.
+fr: windows compresse la ram inutilisée pour en caser plus. coûte un peu de cpu. avec 16 go ou plus, désactivé peut être un peu plus fluide. redémarrage requis.
+ar: يضغط ويندوز الذاكرة غير المستخدمة ليتسع المزيد. يكلّف قليلًا من المعالج. مع 16 جيجابايت أو أكثر قد يكون الإيقاف أسلس قليلًا. يتطلب إعادة التشغيل.
+
+en: windows stops collecting what you type and write to "improve" suggestions.
+es: windows deja de recoger lo que tecleas y escribes para "mejorar" sugerencias.
+fr: windows ne collecte plus ce que tu tapes et écris pour "améliorer" les suggestions.
+ar: يتوقف ويندوز عن جمع ما تكتبه "لتحسين" الاقتراحات.
+
+en: windows stops deleting old downloads and recycle bin files by itself.
+es: windows deja de borrar solo descargas viejas y archivos de la papelera.
+fr: windows ne supprime plus seul les vieux téléchargements et la corbeille.
+ar: يتوقف ويندوز عن حذف التنزيلات القديمة وملفات سلة المحذوفات تلقائيًا.
+
+en: windows stops keeping track of which apps you open. the "most used" list in start stays empty.
+es: windows deja de registrar qué apps abres. la lista "más usadas" de inicio queda vacía.
+fr: windows ne suit plus les applis que tu ouvres. la liste "plus utilisées" de démarrer reste vide.
+ar: يتوقف ويندوز عن تتبع التطبيقات التي تفتحها. تبقى قائمة "الأكثر استخدامًا" في قائمة ابدأ فارغة.
+
+en: windows stops sharing wi-fi hotspot info and joining suggested open hotspots by itself.
+es: windows deja de compartir info de puntos wi-fi y de unirse solo a redes abiertas sugeridas.
+fr: windows ne partage plus les infos des points d'accès wi-fi et ne rejoint plus seul les réseaux ouverts suggérés.
+ar: يتوقف ويندوز عن مشاركة معلومات نقاط الواي فاي والانضمام تلقائيًا للشبكات المفتوحة المقترحة.
+
+en: windows tools
+es: herramientas de windows
+fr: outils windows
+ar: أدوات ويندوز
+
+en: windows update
+es: windows update
+fr: windows update
+ar: تحديث ويندوز
+
+en: windows update stops replacing your drivers (like your graphics driver). you update them yourself.
+es: windows update deja de reemplazar tus drivers (como el de gráficos). los actualizas tú.
+fr: windows update ne remplace plus tes pilotes (comme le pilote graphique). tu les mets à jour toi-même.
+ar: يتوقف تحديث ويندوز عن استبدال تعريفاتك (مثل تعريف الرسوميات). تحدّثها بنفسك.
+
+en: windows update will not restart the pc while you are signed in.
+es: windows update no reiniciará el pc mientras tengas la sesión iniciada.
+fr: windows update ne redémarrera pas le pc tant que tu es connecté.
+ar: لن يعيد تحديث ويندوز تشغيل الجهاز ما دمت مسجّل الدخول.
+
+en: windows waits a few seconds before starting your startup apps.
+es: windows espera unos segundos antes de abrir tus apps de inicio.
+fr: windows attend quelques secondes avant de lancer tes applis de démarrage.
+ar: ينتظر ويندوز بضع ثوانٍ قبل تشغيل تطبيقات بدء التشغيل.
+
+en: windows will check and repair c: the next time the pc starts. that start takes longer (sometimes 10+ minutes). continue?
+es: windows comprobará y reparará c: la próxima vez que arranque el pc. ese arranque tardará más (a veces más de 10 minutos). ¿continuar?
+fr: windows vérifiera et réparera c: au prochain démarrage. ce démarrage sera plus long (parfois plus de 10 minutes). continuer ?
+ar: سيفحص ويندوز القرص c: ويصلحه عند بدء التشغيل التالي. سيستغرق ذلك وقتًا أطول (أحيانًا أكثر من 10 دقائق). متابعة؟
+
+en: windows zoom in and out when you minimize or maximize them. off makes it instant.
+es: las ventanas se amplían y reducen al minimizar o maximizar. apagado lo hace al instante.
+fr: les fenêtres zooment quand tu les réduis ou agrandis. désactivé, c'est instantané.
+ar: تتكبر النوافذ وتتصغر عند تصغيرها أو تكبيرها. الإيقاف يجعل ذلك فوريًا.
+
+en: with more than one screen: off removes the taskbar from your other screens, only the main screen keeps one.
+es: con más de una pantalla: apagado quita la barra de tareas de las otras pantallas, solo la principal la mantiene.
+fr: avec plusieurs écrans : désactivé retire la barre des tâches des autres écrans, seul l'écran principal la garde.
+ar: مع أكثر من شاشة: الإيقاف يزيل شريط المهام من الشاشات الأخرى، وتحتفظ الشاشة الرئيسية به فقط.
+
+en: wooting keyboards. not in winget: opens the download page.
+es: teclados wooting. no está en winget: abre la página de descarga.
+fr: claviers wooting. pas dans winget : ouvre la page de téléchargement.
+ar: لوحات مفاتيح wooting. غير موجود في winget: يفتح صفحة التنزيل.
+
+en: work
+es: trabajo
+fr: travail
+ar: العمل
+
+en: work or school account: your organization sets the name.
+es: cuenta de trabajo o escuela: tu organización pone el nombre.
+fr: compte professionnel ou scolaire : ton organisation définit le nom.
+ar: حساب عمل أو دراسة: مؤسستك تحدد الاسم.
+
+en: working
+es: trabajando
+fr: en cours
+ar: قيد العمل
+
+en: working: {0}
+es: trabajando: {0}
+fr: en cours : {0}
+ar: قيد العمل: {0}
+
+en: works after you restart the pc or sign out.
+es: funciona tras reiniciar el pc o cerrar sesión.
+fr: marche après redémarrage du pc ou déconnexion.
+ar: يعمل بعد إعادة تشغيل الجهاز أو تسجيل الخروج.
+
+en: works right away.
+es: funciona al momento.
+fr: marche tout de suite.
+ar: يعمل فورًا.
+
+en: xbox and gaming
+es: xbox y juegos
+fr: xbox et jeux
+ar: إكس بوكس والألعاب
+
+en: xbox app
+es: app de xbox
+fr: appli xbox
+ar: تطبيق إكس بوكس
+
+en: xbox friends and party popups inside games.
+es: avisos de amigos y grupos de xbox dentro de los juegos.
+fr: popups d'amis et de groupes xbox dans les jeux.
+ar: نوافذ أصدقاء ومجموعات إكس بوكس داخل الألعاب.
+
+en: xbox game bar
+es: xbox game bar
+fr: xbox game bar
+ar: شريط ألعاب إكس بوكس
+
+en: xbox sign-in. minecraft and game pass games need it.
+es: inicio de sesión de xbox. minecraft y los juegos de game pass lo necesitan.
+fr: connexion xbox. minecraft et les jeux game pass en ont besoin.
+ar: تسجيل دخول إكس بوكس. ماينكرافت وألعاب game pass تحتاجه.
+
+en: you
+es: tú
+fr: toi
+ar: أنت
+
+en: your changes
+es: tus cambios
+fr: tes changements
+ar: تغييراتك
+
+en: your voice is no longer sent to microsoft. voice typing (win+h) and cortana voice stop working.
+es: tu voz ya no se envía a microsoft. el dictado (win+h) y la voz de cortana dejan de funcionar.
+fr: ta voix n'est plus envoyée à microsoft. la saisie vocale (win+h) et la voix de cortana ne marchent plus.
+ar: لن يُرسل صوتك إلى مايكروسوفت. تتوقف الكتابة الصوتية (win+h) وصوت cortana عن العمل.
+
+en: look
+es: aspecto
+fr: apparence
+ar: الشكل
+
+en: colors of the toolkit. it restarts to change them.
+es: colores de la herramienta. se reinicia para cambiarlos.
+fr: couleurs de l'outil. il redémarre pour les changer.
+ar: ألوان الأداة. تُعاد تشغيلها لتغييرها.
+
+en: dark
+es: oscuro
+fr: sombre
+ar: داكن
+
+en: light
+es: claro
+fr: clair
+ar: فاتح
+
+en: black background
+es: fondo negro
+fr: fond noir
+ar: خلفية سوداء
+
+en: white background
+es: fondo blanco
+fr: fond blanc
+ar: خلفية بيضاء
+
+en: same as windows
+es: igual que windows
+fr: comme windows
+ar: مثل ويندوز
+
+en: language
+es: idioma
+fr: langue
+ar: اللغة
+
+en: the toolkit restarts in the new language.
+es: la herramienta se reinicia en el nuevo idioma.
+fr: l'outil redémarre dans la nouvelle langue.
+ar: تُعاد تشغيل الأداة باللغة الجديدة.
+
+en: restarting...
+es: reiniciando...
+fr: redémarrage...
+ar: جارٍ إعادة التشغيل...
+
+en: {0} services set to manual.
+es: {0} servicios puestos en manual.
+fr: {0} services passés en manuel.
+ar: تم ضبط {0} خدمات على يدوي.
+
+en: ({0} was not installed)
+es: ({0} no estaba instalada)
+fr: ({0} n'était pas installée)
+ar: ({0} لم يكن مثبتًا)
+
+en: could not change {0}
+es: no se pudo cambiar {0}
+fr: impossible de changer {0}
+ar: تعذّر تغيير {0}
+
+en: intel lms is not on this pc.
+es: intel lms no está en este pc.
+fr: intel lms n'est pas sur ce pc.
+ar: intel lms غير موجود على هذا الجهاز.
+
+en: intel lms turned off.
+es: intel lms apagado.
+fr: intel lms désactivé.
+ar: تم إيقاف intel lms.
+
+en: {0}: done
+es: {0}: hecho
+fr: {0} : terminé
+ar: {0}: تم
+
+en: {0}: FAILED: {1}
+es: {0}: ERROR: {1}
+fr: {0} : ÉCHEC : {1}
+ar: {0}: فشل: {1}
+
+en: already installed
+es: ya instalada
+fr: déjà installée
+ar: مثبت بالفعل
+
+en: already installed and up to date
+es: ya instalada y al día
+fr: déjà installée et à jour
+ar: مثبت ومحدّث بالفعل
+
+en: already installed: updated to the newest version
+es: ya instalada: actualizada a la versión más nueva
+fr: déjà installée : mise à jour vers la dernière version
+ar: مثبت بالفعل: تم تحديثه لأحدث إصدار
+
+en: already up to date
+es: ya está al día
+fr: déjà à jour
+ar: محدّث بالفعل
+
+en: cleaned {0}
+es: limpiado {0}
+fr: nettoyé {0}
+ar: تم تنظيف {0}
+
+en: cleaned firefox
+es: firefox limpiado
+fr: firefox nettoyé
+ar: تم تنظيف firefox
+
+en: done.
+es: hecho.
+fr: terminé.
+ar: تم.
+
+en: done: {0} (start menu > portable > {1})
+es: hecho: {0} (menú inicio > portable > {1})
+fr: terminé : {0} (menu démarrer > portable > {1})
+ar: تم: {0} (قائمة ابدأ > portable > {1})
+
+en: FAILED (code {0}) {1}
+es: ERROR (código {0}) {1}
+fr: ÉCHEC (code {0}) {1}
+ar: فشل (الرمز {0}) {1}
+
+en: FAILED (code {0})
+es: ERROR (código {0})
+fr: ÉCHEC (code {0})
+ar: فشل (الرمز {0})
+
+en: FAILED: {0}
+es: ERROR: {0}
+fr: ÉCHEC : {0}
+ar: فشل: {0}
+
+en: FAILED: the newest release has no portable file
+es: ERROR: la última versión no tiene archivo portátil
+fr: ÉCHEC : la dernière version n'a pas de fichier portable
+ar: فشل: أحدث إصدار لا يحتوي ملفًا محمولًا
+
+en: microsoft no longer offers this app in the store.
+es: microsoft ya no ofrece esta app en la tienda.
+fr: microsoft ne propose plus cette appli dans le store.
+ar: لم تعد مايكروسوفت توفر هذا التطبيق في المتجر.
+
+en: no package for this one. opened the official download page: {0}
+es: no hay paquete para esta. se abrió la página oficial de descarga: {0}
+fr: pas de paquet pour celle-ci. page officielle de téléchargement ouverte : {0}
+ar: لا توجد حزمة لهذا التطبيق. تم فتح صفحة التنزيل الرسمية: {0}
+
+en: no package for this one: it updates itself, or get the new version from its website.
+es: no hay paquete para esta: se actualiza sola, o baja la versión nueva de su web.
+fr: pas de paquet pour celle-ci : elle se met à jour seule, ou prends la nouvelle version sur son site.
+ar: لا توجد حزمة لهذا التطبيق: يحدّث نفسه، أو احصل على الإصدار الجديد من موقعه.
+
+en: not installed
+es: no instalada
+fr: pas installée
+ar: غير مثبت
+
+en: not installed by the toolkit: remove it in settings > apps.
+es: no la instaló la herramienta: quítala en configuración > aplicaciones.
+fr: pas installée par l'outil : supprime-la dans paramètres > applications.
+ar: لم تثبّته الأداة: أزله من الإعدادات > التطبيقات.
+
+en: not installed: use "hold to install" for it.
+es: no instalada: usa "mantén para instalar".
+fr: pas installée : utilise "maintiens pour installer".
+ar: غير مثبت: استخدم "اضغط مطولًا للتثبيت".
+
+en: not on chocolatey, using winget
+es: no está en chocolatey, usando winget
+fr: pas sur chocolatey, passage par winget
+ar: غير موجود في chocolatey، يتم استخدام winget
+
+en: skipped {0}: it is open (close it, or it may run in the background)
+es: omitido {0}: está abierto (ciérralo, o puede estar en segundo plano)
+fr: ignoré {0} : il est ouvert (ferme-le, ou il tourne peut-être en arrière-plan)
+ar: تم تخطي {0}: إنه مفتوح (أغلقه، أو ربما يعمل في الخلفية)
+
+en: skipped firefox: it is open
+es: omitido firefox: está abierto
+fr: firefox ignoré : il est ouvert
+ar: تم تخطي firefox: إنه مفتوح
+
+en: uninstalled
+es: desinstalada
+fr: désinstallée
+ar: تم إلغاء التثبيت
+
+en: updated
+es: actualizada
+fr: mise à jour
+ar: تم التحديث
+
+en: --- {0} ---
+es: --- {0} ---
+fr: --- {0} ---
+ar: --- {0} ---
+
+en: --- applying {0} performance changes ---
+es: --- aplicando {0} cambios de rendimiento ---
+fr: --- application de {0} changements de performances ---
+ar: --- جارٍ تطبيق {0} تغييرات أداء ---
+
+en: {0} devices with a problem:
+es: {0} dispositivos con problemas:
+fr: {0} périphériques en erreur :
+ar: {0} أجهزة بها مشكلة:
+
+en: {0} still have a problem:
+es: {0} siguen con problemas:
+fr: {0} ont encore un problème :
+ar: {0} لا تزال بها مشكلة:
+
+en: {0} driver packages saved to {1}
+es: {0} paquetes de drivers guardados en {1}
+fr: {0} paquets de pilotes enregistrés dans {1}
+ar: تم حفظ {0} حزم تعريفات في {1}
+
+en: all basic apps are installed.
+es: todas las apps básicas están instaladas.
+fr: toutes les applis de base sont installées.
+ar: كل التطبيقات الأساسية مثبتة.
+
+en: already on.
+es: ya está activado.
+fr: déjà activé.
+ar: مفعّل بالفعل.
+
+en: chocolatey is missing.
+es: falta chocolatey.
+fr: chocolatey est absent.
+ar: chocolatey غير موجود.
+
+en: cleaning... (this can take 5 minutes)
+es: limpiando... (puede tardar 5 minutos)
+fr: nettoyage... (ça peut prendre 5 minutes)
+ar: جارٍ التنظيف... (قد يستغرق 5 دقائق)
+
+en: cleared {0}
+es: vaciado {0}
+fr: vidé {0}
+ar: تم مسح {0}
+
+en: copying drivers...
+es: copiando drivers...
+fr: copie des pilotes...
+ar: جارٍ نسخ التعريفات...
+
+en: diagnostic data set to security (off).
+es: datos de diagnóstico en seguridad (apagado).
+fr: données de diagnostic réglées sur sécurité (désactivé).
+ar: تم ضبط بيانات التشخيص على الأمان (إيقاف).
+
+en: disk cleanup done. your downloads folder was not touched.
+es: liberador de espacio terminado. tu carpeta de descargas no se tocó.
+fr: nettoyage de disque terminé. ton dossier téléchargements n'a pas été touché.
+ar: انتهى تنظيف القرص. لم يُمس مجلد التنزيلات.
+
+en: disk repair scheduled. restart the pc to run it.
+es: reparación de disco programada. reinicia el pc para ejecutarla.
+fr: réparation du disque planifiée. redémarre le pc pour la lancer.
+ar: تمت جدولة إصلاح القرص. أعد تشغيل الجهاز لتنفيذه.
+
+en: dism: checking the windows image...
+es: dism: comprobando la imagen de windows...
+fr: dism : vérification de l'image windows...
+ar: dism: جارٍ فحص صورة ويندوز...
+
+en: dns cache cleared
+es: caché dns vaciada
+fr: cache dns vidé
+ar: تم مسح ذاكرة dns
+
+en: dns cache cleared.
+es: caché dns vaciada.
+fr: cache dns vidé.
+ar: تم مسح ذاكرة dns.
+
+en: downloading app installer from github.com/microsoft/winget-cli...
+es: descargando app installer de github.com/microsoft/winget-cli...
+fr: téléchargement d'app installer depuis github.com/microsoft/winget-cli...
+ar: جارٍ تنزيل app installer من github.com/microsoft/winget-cli...
+
+en: FAILED: no drivers were copied.
+es: ERROR: no se copió ningún driver.
+fr: ÉCHEC : aucun pilote copié.
+ar: فشل: لم يتم نسخ أي تعريف.
+
+en: fixed: no devices with problems now.
+es: arreglado: ya no hay dispositivos con problemas.
+fr: réparé : plus aucun périphérique en erreur.
+ar: تم الإصلاح: لا أجهزة بها مشاكل الآن.
+
+en: full details: {0}
+es: detalles completos: {0}
+fr: détails complets : {0}
+ar: التفاصيل الكاملة: {0}
+
+en: icon cache cleared. if some icons still look wrong, restart the pc.
+es: caché de iconos vaciada. si algún icono sigue mal, reinicia el pc.
+fr: cache des icônes vidé. si des icônes restent fausses, redémarre le pc.
+ar: تم مسح ذاكرة الأيقونات. إن بقيت بعض الأيقونات خاطئة فأعد تشغيل الجهاز.
+
+en: installed. restart the toolkit to use it.
+es: instalado. reinicia la herramienta para usarlo.
+fr: installé. redémarre l'outil pour l'utiliser.
+ar: تم التثبيت. أعد تشغيل الأداة لاستخدامه.
+
+en: installing chocolatey...
+es: instalando chocolatey...
+fr: installation de chocolatey...
+ar: جارٍ تثبيت chocolatey...
+
+en: installing drivers from {0} ...
+es: instalando drivers desde {0} ...
+fr: installation des pilotes depuis {0} ...
+ar: جارٍ تثبيت التعريفات من {0} ...
+
+en: installing the microsoft store (wsreset -i)...
+es: instalando microsoft store (wsreset -i)...
+fr: installation du microsoft store (wsreset -i)...
+ar: جارٍ تثبيت متجر مايكروسوفت (wsreset -i)...
+
+en: installing...
+es: instalando...
+fr: installation...
+ar: جارٍ التثبيت...
+
+en: measuring... (can take a minute)
+es: midiendo... (puede tardar un minuto)
+fr: mesure... (peut prendre une minute)
+ar: جارٍ القياس... (قد يستغرق دقيقة)
+
+en: no devices with problems. all good.
+es: no hay dispositivos con problemas. todo bien.
+fr: aucun périphérique en erreur. tout va bien.
+ar: لا أجهزة بها مشاكل. كل شيء جيد.
+
+en: no drivers (.inf files) in that folder.
+es: no hay drivers (archivos .inf) en esa carpeta.
+fr: aucun pilote (fichiers .inf) dans ce dossier.
+ar: لا توجد تعريفات (ملفات .inf) في ذلك المجلد.
+
+en: no folder picked.
+es: no se eligió carpeta.
+fr: aucun dossier choisi.
+ar: لم يتم اختيار مجلد.
+
+en: no missing or newer drivers found. all good.
+es: no faltan drivers ni hay más nuevos. todo bien.
+fr: aucun pilote manquant ou plus récent. tout va bien.
+ar: لا توجد تعريفات ناقصة أو أحدث. كل شيء جيد.
+
+en: not available on this edition of windows.
+es: no disponible en esta edición de windows.
+fr: pas disponible sur cette édition de windows.
+ar: غير متاح في هذا الإصدار من ويندوز.
+
+en: note: the "driver updates - disable" tweak is on, so windows update may skip drivers.
+es: nota: el ajuste "actualizaciones de drivers - desactivar" está activo, así que windows update puede omitir drivers.
+fr: note : le réglage "mises à jour des pilotes - désactiver" est actif, windows update peut donc ignorer des pilotes.
+ar: ملاحظة: تعديل "تحديثات التعريفات - تعطيل" مفعّل، لذا قد يتخطى تحديث ويندوز التعريفات.
+
+en: ok    {0}
+es: ok    {0}
+fr: ok    {0}
+ar: تم    {0}
+
+en: opened the group policy editor.
+es: se abrió el editor de directivas de grupo.
+fr: éditeur de stratégie de groupe ouvert.
+ar: تم فتح محرر نهج المجموعة.
+
+en: optimizing {0}:...
+es: optimizando {0}:...
+fr: optimisation de {0}:...
+ar: جارٍ تحسين {0}:...
+
+en: portable apps are in {0}. to remove one, delete its folder.
+es: las apps portátiles están en {0}. para quitar una, borra su carpeta.
+fr: les applis portables sont dans {0}. pour en supprimer une, efface son dossier.
+ar: التطبيقات المحمولة موجودة في {0}. لإزالة أحدها احذف مجلده.
+
+en: removed a policy that blocked the store ({0}).
+es: se quitó una directiva que bloqueaba la tienda ({0}).
+fr: stratégie qui bloquait le store supprimée ({0}).
+ar: تمت إزالة سياسة كانت تحظر المتجر ({0}).
+
+en: removed apps, get them from the microsoft store if you want them: {0}
+es: apps quitadas, recupéralas desde microsoft store si las quieres: {0}
+fr: applis supprimées, récupère-les sur le microsoft store si tu les veux : {0}
+ar: التطبيقات المحذوفة، احصل عليها من متجر مايكروسوفت إن أردتها: {0}
+
+en: removing windows.old... (a few minutes)
+es: quitando windows.old... (unos minutos)
+fr: suppression de windows.old... (quelques minutes)
+ar: جارٍ إزالة windows.old... (بضع دقائق)
+
+en: re-registering app installer...
+es: volviendo a registrar app installer...
+fr: réenregistrement d'app installer...
+ar: جارٍ إعادة تسجيل app installer...
+
+en: rescanning for hardware...
+es: buscando cambios de hardware...
+fr: recherche de modifications matérielles...
+ar: جارٍ إعادة فحص العتاد...
+
+en: restart the pc if a device does not work yet.
+es: reinicia el pc si algún dispositivo aún no funciona.
+fr: redémarre le pc si un périphérique ne marche pas encore.
+ar: أعد تشغيل الجهاز إن لم يعمل أحد الأجهزة بعد.
+
+en: restart the pc to finish installing the drivers.
+es: reinicia el pc para terminar de instalar los drivers.
+fr: redémarre le pc pour finir d'installer les pilotes.
+ar: أعد تشغيل الجهاز لإكمال تثبيت التعريفات.
+
+en: restart the pc to finish.
+es: reinicia el pc para terminar.
+fr: redémarre le pc pour terminer.
+ar: أعد تشغيل الجهاز للإنهاء.
+
+en: restore point created.
+es: punto de restauración creado.
+fr: point de restauration créé.
+ar: تم إنشاء نقطة الاستعادة.
+
+en: running windows disk cleanup on {0} categories... (a few minutes)
+es: ejecutando el liberador de espacio en {0} categorías... (unos minutos)
+fr: nettoyage de disque windows sur {0} catégories... (quelques minutes)
+ar: جارٍ تشغيل تنظيف القرص على {0} فئات... (بضع دقائق)
+
+en: saved to {0}
+es: guardado en {0}
+fr: enregistré dans {0}
+ar: تم الحفظ في {0}
+
+en: scanning c: (read only)...
+es: analizando c: (solo lectura)...
+fr: analyse de c: (lecture seule)...
+ar: جارٍ فحص c: (قراءة فقط)...
+
+en: searching windows update for drivers...
+es: buscando drivers en windows update...
+fr: recherche de pilotes sur windows update...
+ar: جارٍ البحث عن التعريفات في تحديث ويندوز...
+
+en: services started. check for updates again.
+es: servicios iniciados. busca actualizaciones de nuevo.
+fr: services démarrés. recherche à nouveau les mises à jour.
+ar: تم تشغيل الخدمات. ابحث عن التحديثات مجددًا.
+
+en: services stopped
+es: servicios detenidos
+fr: services arrêtés
+ar: تم إيقاف الخدمات
+
+en: sfc: scanning system files...
+es: sfc: analizando archivos del sistema...
+fr: sfc : analyse des fichiers système...
+ar: sfc: جارٍ فحص ملفات النظام...
+
+en: some files in windows.old could not be removed. restart and run this again.
+es: algunos archivos de windows.old no se pudieron quitar. reinicia y ejecútalo otra vez.
+fr: certains fichiers de windows.old n'ont pas pu être supprimés. redémarre et relance.
+ar: تعذّرت إزالة بعض ملفات windows.old. أعد التشغيل وشغّل هذا مجددًا.
+
+en: some settings (gpu scheduling, services, network) need a restart of the pc.
+es: algunos ajustes (programación de gpu, servicios, red) necesitan reiniciar el pc.
+fr: certains réglages (planification gpu, services, réseau) demandent un redémarrage du pc.
+ar: بعض الإعدادات (جدولة الرسوميات والخدمات والشبكة) تحتاج إعادة تشغيل الجهاز.
+
+en: spotlight, tips and suggestions turned off. sign out and in to see it.
+es: spotlight, consejos y sugerencias apagados. cierra sesión y vuelve a entrar para verlo.
+fr: à la une, astuces et suggestions désactivés. déconnecte-toi et reconnecte-toi pour le voir.
+ar: تم إيقاف spotlight والنصائح والاقتراحات. سجّل الخروج والدخول لرؤية ذلك.
+
+en: still installing in the background. windows shows a notification when it is ready.
+es: sigue instalándose en segundo plano. windows avisará cuando esté listo.
+fr: installation toujours en cours en arrière-plan. windows affiche une notification quand c'est prêt.
+ar: لا يزال التثبيت جاريًا في الخلفية. سيعرض ويندوز إشعارًا عند جاهزيته.
+
+en: store cache cleared. the store opens when it is done.
+es: caché de la tienda vaciada. la tienda se abre al terminar.
+fr: cache du store vidé. le store s'ouvre quand c'est fini.
+ar: تم مسح ذاكرة المتجر. يفتح المتجر عند الانتهاء.
+
+en: tcp/ip reset
+es: tcp/ip restablecido
+fr: tcp/ip réinitialisé
+ar: تمت إعادة ضبط tcp/ip
+
+en: the microsoft store is installed.
+es: microsoft store está instalada.
+fr: le microsoft store est installé.
+ar: متجر مايكروسوفت مثبت.
+
+en: the microsoft store is installed. if it does not open, use "reset microsoft store" on the fixes page.
+es: microsoft store está instalada. si no abre, usa "restablecer microsoft store" en la página arreglos.
+fr: le microsoft store est installé. s'il ne s'ouvre pas, utilise "réinitialiser le microsoft store" dans la page réparations.
+ar: متجر مايكروسوفت مثبت. إن لم يفتح فاستخدم "إعادة ضبط متجر مايكروسوفت" في صفحة الإصلاحات.
+
+en: there is no windows.old on this pc.
+es: no hay windows.old en este pc.
+fr: il n'y a pas de windows.old sur ce pc.
+ar: لا يوجد windows.old على هذا الجهاز.
+
+en: this edition of windows has no group policy editor.
+es: esta edición de windows no tiene editor de directivas de grupo.
+fr: cette édition de windows n'a pas d'éditeur de stratégie de groupe.
+ar: هذا الإصدار من ويندوز لا يحتوي محرر نهج المجموعة.
+
+en: this is ltsc: it has no microsoft store or store apps. use "install microsoft store" and "install basic apps".
+es: esto es ltsc: no tiene microsoft store ni apps de la tienda. usa "instalar microsoft store" e "instalar apps básicas".
+fr: c'est ltsc : pas de microsoft store ni d'applis du store. utilise "installer le microsoft store" et "installer les applis de base".
+ar: هذه نسخة ltsc: لا تحتوي متجر مايكروسوفت أو تطبيقاته. استخدم "تثبيت متجر مايكروسوفت" و"تثبيت التطبيقات الأساسية".
+
+en: this pc has no battery.
+es: este pc no tiene batería.
+fr: ce pc n'a pas de batterie.
+ar: هذا الجهاز ليس لديه بطارية.
+
+en: tip: restart the pc.
+es: consejo: reinicia el pc.
+fr: astuce : redémarre le pc.
+ar: نصيحة: أعد تشغيل الجهاز.
+
+en: tip: run "install missing drivers", or get the driver from the maker (drivers category on the install page).
+es: consejo: usa "instalar drivers que faltan", o baja el driver del fabricante (categoría drivers en la página instalar).
+fr: astuce : lance "installer les pilotes manquants", ou prends le pilote chez le fabricant (catégorie pilotes de la page installer).
+ar: نصيحة: شغّل "تثبيت التعريفات الناقصة"، أو احصل على التعريف من الشركة المصنعة (فئة التعريفات في صفحة التثبيت).
+
+en: turning it on (this can take a few minutes)...
+es: activándolo (puede tardar unos minutos)...
+fr: activation (ça peut prendre quelques minutes)...
+ar: جارٍ التشغيل (قد يستغرق بضع دقائق)...
+
+en: windows.old removed.
+es: windows.old quitado.
+fr: windows.old supprimé.
+ar: تمت إزالة windows.old.
+
+en: winget {0} installed.
+es: winget {0} instalado.
+fr: winget {0} installé.
+ar: تم تثبيت winget {0}.
+
+en: winget {0} is already installed.
+es: winget {0} ya está instalado.
+fr: winget {0} est déjà installé.
+ar: winget {0} مثبت بالفعل.
+
+en: winget {0} works.
+es: winget {0} funciona.
+fr: winget {0} fonctionne.
+ar: winget {0} يعمل.
+
+en: winget is missing. run "repair winget" on the fixes page.
+es: falta winget. usa "reparar winget" en la página arreglos.
+fr: winget est absent. lance "réparer winget" dans la page réparations.
+ar: winget غير موجود. شغّل "إصلاح winget" في صفحة الإصلاحات.
+
+en: winget is missing: run "install winget" first.
+es: falta winget: usa "instalar winget" primero.
+fr: winget est absent : lance d'abord "installer winget".
+ar: winget غير موجود: شغّل "تثبيت winget" أولًا.
+
+en: winget is still missing. update "app installer" from the microsoft store.
+es: sigue faltando winget. actualiza "app installer" desde microsoft store.
+fr: winget est toujours absent. mets à jour "app installer" depuis le microsoft store.
+ar: لا يزال winget غير موجود. حدّث "app installer" من متجر مايكروسوفت.
+
+en: winsock reset
+es: winsock restablecido
+fr: winsock réinitialisé
+ar: تمت إعادة ضبط winsock
+
+en: your folders:
+es: tus carpetas:
+fr: tes dossiers :
+ar: مجلداتك:
+
+en: hold test: action ran (nothing runs in test mode).
+es: prueba de mantener: la acción se ejecutó (nada se ejecuta en modo prueba).
+fr: test de maintien : l'action a tourné (rien ne s'exécute en mode test).
+ar: اختبار الضغط المطول: نُفذ الإجراء (لا شيء يعمل في وضع الاختبار).
+
+
+en: - {0}
+es: - {0}
+fr: - {0}
+ar: - {0}
+
+en: {0}  /  build {1}
+es: {0}  /  compilación {1}
+fr: {0}  /  build {1}
+ar: {0}  /  البنية {1}
+
+en: {0} of the apps in this list are installed{1}.
+es: {0} de las apps de esta lista están instaladas{1}.
+fr: {0} des applis de cette liste sont installées{1}.
+ar: {0} من تطبيقات هذه القائمة مثبتة{1}.
+
+en: , {0} with a newer version (green tag)
+es: , {0} con versión más nueva (etiqueta verde)
+fr: , {0} avec une version plus récente (étiquette verte)
+ar: ، {0} لها إصدار أحدث (علامة خضراء)
+
+en: {0} (store app)
+es: {0} (app de la tienda)
+fr: {0} (appli du store)
+ar: {0} (تطبيق من المتجر)
+
+en: dev tools telemetry - disable
+es: telemetría de herramientas de desarrollo - desactivar
+fr: télémétrie des outils de développement - désactiver
+ar: القياس عن بُعد لأدوات المطورين - تعطيل
+
+en: developer
+es: desarrollador
+fr: développeur
+ar: المطور
+
+en: ecosystem
+es: ecosistema
+fr: écosystème
+ar: النظام البيئي
+
+en: minimize
+es: minimizar
+fr: réduire
+ar: تصغير
+
+en: maximize
+es: maximizar
+fr: agrandir
+ar: تكبير
+
+en: restore
+es: restaurar
+fr: restaurer
+ar: استعادة
+
+en: close
+es: cerrar
+fr: fermer
+ar: إغلاق
+
+en: light mode
+es: modo claro
+fr: mode clair
+ar: الوضع الفاتح
+
+en: dark mode
+es: modo oscuro
+fr: mode sombre
+ar: الوضع الداكن
+
+en: loading...
+es: cargando...
+fr: chargement...
+ar: جارٍ التحميل...
+
+en: FAILED: could not load the language file (lang.txt).
+es: ERROR: no se pudo cargar el archivo de idiomas (lang.txt).
+fr: ÉCHEC : impossible de charger le fichier des langues (lang.txt).
+ar: فشل: تعذر تحميل ملف اللغات (lang.txt).
+
+en: ai
+es: ia
+fr: ia
+ar: الذكاء الاصطناعي
+
+en: the chatgpt app by openai.
+es: la app de chatgpt de openai.
+fr: l'application chatgpt d'openai.
+ar: تطبيق chatgpt من openai.
+
+en: the claude app by anthropic.
+es: la app de claude de anthropic.
+fr: l'application claude d'anthropic.
+ar: تطبيق claude من anthropic.
+
+en: the gemini app by google.
+es: la app de gemini de google.
+fr: l'application gemini de google.
+ar: تطبيق gemini من google.
+
+en: claude in the terminal: writes and changes code for you.
+es: claude en la terminal: escribe y cambia código por ti.
+fr: claude dans le terminal : écrit et modifie du code pour vous.
+ar: claude في الطرفية: يكتب الكود ويعدّله لك.
+
+en: openai coding helper in the terminal.
+es: asistente de programación de openai en la terminal.
+fr: assistant de code d'openai dans le terminal.
+ar: مساعد برمجة من openai في الطرفية.
+
+en: runs ai models on your own pc, no internet needed.
+es: ejecuta modelos de ia en tu propio pc, sin internet.
+fr: exécute des modèles d'ia sur votre pc, sans internet.
+ar: يشغّل نماذج الذكاء الاصطناعي على جهازك دون الحاجة إلى الإنترنت.
+
+en: download ai models and chat with them offline.
+es: descarga modelos de ia y chatea con ellos sin conexión.
+fr: téléchargez des modèles d'ia et discutez avec eux hors ligne.
+ar: نزّل نماذج الذكاء الاصطناعي وتحدّث معها دون اتصال.
+
+en: a chatgpt-like app where the models run on your pc.
+es: una app como chatgpt donde los modelos se ejecutan en tu pc.
+fr: une application comme chatgpt où les modèles tournent sur votre pc.
+ar: تطبيق يشبه chatgpt تعمل فيه النماذج على جهازك.
+
+en: local ai chat that also runs without a strong graphics card.
+es: chat de ia local que funciona incluso sin una tarjeta gráfica potente.
+fr: chat d'ia local qui marche même sans carte graphique puissante.
+ar: دردشة ذكاء اصطناعي محلية تعمل حتى دون بطاقة رسوميات قوية.
+
+en: one app for local models and online ai services.
+es: una sola app para modelos locales y servicios de ia en línea.
+fr: une seule application pour les modèles locaux et les services d'ia en ligne.
+ar: تطبيق واحد للنماذج المحلية وخدمات الذكاء الاصطناعي عبر الإنترنت.
+
+en: one app for many ai services and local models.
+es: una sola app para muchos servicios de ia y modelos locales.
+fr: une seule application pour de nombreux services d'ia et modèles locaux.
+ar: تطبيق واحد لعدة خدمات ذكاء اصطناعي ونماذج محلية.
+
+en: a simple chat app for your own ai keys and local models.
+es: una app de chat sencilla para tus propias claves de ia y modelos locales.
+fr: une application de chat simple pour vos propres clés d'ia et modèles locaux.
+ar: تطبيق دردشة بسيط لمفاتيح الذكاء الاصطناعي الخاصة بك والنماذج المحلية.
+
+en: make images and videos with ai models on your pc. needs a strong graphics card.
+es: crea imágenes y vídeos con modelos de ia en tu pc. necesita una tarjeta gráfica potente.
+fr: créez des images et des vidéos avec des modèles d'ia sur votre pc. demande une carte graphique puissante.
+ar: أنشئ صورًا ومقاطع فيديو بنماذج الذكاء الاصطناعي على جهازك. يحتاج إلى بطاقة رسوميات قوية.
+
+en: installs local ai tools with one click.
+es: instala herramientas de ia locales con un clic.
+fr: installe des outils d'ia locaux en un clic.
+ar: يثبّت أدوات الذكاء الاصطناعي المحلية بنقرة واحدة.
+
+en: makes pictures bigger and sharper with ai.
+es: agranda las imágenes y las hace más nítidas con ia.
+fr: agrandit les images et les rend plus nettes avec l'ia.
+ar: يكبّر الصور ويجعلها أوضح بالذكاء الاصطناعي.
+
+en: code editor with an ai helper, by amazon.
+es: editor de código con asistente de ia, de amazon.
+fr: éditeur de code avec un assistant d'ia, par amazon.
+ar: محرر أكواد مع مساعد ذكاء اصطناعي من amazon.
+
+en: code editor with an ai helper.
+es: editor de código con asistente de ia.
+fr: éditeur de code avec un assistant d'ia.
+ar: محرر أكواد مع مساعد ذكاء اصطناعي.
